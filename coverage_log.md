@@ -393,6 +393,193 @@ Texts read in full.
 ### Vitruvius
 - On Architecture
 
+## Greek literature (Perseus)
+
+### Aeschines
+- Against Timarchus
+- On the Embassy
+- Against Ctesiphon
+
+### Andocides
+- On the Mysteries
+- On His Return
+- On the Peace with Sparta
+- Against Alcibiades
+
+### Antiphon
+- Against the Stepmother for Poisoning
+- The First Tetralogy
+- The Second Tetralogy
+- The Third Tetralogy
+- On the murder of Herodes
+- On the Choreutes
+
+### Demades
+- On the Twelve Years
+
+### Demosthenes
+- First Olynthiac
+- Second Olynthiac
+- Third Olynthiac
+- First Philippic
+- On the Peace
+- Second Philippic
+- On Halonnesus
+- On the Chersonese
+- Third Philippic
+- Fourth Philippic
+- Answer to Philip’s Letter
+- Philip’s Letter
+- On Organization
+- On the Navy-Boards
+- For the Liberty of the Rhodians
+- For the People of Megalopolis
+- On the Treaty with Alexander
+- On the Crown
+- On the False Embassy
+- Against Leptines
+- Against Meidias
+- Against Androtion
+- Against Aristocrates
+- Against Timocrates
+- Against Aristogeiton I
+- Against Aristogeiton II
+- Against Aphobus I
+- Against Aphobus II
+- Against Aphobus III
+- Against Onetor I
+- Against Onetor II
+- Against Zenothemis
+- Against Apaturius
+- Against Phormio
+- Against Lacritus
+- For Phormio
+- Against Pantaenetus
+- Against Nausimachus and Xenopeithes
+- Against Boeotus I
+- Against Boeotus II
+- Against Spudias
+- Against Phaenippus
+- Against Macartatus
+- Against Leochares
+- Against Stephanus I
+- Against Stephanus II
+- Against Evergus and Mnesibulus
+- Against Olympiodorus
+- Apollodorus Against Timotheus
+- Apollodorus Against Polycles
+- On the Trierarchic Crown
+- Apollodorus Against Callippus
+- Apollodorus Against Nicostratus
+- Against Conon
+- Against Callicles
+- Against Dionysodorus
+- Against Eubulides
+- Against Theocrines
+- Theomnestus and Apollodorus Against Neaera
+- The Funeral Speech
+- The Erotic Essay
+- Exordia
+- Letters
+
+### Dinarchus
+- Against Demosthenes
+- Against Aristogiton
+- Against Philocles
+
+### Hyperides
+- In Defence of Lycophron
+- Against Philippides
+- Against Athenogenes
+- In Defence of Euxenippus
+- Against Demosthenes
+- Funeral Oration
+
+### Isaeus
+- On The Estate of Cleonymus
+- On the Estate of Menecles
+- On The Estate Of Pyrrhus
+- On the Estate of Nicostratus
+- On the Estate of Dicaeogenes
+- On the Estate of Philoctemon
+- On The Estate of Apollodorus
+- On The Estate of Ciron
+- On the Estate of Astyphilus
+- On The Estate of Aristarchus
+- On the Estate of Hagnias
+- On Behalf of Euphiletus
+
+### Isocrates
+- Against Euthynus
+- Against Callimachus
+- Against Lochites
+- Concerning the Team of Horses
+- Trapeziticus
+- Aegineticus
+- To Demonicus
+- Against the Sophists
+- Helen
+- Busiris
+- Panegyricus
+- Plataicus
+- To Nicocles
+- Nicocles or the Cyprians
+- Evagoras
+- Archidamus
+- On the Peace
+- Areopagiticus
+- Antidosis
+- To Philip
+- Panathenaicus
+- To Dionysius
+- To the Children of Jason
+- To Archidamus
+- To the Rulers of the Mytilenaeans
+- To Timotheus
+- To Philip, I
+- To Alexander
+- To Antipater
+- To Philip, II
+
+### Lycurgus
+- Against Leocrates
+
+### Lysias
+- On the Murder of Eratosthenes
+- Funeral Oration
+- Against Simon
+- On A Wound By Premeditation
+- For Callias
+- Against Andocides
+- On the Olive Stump
+- Accusation of Calumny
+- For The Soldier
+- Against Theomnestus 1
+- Against Theomnestus 2
+- Against Eratosthenes
+- Against Agoratus
+- Against Alcibiades 1
+- Against Alcibiades 2
+- In Defense of Mantitheus
+- On The Property Of Eraton
+- On the Confiscation of the Property Of The Brother Of Nicias
+- On the Property of Aristophanes
+- For Polystratus
+- Defense Against A Charge Of Taking Bribes
+- Against The Corn-Dealers
+- Against Pancleon
+- On The Refusal Of A Pension
+- Defense Against a Charge of Subverting the Democracy
+- On the Scrutiny of Evandros
+- Against Epicrates and his Fellow-envoys
+- Against Ergocles
+- Against Philocrates
+- Against Nicomachus
+- Against Philon
+- Against Diogeiton
+- Olympic Oration
+- Against The Subversion of the Ancestral Constitution
+
 ## Documents
 
 ### Murecine tablets

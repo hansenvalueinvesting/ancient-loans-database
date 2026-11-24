@@ -171,6 +171,13 @@ function setStatus(msg) {
 // Place -> [latitude, longitude, Pleiades ID]. A new place in ald.csv needs a line here (coordinates from
 // its Pleiades record, reprPoint, which is [longitude, latitude]).
 const PLACES = {
+  'Piraeus': [37.937222, 23.644609, 580062],
+  'Pella': [40.75, 22.75, 491688],
+  'Syracuse': [37.070079, 15.283336, 462503],
+  'Corinth': [37.905642, 22.878614, 570182],
+  'Sestos': [40.213397, 26.389269, 501609],
+  'Tenedos': [39.820585, 26.035321, 550912],
+  'Calauria': [37.526899, 23.476275, 570325],
   'Oxyrhynchus': [28.542574, 30.65172, 736983],
   'Palosis': [28.675965, 30.798219, 736988],
   'Senokomis': [28.549991, 30.709449, 737043],

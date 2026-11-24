@@ -6,6 +6,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-11-24 (Greek literature read in full: the Attic orators)**
+- Perseus canonical-greekLit, the Attic orators read in full (163 works: Aeschines, Andocides, Antiphon, Demades, Demosthenes and the Demosthenic corpus, Dinarchus, Hyperides, Isaeus, Isocrates, Lycurgus, Lysias). 63 rows added (ALD-Aeschin.1.100-1 to ALD-Lycurg.1.22-1; ids ALD-<author>.<speech>.<section>-<n>): maritime loans, bankers' loans (Pasion), loans on security, eranos loans, loans of states and sanctuaries; the same loan in several speeches entered once (Dem. 20.11 = Lys. 12.59 = Isoc. 7.68; Dem. 21.144 = Isoc. 15.232); aggregates of loans by one lender entered as one row. 418 rows.
+- To need_review.md: 19 passages (Dem., [Dem.], Lys., Isae., Isoc., Aeschin., Hyp., Lycurg.).
+- Map: Piraeus, Pella, Syracuse, Corinth, Sestos, Tenedos, Calauria added (Pleiades); script version 2026-11-24.
+
 **2026-11-12 (Michigan collection reread in full; reread of P.Oxy. and Michigan done)**
 - Task files P103-P140 read in full: P.Mich. 1-21, P.Cair.Mich. 1-3, P.Mich.Mchl., O.Mich. 1-4. New row: ALD-P.Mich.18.771-1 (1,300 copper drachmas lent between tax contractors, 195 BC). 355 rows.
 - To need_review.md: P.Mich. 1 35, 1 56, 1 119, 3 200, 5 282dupl, 8 492, 8 521, 9 554, 15 755, 20 816.
