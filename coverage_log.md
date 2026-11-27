@@ -395,6 +395,15 @@ Texts read in full.
 
 ## Greek literature (Perseus)
 
+### Aelian
+- Varia Historia
+
+### Aelius Aristides
+- Orationes 1-55
+
+### Aeneas Tacticus
+- Poliorcetica
+
 ### Aeschines
 - Against Timarchus
 - On the Embassy
@@ -413,6 +422,44 @@ Texts read in full.
 - The Third Tetralogy
 - On the murder of Herodes
 - On the Choreutes
+
+### Appian
+- Kings
+- Italy
+- Samnite History
+- Gallic History
+- Sicily and the Other Islands
+- Wars in Spain
+- Hannibalic War
+- Punic Wars
+- Numidian Affairs
+- Macedonian Affairs
+- Illyrian Wars
+- Syrian Wars
+- Mithridatic Wars
+- Civil Wars
+
+### Aristotle
+- Constitution of the Athenians
+- Economics
+- Politics
+
+### Arrian
+- Anabasis
+- Indica
+- Cynegeticus
+- Periplus Ponti Euxini
+- Tactica
+- Acies Contra Alanos
+
+### Athenaeus
+- Deipnosophistae
+
+### Basil of Caesarea
+- Epistulae
+
+### Cassius Dio
+- Historia Romana
 
 ### Demades
 - On the Twelve Years
@@ -487,6 +534,36 @@ Texts read in full.
 - Against Aristogiton
 - Against Philocles
 
+### Dio Chrysostom
+- Orationes
+
+### Diodorus Siculus
+- Historical Library
+
+### Diogenes Laertius
+- Vitae philosophorum
+
+### Dionysius of Halicarnassus
+- Antiquitates Romanae
+- De antiquis oratoribus
+- De Lysia
+- De Isocrate
+- De Isaeo
+- De Demosthene
+- Libri secundi de antiquis oratoribus reliquiae
+- Ad Ammaeum
+- De Dinarcho
+- De Thucydide
+- De Thucydidis idiomatibus
+- De Compositione Verborum
+- Epistula ad Pompeium Geminum
+
+### Eusebius
+- Ecclesiastical History
+
+### Herodotus
+- Histories
+
 ### Hyperides
 - In Defence of Lycophron
 - Against Philippides
@@ -541,6 +618,27 @@ Texts read in full.
 - To Antipater
 - To Philip, II
 
+### Josephus
+- Jewish Antiquities
+- Life of Josephus
+- Against Apion
+- The Jewish War
+
+### Julian
+- Panegyric in Honor of the Emperor Constantius
+- Panegyric on the Empress Eusebia
+- The Heroic Deeds of the Emperor Constantius
+- Letter to the Senate and People of Athens
+- Misopogon
+- Epistolae
+
+### Lucian
+- Nigrinus
+- Demonax
+- De mercede
+- Alexander
+- De Morte Peregrini
+
 ### Lycurgus
 - Against Leocrates
 
@@ -579,6 +677,198 @@ Texts read in full.
 - Against Diogeiton
 - Olympic Oration
 - Against The Subversion of the Ancestral Constitution
+
+### New Testament
+- Acts
+- Philemon
+
+### Pausanias
+- Description of Greece
+
+### Philostratus
+- Life of Apollonius of Tyana
+- Lives of the Sophists
+- Epistulae et dialexeis
+
+### Plato
+- Letters
+
+### Plutarch
+- Theseus
+- Romulus
+- Comparison of Theseus and Romulus
+- Lycurgus
+- Numa
+- Comparison of Lycurgus and Numa
+- Solon
+- Publicola
+- Comparison of Solon and Publicola
+- Themistocles
+- Camillus
+- Pericles
+- Fabius Maximus
+- Comparison of Pericles and Fabius Maximus
+- Alcibiades
+- Caius Marcius Coriolanus
+- Comparison of Alcibiades and Coriolanus
+- Timoleon
+- Aemilius Paulus
+- Comparison of Timoleon and Aemilius
+- Pelopidas
+- Marcellus
+- Comparison of Pelopidas and Marcellus
+- Aristides
+- Marcus Cato
+- Comparison of Aristides and Marcus Cato
+- Philopoemen
+- Titus Flamininus
+- Comparison of Philopoemen and Titus
+- Pyrrhus
+- Caius Marius
+- Lysander
+- Sulla
+- Comparison of Lysander and Sulla
+- Cimon
+- Lucullus
+- Comparison of Lucullus and Cimon
+- Nicias
+- Crassus
+- Comparison of Nicias and Crassus
+- Eumenes
+- Sertorius
+- Comparison of Sertorius and Eumenes
+- Agesilaus
+- Pompey
+- Comparison of Agesilaus and Pompey
+- Alexander
+- Caesar
+- Phocion
+- Cato the Younger
+- Agis and Cleomenes
+- Tiberius and Caius Gracchus
+- Comparison of Agis and Cleomenes and the Gracchi
+- Demosthenes
+- Cicero
+- Comparison of Demosthenes and Cicero
+- Demetrius
+- Antony
+- Comparison of Demetrius and Antony
+- Dion
+- Brutus
+- Comparison of Dion and Brutus
+- Aratus
+- Artaxerxes
+- Galba
+- Otho
+- De liberis educandis
+- Quomodo adolescens poetas audire debeat
+- De recta ratione audiendi
+- Quomodo adulator ab amico internoscatur
+- Quomodo quis suos in virtute sentiat profectus
+- De capienda ex inimicis utilitate
+- De amicorum multitudine
+- De fortuna
+- De virtute et vitio
+- Consolatio ad Apollonium
+- De tuenda sanitate praecepta
+- Conjugalia Praecepta
+- Septem sapientium convivium
+- De Superstitione
+- Regum et imperatorum apophthegmata
+- Apophthegmata Laconica
+- Instituta Laconia
+- Lacaenarum Apophthegmata
+- Mulierum virtutes
+- Quaestiones Romanae
+- Quaestiones Graecae
+- Parallela minora
+- De fortuna Romanorum
+- De Alexandri magni fortuna aut virtute
+- De gloria Atheniensium
+- De Iside et Osiride
+- De E apud Delphos
+- De Pythiae oraculis
+- De Defectu Oraculorum
+- An Virtus Doceri Possit
+- De Virtute Morali
+- De cohibenda ira
+- De Tranquillitate Animi
+- De fraterno amore
+- De Amore Prolis
+- An vitiositas ad infelicitatem sufficia
+- Animine an corporis affectiones sint peiores
+- De Garrulitate
+- De curiositate
+- De Cupiditate Divitiarum
+- De Vitioso Pudore
+- De Invidia et Odio
+- De Se Ipsum Citra Invidiam Laudando
+- De Sera Numinis Vindicta
+- De Fato
+- De Genio Socratis
+- De exilio
+- Consolatio Ad Uxorem
+- Quaestiones Convivales
+- Amatorius
+- Amatoriae Narrationes
+- Maxime Cum Principibus Viris Philosopho Esse Disserendum
+- Ad principem ineruditum
+- An seni respublica gerenda sit
+- Praecepta gerendae reipublicae
+- De unius in republica dominatione, populari statu, et paucorum imperio
+- De vitando aere alieno
+- Vitae decem oratorum
+- Comparationis Aristophanis et Menandri compendium
+- De Heroditi malignate
+- Quaestiones Naturales
+- De Facie Quae in orbe Lunae Apparet
+- De primo frigido
+- Aquane an ignis sit utilior
+- De sollertia animalium
+- Bruta animalia ratione uti
+- De esu carnium I
+- De esu carnium II
+- Platonicae quaestiones
+- De animae procreatione in Timaeo
+- Epitome libri de animae procreatione in Timaeo
+- De Stoicorum repugnantiis
+- Compendium argumenti Stoicos absurdiora poetis dicere
+- De communibus notitiis adversus Stoicos
+- Non Posse Suaviter Vivi Secundum Epicurum
+- Adversus Coloten
+- An Recte Dictum Sit Latenter Esse Vivendum
+
+### Polybius
+- Histories
+
+### Procopius
+- De Bellis
+- Historia Arcana
+
+### Strabo
+- Geography
+
+### Thucydides
+- History of the Peloponnesian War
+
+### Xenophon
+- Hellenica
+- Memorabilia
+- Economics
+- Symposium
+- Apology
+- Anabasis
+- Cyropaedia
+- Hiero
+- Agesilaus
+- Constitution of the Lacedaimonians
+- Ways and Means
+- On the Cavalry Commander
+- On the Art of Horsemanship
+- On Hunting
+
+### Zonaras
+- Epitome historiarum (Vol. 1)
 
 ## Documents
 

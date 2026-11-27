@@ -6,6 +6,13 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-11-27 (Greek literature read in full: historians, Plutarch and the rest of Perseus)**
+- Perseus canonical-greekLit read in full: Herodotus, Thucydides, Xenophon, Polybius, Diodorus, Dionysius of Halicarnassus, Appian, Cassius Dio, Arrian, Josephus, Procopius, Zonaras, Plutarch (Lives and Moralia), Diogenes Laertius, Athenaeus, Strabo, Pausanias, Aelius Aristides, Aelian (Varia Historia), Dio Chrysostom, Philostratus, Eusebius, Basil (letters), and selected works of Plato (Letters), Aristotle (Ath. Pol., Economics, Politics), Lucian, Julian, the New Testament (Acts, Philemon) and Aeneas Tacticus. Not read, as unable to report a specific real loan (Hansen): technical, medical and mathematical works, criticism and reference works, poetry and fiction, the other works of Plato, Aristotle, Lucian and Julian, Clement, Epictetus, Marcus Aurelius.
+- 49 rows added (ALD-App.BC.5.24-1 to ALD-Xen.Hell.6.5.19-1, alphabetical; ids ALD-<author>.<work>.<section>-<n>): loans of states, kings and cities (Elis to Thebes, Clazomenae, Lampsacus, Syracuse, Sparta to the Thirty), Alexander's and Octavian's borrowing, the loans of Agrippa I (Josephus), Roman moneylenders to Asia, habitual lenders (Crassus, the two Catos, Germanus, Peisistratus), and private loans (Phocion and Callicles, Epaminondas, Aeschines the Socratic, Polemon). The same loan in several sources is one row (e.g. Phocion: four Plutarch passages).
+- ALD-Dem.20.11-1 (the Thirty's 100 talents from Sparta): Xen. Hell. 2.4.28, Arist. Ath. Pol. 38.1 and 40.3, Aristid. Or. 13.166 and 54.116-118 added to its sources.
+- To need_review.md: 48 passages (requested, planned or forced loans, debts of unstated origin, wills, credit purchases).
+- Map: Pharsalus, Samaria, Ptolemais, Thebes, Sparta, Lampsacus, Clazomenae, Rhegium, Smyrna added (Pleiades); script version 2026-11-27.
+
 **2026-11-24 (Greek literature read in full: the Attic orators)**
 - Perseus canonical-greekLit, the Attic orators read in full (163 works: Aeschines, Andocides, Antiphon, Demades, Demosthenes and the Demosthenic corpus, Dinarchus, Hyperides, Isaeus, Isocrates, Lycurgus, Lysias). 63 rows added (ALD-Aeschin.1.100-1 to ALD-Lycurg.1.22-1; ids ALD-<author>.<speech>.<section>-<n>): maritime loans, bankers' loans (Pasion), loans on security, eranos loans, loans of states and sanctuaries; the same loan in several speeches entered once (Dem. 20.11 = Lys. 12.59 = Isoc. 7.68; Dem. 21.144 = Isoc. 15.232); aggregates of loans by one lender entered as one row. 418 rows.
 - To need_review.md: 19 passages (Dem., [Dem.], Lys., Isae., Isoc., Aeschin., Hyp., Lycurg.).
