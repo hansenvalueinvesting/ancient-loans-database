@@ -11,8 +11,9 @@ below applies to any source as the database expands.
 - Errors (Hansen, Nov 2026): "if you ever notice something is wrong, look into it and correct it, don't need to ask me" -> fix it, log it in the README change log, and report it.
 - Scope (Hansen, Oct 2026): "this is a classics focused project, meaning greco roman". No cuneiform or
   other Near Eastern corpora.
-- Time period (Hansen, Nov 2026, running definition): the period the database covers encompasses classical antiquity
-  (exact date limits not yet set by Hansen).
+- Time period (Hansen, Nov 2026, running definition): the database covers the Mediterranean world of classical antiquity
+  (exact date limits not yet set by Hansen). On the site in the tagline under the title (Hansen, Nov 2026): "Open working
+  record of documented loans in the Mediterranean world of classical antiquity." (also the page's meta description).
 - Never change inclusion rules, `reference/codebook.md`, field formats or the schema on your own. If a
   source raises a question the rules do not answer, ask Hansen; do not decide it and do not label
   your own choices as Hansen's.
