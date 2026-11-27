@@ -6,6 +6,12 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-11-27 (Yale collection read in full)**
+- Yale (Beinecke) papyri read in full from papyri.info: P.Yale 1-4 (111 texts with an edition), P.Dura (57), and 185 Yale papyri published in SB and journals (353 texts). P.Yale Copt. has no open text and was not read.
+- 16 rows added (ALD-APF.60.201.3-1 to ALD-ZPE.197.205.1-1): P.Dura 17, 18, 20, 21, 22, 23 (loans on hypothec at Dura-Europos, Paliga and Ossa, incl. service or wine in place of interest), P.Yale 1 60, 63, 64, 65, 4 141, 4 155 (two drafts), APF 60 (2014) 201 no. 3, CdE 85 (2010) 377, ZPE 197 (2016) 205 no. 1.
+- To need_review.md: 25 passages (loan wording or sums only in the editor's restorations, deposits, advance sales repaid in goods, debts of unstated origin, fragments).
+- Map: Europos (Dura-Europos) and Phebichis added (Pleiades); Paliga, Ossa and Tiktois have no Pleiades coordinates; script version 2026-11-27b.
+
 **2026-11-27 (Greek literature read in full: historians, Plutarch and the rest of Perseus)**
 - Perseus canonical-greekLit read in full: Herodotus, Thucydides, Xenophon, Polybius, Diodorus, Dionysius of Halicarnassus, Appian, Cassius Dio, Arrian, Josephus, Procopius, Zonaras, Plutarch (Lives and Moralia), Diogenes Laertius, Athenaeus, Strabo, Pausanias, Aelius Aristides, Aelian (Varia Historia), Dio Chrysostom, Philostratus, Eusebius, Basil (letters), and selected works of Plato (Letters), Aristotle (Ath. Pol., Economics, Politics), Lucian, Julian, the New Testament (Acts, Philemon) and Aeneas Tacticus. Not read, as unable to report a specific real loan (Hansen): technical, medical and mathematical works, criticism and reference works, poetry and fiction, the other works of Plato, Aristotle, Lucian and Julian, Clement, Epictetus, Marcus Aurelius.
 - 49 rows added (ALD-App.BC.5.24-1 to ALD-Xen.Hell.6.5.19-1, alphabetical; ids ALD-<author>.<work>.<section>-<n>): loans of states, kings and cities (Elis to Thebes, Clazomenae, Lampsacus, Syracuse, Sparta to the Thirty), Alexander's and Octavian's borrowing, the loans of Agrippa I (Josephus), Roman moneylenders to Asia, habitual lenders (Crassus, the two Catos, Germanus, Peisistratus), and private loans (Phocion and Callicles, Epaminondas, Aeschines the Socratic, Polemon). The same loan in several sources is one row (e.g. Phocion: four Plutarch passages).

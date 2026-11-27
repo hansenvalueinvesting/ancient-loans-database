@@ -883,3 +883,30 @@ Texts read in full.
 
 ### P.Oxy.
 - vols. 1-87
+
+### Yale collection
+- P.Dura (texts with an edition: 57)
+- P.Yale 1-4
+- Yale papyri in Aegyptus (6)
+- Yale papyri in AnalPap (1)
+- Yale papyri in APF (29)
+- Yale papyri in BASP (34)
+- Yale papyri in CdE (1)
+- Yale papyri in Chiron (2)
+- Yale papyri in JJP (1)
+- Yale papyri in P.Bagnall (1)
+- Yale papyri in P.Bastianini (1)
+- Yale papyri in P.Bawit.Clackson (12)
+- Yale papyri in P.Brux.Bawit (1)
+- Yale papyri in P.Clackson (3)
+- Yale papyri in P.Gascou (1)
+- Yale papyri in P.Hoogendijk (2)
+- Yale papyri in P.Ital. (1)
+- Yale papyri in P.Mon.Apollo (3)
+- Yale papyri in P.Pintaudi (1)
+- Yale papyri in P.Poethke (1)
+- Yale papyri in P.Sijp. (8)
+- Yale papyri in P.Worp (1)
+- Yale papyri in SB (38)
+- Yale papyri in Tyche (1)
+- Yale papyri in ZPE (36)
