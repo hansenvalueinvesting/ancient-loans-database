@@ -2603,7 +2603,7 @@ Date: year 381 Arsacid = 445 Seleucid (= AD 133/134); month lost.
 Place: Europos (Dura-Europos).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dura.23-1,Ossa,AD 133,until repayment,Atthaeus son of Acarabanus,Lysias son of Abbueis,100,drachma (silver),,"Source: P.Dura 23 (https://papyri.info/ddbdp/p.dura;;23)
+ALD-P.Dura.23-1,Ossa,AD 133,,Atthaeus son of Acarabanus,Lysias son of Abbueis,100,drachma (silver),,"Source: P.Dura 23 (https://papyri.info/ddbdp/p.dura;;23)
 
 Original Text:
 1 ἔτους εμυ, μηνὸς Ὑπερβερεταίου ιδ, ἐν Ὄσσηι κώμηι
@@ -5954,7 +5954,7 @@ Term: Phaophi 28 of the present month (= 25 October AD 316), at the harbour of L
 Date: 19 October AD 316 (HGV).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mich.10.585-1,Bacchias,AD 87,1,,Hermas son of Ptolemaeus,60,drachma (silver),,"Source: P.Mich. 10 585 (https://papyri.info/ddbdp/p.mich;10;585)
+ALD-P.Mich.10.585-1,Bacchias,AD 87,1.00,,Hermas son of Ptolemaeus,60,drachma (silver),,"Source: P.Mich. 10 585 (https://papyri.info/ddbdp/p.mich;10;585)
 
 Original Text:
 1 ἔτους ἕκτου Αὐτοκράτορο̣ς̣ [Κ]αίσ̣α̣ρος Δομιτιανοῦ Σεβαστοῦ Γερμανικοῦ
@@ -6013,7 +6013,7 @@ Date: Tybi 26, year 6 of Domitian (= 21 January AD 87) (ll. 1-2).
 Place: Bacchias (HGV).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mich.10.587-1,Tebtunis,AD 24-25,1,Pabelleous son of Onnophris,Harmiusis son of Onnophris,48,drachma (silver),,"Source: P.Mich. 10 587 (https://papyri.info/ddbdp/p.mich;10;587)
+ALD-P.Mich.10.587-1,Tebtunis,AD 24-25,1.00,Pabelleous son of Onnophris,Harmiusis son of Onnophris,48,drachma (silver),,"Source: P.Mich. 10 587 (https://papyri.info/ddbdp/p.mich;10;587)
 
 Original Text:
 1 [...]
@@ -6417,7 +6417,7 @@ Date: not stated; the year of the document (HGV: ca. AD 30).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mich.12.635-1,Bacchias,AD 71,5,Taoris daughter of Petsiris; Didyme daughter of Petsiris; Soueris daughter of Petsiris,Maron son of Hermas,200,drachma (silver),,"Source: P.Mich. 12 635 (https://papyri.info/ddbdp/p.mich;12;635)
+ALD-P.Mich.12.635-1,Bacchias,AD 71,5.00,Taoris daughter of Petsiris; Didyme daughter of Petsiris; Soueris daughter of Petsiris,Maron son of Hermas,200,drachma (silver),,"Source: P.Mich. 12 635 (https://papyri.info/ddbdp/p.mich;12;635)
 
 Original Text:
 (recto)
@@ -11392,7 +11392,7 @@ Date: Pharmouthi, year 8 of Claudius (= March/April AD 48).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oxy.31.2586-1,Oxyrhynchus,AD 264,5,Aurelius Hermias son of Ptolemaeus,Dioscorus son of Athenodorus,400,drachma (silver),,"Source: P.Oxy. 31 2586 (https://papyri.info/ddbdp/p.oxy;31;2586)
+ALD-P.Oxy.31.2586-1,Oxyrhynchus,AD 264,5.00,Aurelius Hermias son of Ptolemaeus,Dioscorus son of Athenodorus,400,drachma (silver),,"Source: P.Oxy. 31 2586 (https://papyri.info/ddbdp/p.oxy;31;2586)
 
 Original Text:
 1 ὁμολογοῦσιν ἀ[λλήλοις Αὐρή]
@@ -14144,7 +14144,7 @@ Term: Phamenoth 30 of a lost year of Domitian (ll. 10-11).
 Date: Mecheir 2, year 4 of Domitian (= 27 January AD 85).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oxy.67.4596-1,Oxyrhynchus,AD 232-264,4,Aurelius Polydeuces son of Alexander,Thonis son of Pete[...]is,400,drachma (silver),0,"Source: P.Oxy. 67 4596 (https://papyri.info/ddbdp/p.oxy;67;4596)
+ALD-P.Oxy.67.4596-1,Oxyrhynchus,AD 232-264,4.00,Aurelius Polydeuces son of Alexander,Thonis son of Pete[...]is,400,drachma (silver),0,"Source: P.Oxy. 67 4596 (https://papyri.info/ddbdp/p.oxy;67;4596)
 
 Original Text:
 1 ὁμολογοῦσ̣ιν ἀλλήλοις Αὐρήλιοι Πολυδεύκης̣
@@ -15330,7 +15330,7 @@ Interest: a quarter of a carat a month on a third of a solidus (8 carats) (ll. 2
 Date: Phamenoth 24 of a lost indiction (HGV: AD 579-595).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oxy.78.5169-1,Oxyrhynchus,20 BC,2,Herkeus the elder son of Petosiris; Herkeus the younger son of Petosiris; Petosiris son of Beniais,Arsinoe daughter of Ariston,100 [...],drachma (silver),,"Source: P.Oxy. 78 5169 (https://papyri.info/ddbdp/p.oxy;78;5169)
+ALD-P.Oxy.78.5169-1,Oxyrhynchus,20 BC,2.00,Herkeus the elder son of Petosiris; Herkeus the younger son of Petosiris; Petosiris son of Beniais,Arsinoe daughter of Ariston,100 [...],drachma (silver),,"Source: P.Oxy. 78 5169 (https://papyri.info/ddbdp/p.oxy;78;5169)
 
 Original Text:
 1 ἔτ̣ο̣υ̣[ς] τ̣ρεισκαιδ̣[ε]κάτου Καί[σα]ρ̣ος, Φαωφι ιβ, vac. ἐν Ὀξυρύγχων πόλει τῆς
@@ -15689,7 +15689,7 @@ Date: the date is not preserved; the date of the document (HGV: early 5th centur
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Yale.1.60-1,Oxyrhynchus,6-5 BC,"on the Sebaste day of Epeiph, year 25 of Augustus (= June/July 5 BC)",Dionysius son of Chaeremon,Gaius Iulius Carus,102,drachma (silver),,"Source: P.Yale 1 60 (https://papyri.info/ddbdp/p.yale;1;60)
+ALD-P.Yale.1.60-1,Oxyrhynchus,6-5 BC,0.00-0.90,Dionysius son of Chaeremon,Gaius Iulius Carus,102,drachma (silver),,"Source: P.Yale 1 60 (https://papyri.info/ddbdp/p.yale;1;60)
 
 Original Text:
 (recto)
@@ -15806,7 +15806,7 @@ Date: the loan was made in Payni, year 9 of Nero (= May/June AD 63) (ll. 6-10).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Yale.1.64-1,Oxyrhynchus,AD 74-75,within 60 days of notice,Aperos son of Diogenes,Thaesis daughter of Besas,212,drachma (silver),,"Source: P.Yale 1 64 (https://papyri.info/ddbdp/p.yale;1;64)
+ALD-P.Yale.1.64-1,Oxyrhynchus,AD 74-75,,Aperos son of Diogenes,Thaesis daughter of Besas,212,drachma (silver),,"Source: P.Yale 1 64 (https://papyri.info/ddbdp/p.yale;1;64)
 
 Original Text:
 1 ἔτ[ο]υς ἑβδόμου Αὐτοκράτορος̣ [Καίσαρος Οὐεσπασιανοῦ]
@@ -16055,7 +16055,7 @@ Date: year 26 (l. 3; the 6 partly legible) of Ptolemy VIII Euergetes II (= 145/1
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Yale.4.155-1,Oxyrhynchus,6-5 BC,"on Pachon 30, year 25 of Augustus (= 25 May 5 BC)",Apollonius son of Apollonius,,,drachma (silver),,"Source: P.Yale 4 155 col. i (https://papyri.info/ddbdp/p.yale;4;155coli)
+ALD-P.Yale.4.155-1,Oxyrhynchus,6-5 BC,0.00-0.73,Apollonius son of Apollonius,,,drachma (silver),,"Source: P.Yale 4 155 col. i (https://papyri.info/ddbdp/p.yale;4;155coli)
 
 Original Text:
 1 [Ἀπολλώ]ν̣ιος Ἀπολλωνίου Π̣έ̣ρσης τῆς ἐπιγον̣ῆ̣ς̣
@@ -18131,7 +18131,7 @@ Date: 3 days before the Ides of April, consuls M. Aquila Iulianus and P. Nonius 
 Place: done at Dicaearchia (Puteoli).
 
 Original text: Epigraphik-Datenbank Clauss / Slaby (EDCS), after G. Camodeca, Tabulae Pompeianae Sulpiciorum (Rome 1999); via LIST (Zenodo 10473706), licensed CC BY 4.0."
-ALD-Tac.Ann.6.17-1,Rome,AD 33,3,debtors (unnamed),Tiberius (emperor),100000000,sestertius,0,"Source: Tac. Ann. 6.17; Suet. Tib. 48.1 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi005.perseus-lat2:6.17/)
+ALD-Tac.Ann.6.17-1,Rome,AD 33,3.00,debtors (unnamed),Tiberius (emperor),100000000,sestertius,0,"Source: Tac. Ann. 6.17; Suet. Tib. 48.1 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi005.perseus-lat2:6.17/)
 
 Original Text:
 Tac. Ann. 6.17 Hinc inopia rei nummariae, commoto simul omnium aere alieno, et quia tot damnatis bonisque eorum divenditis signatum argentum fisco vel aerario attinebatur. ad hoc senatus praescripserat, duas quisque faenoris partis in agris per Italiam conlocaret. sed creditores in solidum appellabant nec decorum appellatis minuere fidem. ita primo concursatio et preces, dein strepere praetoris tribunal, eaque quae remedio quaesita, venditio et emptio, in contrarium mutari quia faeneratores omnem pecuniam mercandis agris condiderant. copiam vendendi secuta vilitate, quanto quis obaeratior, aegrius distrahebant, multique fortunis provolvebantur; eversio rei familiaris dignitatem ac famam praeceps dabat, donec tulit opem Caesar disposito per mensas milies sestertio factaque mutuandi copia sine usuris per triennium, si debitor populo in duplum praediis cavisset. sic refecta fides et paulatim privati quoque creditores reperti. neque emptio agrorum exercita ad formam senatus consulti, acribus, ut ferme talia, initiis, incurioso fine.
@@ -18191,7 +18191,7 @@ The Eleans said that the Thebans had borrowed ten talents from them for the expe
 Date: the Theban expedition into Arcadia and Laconia (winter 370/369 BC).
 
 Original text: Xenophon, Opera omnia, ed. E. C. Marchant (Oxford); Perseus Digital Library (canonical-greekLit), licensed CC BY-SA 4.0."
-ALD-ZPE.197.205.1-1,Bacchias,AD 150-200,in Payni of the current year,Peteoris son of Mysthes; Peteoris son of Peteoris; Orsenuphis son of Peteoris,[...] son of Turbon,300,drachma (silver),,"Source: ZPE 197 (2016) 205 no. 1 (https://papyri.info/ddbdp/zpe;197;205_1)
+ALD-ZPE.197.205.1-1,Bacchias,AD 150-200,,Peteoris son of Mysthes; Peteoris son of Peteoris; Orsenuphis son of Peteoris,[...] son of Turbon,300,drachma (silver),,"Source: ZPE 197 (2016) 205 no. 1 (https://papyri.info/ddbdp/zpe;197;205_1)
 
 Original Text:
 1 [...]

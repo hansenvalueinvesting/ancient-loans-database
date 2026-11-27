@@ -6,6 +6,9 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-11-27 (duration fix)**
+- Fix: duration (years) held the written term instead of a number in 5 Yale rows. Now ALD-P.Yale.1.60-1 0.00-0.90 and ALD-P.Yale.4.155-1 0.00-0.73 (loan day unknown within year 25 of Augustus). ALD-P.Dura.23-1 (until repayment), ALD-P.Yale.1.64-1 (60 days from notice) and ALD-ZPE.197.205.1-1 (document undated) are left blank because no number can be computed. The written term stays in the notes. Whole-year durations are now written with two decimals (1 -> 1.00) in ALD-P.Mich.10.585-1, 10.587-1, 12.635-1, ALD-P.Oxy.31.2586-1, 67.4596-1, 78.5169-1 and ALD-Tac.Ann.6.17-1.
+
 **2026-11-27 (Yale collection: re-editions added)**
 - Fix: the Yale pass had missed 54 Yale texts whose current edition is in another series (45 P.Dura texts in ChLA, 9 in Rom.Mil.Rec., 4 P.Yale texts in SB); all now read in full. No new rows (Dura Latin military rosters and fragments). To need_review.md: SB 12 11228 (= P.Yale 1 68), money and wheat lent with an antichretic lease that also pays off the capital. Not covered, no open text: P.Dura 54, 62; P.Yale 1 77, 78, 84 (re-editions without text); P.Yale Copt.
 
