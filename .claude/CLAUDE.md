@@ -17,7 +17,7 @@ below applies to any source as the database expands.
 - Never change inclusion rules, `reference/codebook.md`, field formats or the schema on your own. If a
   source raises a question the rules do not answer, ask Hansen; do not decide it and do not label
   your own choices as Hansen's.
-- Do not add tools, scripts or data files to the repo other than `ald.csv`, `need_review.md`, `coverage_log.md` and the archive `ald1.csv`. Working files live in the
+- Do not add tools, scripts or data files to the repo other than `ald.csv`, `need_review.md`, `coverage_log.md` and the archive `ald-old.csv`. Working files live in the
   session's scratch folder (they are lost when the session ends, so record results in `ald.csv` and
   the README change log).
 - Work on `main`; commit and push directly to `main` (Hansen, Oct 2026). Be concise and organized.
@@ -43,8 +43,8 @@ below applies to any source as the database expands.
   unnecessary descriptions"): texts read in full only, grouped by corpus (`## Latin literature (Perseus)`, `## Documents`)
   and author or series (`### Cicero`, alphabetical), one "- Title" per line; texts in progress marked "(IN PROGRESS)"; no
   other descriptions. Searched-only corpora (P.Oxy., P.Mich. by keyword/tag) are not listed. Update it with every batch.
-- **Archive: `ald1.csv`** (Hansen, Nov 2026: "empty out ald.csv so it starts blank, and move all current data into
-  ald1.csv just so we don't lose it in case i decide to shift back"): the 1,349 rows as of the restart, unchanged.
+- **Archive: `ald-old.csv`** (Hansen, Nov 2026: "empty out ald.csv so it starts blank, and move all current data into
+  ald-old.csv just so we don't lose it in case i decide to shift back"): the 1,349 rows as of the restart, unchanged.
   Not read by the site; do not edit it.
 - **Repo**: `README.md` (brief description + change log), `ald.csv`, `docs/` (GitHub Pages site),
   `reference/codebook.md`. The review ledger `reviewed.md` was removed (Hansen, Oct 2026); its last
@@ -299,7 +299,7 @@ by Claude under that grant (Roman-world pass):
 
 ## Status
 - Nov 2026 RESTART (Hansen): "clear all the data ... and restart building it in a more organized way". `ald.csv`
-  emptied (header only); all previous data in `ald1.csv`. New structure (Hansen): 10 fields, see Architecture and
+  emptied (header only); all previous data in `ald-old.csv`. New structure (Hansen): 10 fields, see Architecture and
   the codebook (period, source, source_url dropped; source now in notes; year renamed date). Site updated (place
   filter only; notes on the loan page, source line linked). New ID system decided (see Architecture).
   Building order (Hansen, Nov 2026): series by series, volume by volume; started with P.Oxy. 1. Source: papyri.info

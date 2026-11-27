@@ -1,6 +1,6 @@
 # ALD Codebook
 
-Field definitions for the Ancient Loans Database. The data is `ald.csv` (repository root), one row per loan, columns in the order below. The previous build (13 fields incl. period, currency, source_url, notes) is archived in `ald1.csv`; its codebook is in git history.
+Field definitions for the Ancient Loans Database. The data is `ald.csv` (repository root), one row per loan, columns in the order below. The previous build (13 fields incl. period, currency, source_url, notes) is archived in `ald-old.csv`; its codebook is in git history.
 
 ## General rules
 
