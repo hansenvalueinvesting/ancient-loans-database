@@ -11,6 +11,12 @@ below applies to any source as the database expands.
 - Errors (Hansen, Nov 2026): "if you ever notice something is wrong, look into it and correct it, don't need to ask me" -> fix it, log it in the README change log, and report it.
 - Scope (Hansen, Oct 2026): "this is a classics focused project, meaning greco roman". No cuneiform or
   other Near Eastern corpora.
+  Exception (Hansen, Nov 2026: "you know what, we'll add it. read through Yale's Babylon collection"; period chosen: "Neo-Babylonian
+  onward"): the Yale Babylonian Collection from the Neo-Babylonian period on (626 BC onward: Neo-Babylonian, Achaemenid,
+  Hellenistic, Sassanian; 2,355 tablets in CDLI). Open text: CDLI (cdli.earth JSON search, collection id 6) has
+  transliterations for only 5 of them (2 royal inscriptions, 1 funerary, 1 letter, 1 misdated Old Babylonian list; no loans);
+  ORACC (oracc.museum.upenn.edu, oracc.org) does not answer from the session; the CDLI bulk dump (github cdli-gh/data) is Git LFS,
+  not served here. Not yet covered.
 - Time period (Hansen, Nov 2026, running definition): the database covers the Mediterranean world of classical antiquity
   (exact date limits not yet set by Hansen). On the site in the tagline under the title (Hansen, Nov 2026): "Open working
   record of documented loans in the Mediterranean world of classical antiquity." (also the page's meta description).
