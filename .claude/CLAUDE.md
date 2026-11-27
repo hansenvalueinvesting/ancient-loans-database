@@ -11,6 +11,9 @@ below applies to any source as the database expands.
 - Errors (Hansen, Nov 2026): "if you ever notice something is wrong, look into it and correct it, don't need to ask me" -> fix it, log it in the README change log, and report it.
 - Scope (Hansen, Oct 2026): "this is a classics focused project, meaning greco roman". No cuneiform or
   other Near Eastern corpora.
+- Time period (Hansen, Nov 2026, running definition): the database covers the Mediterranean world of classical antiquity
+  (exact date limits not yet set by Hansen). On the site in the tagline under the title (Hansen, Nov 2026): "Open working
+  record of documented loans in the Mediterranean world of classical antiquity." (also the page's meta description).
 - Never change inclusion rules, `reference/codebook.md`, field formats or the schema on your own. If a
   source raises a question the rules do not answer, ask Hansen; do not decide it and do not label
   your own choices as Hansen's.
@@ -102,7 +105,7 @@ below applies to any source as the database expands.
 - Everything recorded must be true and verifiable in the source; empty = unknown; never guess.
 
 ### What counts (Hansen)
-WORKING DEFINITION (Hansen, Nov 2026: "apply your definition of a loan in our database ... and apply your method moving forward"; supersedes every rule below where they differ; shown on the site under "What is a loan?", `docs/index.html`: a small popup (native <dialog>, max 640 px wide, 80% of the screen high, scrolls inside) whose text is Hansen's draft (Nov 2026): definition, Testing Criteria, interest note, Evidence Standard; no table of borderline cases on the site):
+WORKING DEFINITION (Hansen, Nov 2026: "apply your definition of a loan in our database ... and apply your method moving forward"; supersedes every rule below where they differ; shown on the site under the button "Loans - Working Definition" (Hansen, Nov 2026; popup heading "What is a loan?"), `docs/index.html`: a small popup (native <dialog>, max 640 px wide, 80% of the screen high, scrolls inside) whose text is Hansen's draft (Nov 2026): definition, Testing Criteria, interest note, Evidence Standard; no table of borderline cases on the site):
 a loan = the lender transfers money or other fungible goods to the borrower, who takes ownership and may spend or consume them,
 and is obliged to return an equivalent quantity of the same kind later, with or without interest (Roman mutuum, Greek daneion).
 Test, all four: (1) transfer actually made (not promised, requested, planned); (2) the borrower may use/consume (loan of a specific
