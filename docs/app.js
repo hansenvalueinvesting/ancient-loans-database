@@ -236,7 +236,7 @@ function baseMap(el) {
 function drawMap(rows) {
   if (!window.L) return;
   if (!viz.map) {
-    viz.map = baseMap($('map')).fitBounds([[27, -9], [50, 44]]);   // the whole Mediterranean, at any screen width
+    viz.map = baseMap($('map')).fitBounds([[27.3, -3.5], [47, 38.3]]);   // opening view (Hansen, Nov 2026), scaled to any screen width
     viz.layer = L.layerGroup().addTo(viz.map);
     viz.map.on('zoomend', () => drawMap(viz.rows));
   }
@@ -488,7 +488,7 @@ if ($('loan')) {
   });
   $('btn-csv').addEventListener('click', downloadCsv);
   $('btn-zoom').addEventListener('click', () => { if (viz.chart && viz.chart.resetZoom) viz.chart.resetZoom(); });
-  $('btn-map-zoom').addEventListener('click', () => { if (viz.map) viz.map.fitBounds([[27, -9], [50, 44]]); });
+  $('btn-map-zoom').addEventListener('click', () => { if (viz.map) viz.map.fitBounds([[27.3, -3.5], [47, 38.3]]); });
   document.querySelectorAll('th[data-sort]').forEach((th) => th.addEventListener('click', () => {
     state.sortDir = state.sortKey === th.dataset.sort ? -state.sortDir : 1;
     state.sortKey = th.dataset.sort;
