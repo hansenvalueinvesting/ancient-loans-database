@@ -6,6 +6,9 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-11-27 (Yale collection: re-editions added)**
+- Fix: the Yale pass had missed 54 Yale texts whose current edition is in another series (45 P.Dura texts in ChLA, 9 in Rom.Mil.Rec., 4 P.Yale texts in SB); all now read in full. No new rows (Dura Latin military rosters and fragments). To need_review.md: SB 12 11228 (= P.Yale 1 68), money and wheat lent with an antichretic lease that also pays off the capital. Not covered, no open text: P.Dura 54, 62; P.Yale 1 77, 78, 84 (re-editions without text); P.Yale Copt.
+
 **2026-11-27 (Yale collection read in full)**
 - Yale (Beinecke) papyri read in full from papyri.info: P.Yale 1-4 (111 texts with an edition), P.Dura (57), and 185 Yale papyri published in SB and journals (353 texts). P.Yale Copt. has no open text and was not read.
 - 16 rows added (ALD-APF.60.201.3-1 to ALD-ZPE.197.205.1-1): P.Dura 17, 18, 20, 21, 22, 23 (loans on hypothec at Dura-Europos, Paliga and Ossa, incl. service or wine in place of interest), P.Yale 1 60, 63, 64, 65, 4 141, 4 155 (two drafts), APF 60 (2014) 201 no. 3, CdE 85 (2010) 377, ZPE 197 (2016) 205 no. 1.

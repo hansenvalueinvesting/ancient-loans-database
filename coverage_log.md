@@ -885,8 +885,8 @@ Texts read in full.
 - vols. 1-87
 
 ### Yale collection
-- P.Dura (texts with an edition: 57)
-- P.Yale 1-4
+- P.Dura (with the re-editions in ChLA, Rom.Mil.Rec. and SB)
+- P.Yale 1-4 (with the re-editions in SB)
 - Yale papyri in Aegyptus (6)
 - Yale papyri in AnalPap (1)
 - Yale papyri in APF (29)
