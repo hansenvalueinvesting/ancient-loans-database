@@ -872,6 +872,9 @@ Texts read in full.
 
 ## Documents
 
+### Iucundus tablets
+- CIL 4 3340,1-155
+
 ### Murecine tablets
 - TPSulp. 1-127
 

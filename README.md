@@ -6,6 +6,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-04 (Iucundus tablets)**
+- Read in full: the wax tablets of Lucius Caecilius Iucundus, Pompeii (CIL 4 3340,1-155; EDCS texts via LIST, CC BY 4.0). Almost all are receipts for auction proceeds paid out by Iucundus to sellers, or receipts from the colony's slave for rents and dues he paid (fullery, pasture, market); none are loans.
+- Added ALD-CIL.4.3340.154-1: Dicidia Margaris lends Poppaea Note 1,550 sesterces, secured by a fiduciary sale of two slaves (3340,154-155, AD 61, Pompeii). Pompeii added to the map.
+- To need_review.md: CIL 4 3340,151 (money paid on another's behalf, repayment not shown).
+
 **2026-11-27 (duration fix)**
 - Fix: duration (years) held the written term instead of a number in 5 Yale rows. Now ALD-P.Yale.1.60-1 0.00-0.90 and ALD-P.Yale.4.155-1 0.00-0.73 (loan day unknown within year 25 of Augustus). ALD-P.Dura.23-1 (until repayment), ALD-P.Yale.1.64-1 (60 days from notice) and ALD-ZPE.197.205.1-1 (document undated) are left blank because no number can be computed. The written term stays in the notes. Whole-year durations are now written with two decimals (1 -> 1.00) in ALD-P.Mich.10.585-1, 10.587-1, 12.635-1, ALD-P.Oxy.31.2586-1, 67.4596-1, 78.5169-1 and ALD-Tac.Ann.6.17-1.
 
