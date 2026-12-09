@@ -25,7 +25,7 @@ below applies to any source as the database expands.
 - Do not add tools, scripts or data files to the repo other than `ald.csv`, `need_review.md`, `coverage_log.md` and the archive `ald-old.csv`. Working files live in the
   session's scratch folder (they are lost when the session ends, so record results in `ald.csv` and
   the README change log).
-- Work on `main`; commit and push directly to `main` (Hansen, Oct 2026). Be concise and organized.
+- Work on `main`; commit and push directly to `main` (Hansen, Oct 2026; Dec 2026: "i want you to work directly on main"). A new session may start on a `claude/...` branch: switch to `main` first (`git checkout -B main origin/main`), never commit or push to the session branch. Be concise and organized.
 - Only one session should write to `ald.csv` at a time.
 - Keep this file current: when Hansen decides something, record it here (and in `reference/codebook.md`
   if it concerns a field). Log every data change in the README change log, most recent first (Hansen, Oct 2026).
