@@ -70,7 +70,7 @@ below applies to any source as the database expands.
   `<body data-page>` tells app.js which page it is). Look (Hansen: "the aesthetic looks AI generated. lets find a way to
   solve that"): one typeface, Gentium Book Plus (Google Fonts), black on white, underlined blue links, square corners, no
   shadows or filled cards, small-caps labels, tables ruled like a printed book, map and timeline dots #a3271f.
-  Top bar on every page: "Ancient Loans Database" + a small counter of the loans in the database (Hansen: "in small font,
+  Top bar on every page: the logo (the tab icon `docs/favicon.png`, 28 px; Hansen: "add the logo to the title, in the top left corner") + "Ancient Loans Database" + a small counter of the loans in the database (Hansen: "in small font,
   add a counter"; does not follow the filters) + menu Overview, Ledger, Coverage, then a GitHub icon with no text linking to the repository (Hansen: "to the right of coverage, add a little github icon (no text)") (no big page title repeating the name; no
   working definition in the menu). Rule (Hansen): "we should always indicate how many loans are in each visual" -> "n of N
   loans" beside the Map, Loans Over Time and Loans headings; captions exactly "n loans missing location." and "n loans
