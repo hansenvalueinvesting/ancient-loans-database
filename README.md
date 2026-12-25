@@ -6,6 +6,9 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-25 (last three dead source links replaced)**
+- Fix: ALD-Tac.Ann.6.17-1 and the need_review.md entry Tac. Ann. 2.34 now link to the chapter on the Perseus site (perseus.tufts.edu, the same Fisher 1906 text); ALD-Sid.Ep.4.24-1 links to book 4 of Sidonius' letters at The Latin Library (the letter is on that page; Scaife and the Perseus site do not carry Sidonius). All three tested. Every Scaife link in ald.csv and need_review.md now resolves.
+
 **2026-12-25 (source links repaired)**
 - Fix: the Scaife reader does not serve some edition numbers of the Perseus repository, so 42 source links were dead. Repointed to the edition Scaife serves, same passage, each tested: Cicero's letters (Fam., Att., QFr., ad Brut.: perseus-lat1), Livy (perseus-lat2), Augustine's letters (opp-lat2). ald.csv: 16 rows (ALD-Aug.Ep.61.1-1, ALD-Cic.Att.10.11.2-1, ALD-Cic.Att.11.11.2-1, ALD-Cic.Att.11.13.4-1, ALD-Cic.Att.11.13.4-2, ALD-Cic.Att.11.3.3-1, ALD-Cic.Att.16.15.5-1, ALD-Cic.Att.5.21.10-1, ALD-Cic.Att.6.1.3-1, ALD-Cic.Att.7.7.2-1, ALD-Cic.Att.8.6.4-1, ALD-Cic.Fam.1.7.6-1, ALD-Liv.23.21.5-1, ALD-Liv.31.13.2-1, ALD-Liv.32.2.2-1, ALD-Liv.6.20.6-1); need_review.md: the matching entries. Only the link changed; texts, translations and credit lines are as before.
 - Still dead, no Scaife edition exists: ALD-Tac.Ann.6.17-1, ALD-Sid.Ep.4.24-1 and one need_review.md entry (Tac. Ann. 2.34). Left as they are.

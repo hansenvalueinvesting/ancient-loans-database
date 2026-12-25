@@ -27,6 +27,7 @@ below applies to any source as the database expands.
   the README change log).
 - Work on `main`; commit and push directly to `main` (Hansen, Oct 2026; Dec 2026: "i want you to work directly on main"). A new session may start on a `claude/...` branch: switch to `main` first (`git checkout -B main origin/main`), never commit or push to the session branch. Be concise and organized.
 - Only one session should write to `ald.csv` at a time.
+- Source links must work (Hansen, Dec 2026: "find a source link that works"; "as you fill in these loans ... you will be saving sources and all this information as you go"): every row carries its source citation and a link, and the link is opened and tested when the row is entered (HTTP 200 and the passage on the page), not built from a pattern and assumed. The Scaife reader does not serve every edition in the Perseus repository (Dec 2026: 45 links were dead): if a Scaife link fails, use the edition Scaife serves, else the Perseus site (perseus.tufts.edu/hopper), else another site that shows the passage. The same for `need_review.md` and `coverage_log.md`. papyri.info has a bot check and cannot be tested from the session.
 - Keep this file current: when Hansen decides something, record it here (and in `reference/codebook.md`
   if it concerns a field). Log every data change in the README change log, most recent first (Hansen, Oct 2026).
 
