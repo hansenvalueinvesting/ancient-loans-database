@@ -6,6 +6,12 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-25 (P.Oxy. gap check: 6 rows added)**
+- Check (Hansen: "close the gap first"): a scan of all papyri.info texts (HGV subject "Darlehen" or loan vocabulary in the text) listed 127 P.Oxy. candidates not in `ald.csv`. 57 were already in `need_review.md`, 1 was already covered by a row (P.Oxy. 48 3394, the same borrowing as 48 3393); the other 62 documents were read again in full against the working definition, each reported loan checked against the Greek.
+- Added (6 rows, 5 documents): ALD-P.Oxy.14.1641-1 (80 drachmas, AD 68, habitation in place of interest), ALD-P.Oxy.33.2666-1 (city money of Oxyrhynchus lent to Achilleus, Bassus and Arsinoe; no sum), ALD-P.Oxy.46.3274-1 (debts of Didymus to moneylenders; no sum), ALD-P.Oxy.56.3874-1 and -2 (account entries "as a loan": 600 talents from Aphynchius, 20 talents to Ptoleminus), ALD-P.Oxy.85.5515-1 (139 artabas of wheat advanced by Athenaeus for the dues of Sinthonis). Dates and places not fixed by the text are left empty. 490 rows.
+- `need_review.md`: 10 added (P.Oxy. 1 71 deposit, 2 267 dowry in loan form, 6 910 seed advance in a lease, 12 1588, 17 2111, 22 2342, 50 3562, 62 4336, 72 4895, 75 5062).
+- Not loans, not listed: the other 46 documents (credit sales, deposits, sureties, advances with no repayment stated such as the estate accounts P.Oxy. 16 1912, 1913, 18 2195, bare mentions of lenders, fragments).
+
 **2026-12-25 (dates that were not the loan's own removed)**
 - Fix: date emptied in 9 literary rows that carried the year of the speech or letter although their own remark says the loan was made earlier (Hansen: "For places and dates, these should be accurate to the loan itself"; "I'd rather us leave things blank than put something inaccurate"): ALD-Apul.Apol.76-1 (was AD 158-159), ALD-Cic.Att.6.1.3-1 (50 BC), ALD-Cic.Att.10.11.2-1 (49 BC), ALD-Cic.Caecin.16-1 (69 BC), ALD-Cic.Flac.46-1, -46-2, -51-1, -56-1 (59 BC), ALD-Cic.Pis.86-1 (55 BC). The Date remark of each keeps the year of the speech or letter as the latest possible date.
 
