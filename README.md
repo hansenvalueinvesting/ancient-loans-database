@@ -6,6 +6,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-25 (source links repaired)**
+- Fix: the Scaife reader does not serve some edition numbers of the Perseus repository, so 42 source links were dead. Repointed to the edition Scaife serves, same passage, each tested: Cicero's letters (Fam., Att., QFr., ad Brut.: perseus-lat1), Livy (perseus-lat2), Augustine's letters (opp-lat2). ald.csv: 16 rows (ALD-Aug.Ep.61.1-1, ALD-Cic.Att.10.11.2-1, ALD-Cic.Att.11.11.2-1, ALD-Cic.Att.11.13.4-1, ALD-Cic.Att.11.13.4-2, ALD-Cic.Att.11.3.3-1, ALD-Cic.Att.16.15.5-1, ALD-Cic.Att.5.21.10-1, ALD-Cic.Att.6.1.3-1, ALD-Cic.Att.7.7.2-1, ALD-Cic.Att.8.6.4-1, ALD-Cic.Fam.1.7.6-1, ALD-Liv.23.21.5-1, ALD-Liv.31.13.2-1, ALD-Liv.32.2.2-1, ALD-Liv.6.20.6-1); need_review.md: the matching entries. Only the link changed; texts, translations and credit lines are as before.
+- Still dead, no Scaife edition exists: ALD-Tac.Ann.6.17-1, ALD-Sid.Ep.4.24-1 and one need_review.md entry (Tac. Ann. 2.34). Left as they are.
+- coverage_log.md: 34 links repaired the same way (28 to the edition Scaife serves; Tacitus Germania and Annales, Bede, Curtius, Sidonius Carmina and Epistulae to the Perseus source file on GitHub, as Scaife does not host them).
+
 **2026-12-25 (coverage log: dates checked, Location added, sorted earliest first)**
 - coverage_log.md: every Year checked against outside sources; 187 of the 688 literary dates changed (mostly narrowed from the author's working years to the work's own date: Demosthenes' private speeches, Isaeus, Lysias, Isocrates, Xenophon, Ausonius, Plautus, Nepos, Tertullian, Seneca, Plutarch's Moralia; the Historia Augusta lives moved to AD 395-425; Horace's collections given their years of writing), 60 could not be checked work by work and keep the author's working years. Document series and the Yale groups now carry the HGV date range of their texts. One text has no year ([Demad.]1, spurious, date unknown).
 - New column Location after Language (Hansen): where the text was written or the speech delivered; blank where unknown or written in several places (213 rows).

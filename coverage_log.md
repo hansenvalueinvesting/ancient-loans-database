@@ -211,9 +211,9 @@
 | Eunuchus (Ter.Eun.) | 161 BC | Terence | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0134.phi003.perseus-lat2/ |
 | Phormio (Ter.Phorm.) | 161 BC | Terence | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0134.phi004.perseus-lat2/ |
 | Adelphi (Ter.Ad.) | 160 BC | Terence | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0134.phi006.perseus-lat2/ |
-| De agricultura (Cato Agr.) | 170-149 BC | Cato | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0079.stoa001.perseus-lat1/ |
+| De agricultura (Cato Agr.) | 170-149 BC | Cato | Latin |  | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/stoa0079/stoa001/stoa0079.stoa001.perseus-lat1.xml |
 | Histories (Polyb.) | 167-118 BC | Polybius | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0543.tlg001.perseus-grc2/ |
-| De Inventione (Cic.Inv.rhet.) | 91-83 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2/ |
+| De Inventione (Cic.Inv.rhet.) | 91-83 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat1/ |
 | Pro P. Quinctio (Cic.Quinct.) | 81 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi001.perseus-lat2/ |
 | Pro S. Roscio Amerino (Cic.Rosc.Am.) | 80 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi002.perseus-lat2/ |
 | Pro M. Tullio (Cic.Tull.) | 72-71 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi006.perseus-lat2/ |
@@ -237,49 +237,49 @@
 | Cum Senatui Gratias Egit (Cic.Red.sen.) | 57 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi019.perseus-lat2/ |
 | De Domo Sua Ad Pontifices (Cic.Dom.) | 57 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi020.perseus-lat2/ |
 | De Rerum Natura (Lucr.) | 60-54 BC | Lucretius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0550.phi001.perseus-lat1/ |
-| Letters to his brother Quintus (Cic.QFr.) | 60-54 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi058.perseus-lat2/ |
+| Letters to his brother Quintus (Cic.QFr.) | 60-54 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi058.perseus-lat1/ |
 | Against Vatinius (Cic.Vat.) | 56 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi023.perseus-lat2/ |
 | De Haruspicum Responso In P. Clodium (Cic.Har.resp.) | 56 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi021.perseus-lat2/ |
 | De Provinciis Consularibus (Cic.Prov.cons.) | 56 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi025.perseus-lat2/ |
-| Letters to Atticus (Cic.Att.) | 68-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat2/ |
+| Letters to Atticus (Cic.Att.) | 68-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1/ |
 | Pro L. Cornelio Balbo (Cic.Balb.) | 56 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2/ |
 | Pro M. Caelio (Cic.Cael.) | 56 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi024.perseus-lat2/ |
 | Pro P. Sestio (Cic.Sest.) | 56 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi022.perseus-lat2/ |
 | In L. Calpurnium Pisonem (Cic.Pis.) | 55 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi027.perseus-lat2/ |
-| On Oratory (Cic.De or.) | 55 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2/ |
+| On Oratory (Cic.De or.) | 55 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat1/ |
 | Gallic War (Caes.BG) | 58-50 BC | Julius Caesar | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-lat2/ |
 | Pro Cn. Plancio (Cic.Planc.) | 54 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi028.perseus-lat2/ |
 | Pro M. Scauro (Cic.Scaur.) | 54 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi029.perseus-lat2/ |
 | Pro C. Rabirio Postumo (Cic.Rab.Post.) | 54-53 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi030.perseus-lat2/ |
-| De Republica (Cic.Rep.) | 54-51 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi043.perseus-lat2/ |
-| Letters to his Friends (Cic.Fam.) | 62-43 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2/ |
+| De Republica (Cic.Rep.) | 54-51 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi043.perseus-lat1/ |
+| Letters to his Friends (Cic.Fam.) | 62-43 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat1/ |
 | Pro T. Annio Milone (Cic.Mil.) | 52 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi031.perseus-lat2/ |
-| De Optimo Genere Oratorum (Cic.Opt.gen.) | 52-46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi041.perseus-lat2/ |
-| Partitiones Oratoriae (Cic.Part.or.) | 54-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi038.perseus-lat2/ |
+| De Optimo Genere Oratorum (Cic.Opt.gen.) | 52-46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi041.perseus-lat1/ |
+| Partitiones Oratoriae (Cic.Part.or.) | 54-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi038.perseus-lat1/ |
 | Civil War (Caes.BC) | 49-44 BC | Julius Caesar | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi002.perseus-lat2/ |
-| Brutus (Cic.Brut.) | 46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi039.perseus-lat2/ |
-| Orator (Cic.Orat.) | 46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi040.perseus-lat2/ |
-| Paradoxa Stoicorum (Cic.Parad.) | 46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi047.perseus-lat2/ |
+| Brutus (Cic.Brut.) | 46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi039.perseus-lat1/ |
+| Orator (Cic.Orat.) | 46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi040.perseus-lat1/ |
+| Paradoxa Stoicorum (Cic.Parad.) | 46 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi047.perseus-lat1/ |
 | Pro M. Marcello (Cic.Marcell.) | 46 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi032.perseus-lat2/ |
 | Pro Q. Ligario (Cic.Lig.) | 46 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi033.perseus-lat2/ |
-| Academica (Cic.Acad.post.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi045.perseus-lat2/ |
-| de Finibus Bonorum et Malorum (Cic.Fin.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2/ |
+| Academica (Cic.Acad.post.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi045.perseus-lat1/ |
+| de Finibus Bonorum et Malorum (Cic.Fin.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat1/ |
 | Historical Library (Diod.) | 60-30 BC | Diodorus Siculus | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0060.tlg001.perseus-grc4/ |
-| Lucullus (Cic.Luc.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi046.perseus-lat2/ |
+| Lucullus (Cic.Luc.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi046.perseus-lat1/ |
 | Pro Rege Deiotaro (Cic.Deiot.) | 45 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi034.perseus-lat2/ |
-| Timaeus (Cic.Tim.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi072.perseus-lat2/ |
-| Tusculanae Disputationes (Cic.Tusc.) | 45 BC | Cicero | Latin | Tusculum | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2/ |
-| De Divinatione (Cic.Div.) | 45-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi053.perseus-lat4/ |
-| De Natura Deorum (Cic.Nat.D.) | 45-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2/ |
+| Timaeus (Cic.Tim.) | 45 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi072.perseus-lat1/ |
+| Tusculanae Disputationes (Cic.Tusc.) | 45 BC | Cicero | Latin | Tusculum | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat1/ |
+| De Divinatione (Cic.Div.) | 45-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi053.perseus-lat1/ |
+| De Natura Deorum (Cic.Nat.D.) | 45-44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat1/ |
 | De Amicitia (Cic.Amic.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2/ |
-| De Fato (Cic.Fat.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi054.perseus-lat2/ |
-| De Officiis (Cic.Off.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2/ |
-| De Senectute (Cic.Sen.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2/ |
-| Topica (Cic.Top.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi042.perseus-lat2/ |
+| De Fato (Cic.Fat.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi054.perseus-lat1/ |
+| De Officiis (Cic.Off.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat1/ |
+| De Senectute (Cic.Sen.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat1/ |
+| Topica (Cic.Top.) | 44 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi042.perseus-lat1/ |
 | De Bello Alexandrino ([Caes.]B.Alex.) | 47-40 BC | Pseudo-Caesar | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0428.phi001.perseus-lat1/ |
 | Philippicae (Cic.Phil.) | 44-43 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2/ |
 | De Bello Africo ([Caes.]B.Afr.) | 46-40 BC | Pseudo-Caesar | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0426.phi001.perseus-lat1/ |
-| Letters to Brutus (Cic.Ad Brut.) | 43 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi059.perseus-lat2/ |
+| Letters to Brutus (Cic.Ad Brut.) | 43 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi059.perseus-lat1/ |
 | De Bello Hispaniensi ([Caes.]B.Hisp.) | 45-40 BC | Pseudo-Caesar | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0430.phi001.perseus-lat1/ |
 | Catilinae Coniuratio (Sall.Cat.) | 43-40 BC | Sallust | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0631.phi001.perseus-lat3/ |
 | Bellum Iugurthinum (Sall.Iug.) | 41-39 BC | Sallust | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0631.phi002.perseus-lat4/ |
@@ -313,7 +313,7 @@
 | De Regibus (Nep.Reg.) | 32-27 BC | Nepos | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0588.abo021.perseus-lat2/ |
 | Hamilcar (Nep.Ham.) | 32-27 BC | Nepos | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0588.abo022.perseus-lat2/ |
 | Hannibal (Nep.Hann.) | 32-27 BC | Nepos | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0588.abo023.perseus-lat2/ |
-| On Architecture (Vitr.De arch.) | 30-20 BC | Vitruvius | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1056.phi001.perseus-lat2/ |
+| On Architecture (Vitr.De arch.) | 30-20 BC | Vitruvius | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1056.phi001.perseus-lat1/ |
 | Elegiae (Tib.) | 30-19 BC | Tibullus | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0660.phi001.perseus-lat2/ |
 | Elegiae (Prop.) | 30-16 BC | Propertius | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0620.phi001.perseus-lat3/ |
 | Carmina (Hor.Carm.) | 30-13 BC | Horace | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0893.phi001.perseus-lat2/ |
@@ -428,8 +428,8 @@
 | Vitae decem oratorum (Plut.X.orat.) | AD 70-120 | Plutarch | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg121.perseus-grc2/ |
 | Life of Josephus (Joseph.Vit.) | AD 94-100 | Josephus | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0526.tlg002.perseus-grc2/ |
 | De Facie Quae in orbe Lunae Apparet (Plut.De fac.) | AD 75-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg126.perseus-grc2/ |
-| Agricola (Tac.Agr.) | AD 98 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi001.perseus-lat2/ |
-| Germania (Tac.Germ.) | AD 98 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi002.perseus-lat2/ |
+| Agricola (Tac.Agr.) | AD 98 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi001.perseus-lat1/ |
+| Germania (Tac.Germ.) | AD 98 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi002.perseus-lat1/ |
 | Against Apion (Joseph.Ap.) | AD 94-105 | Josephus | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0526.tlg003.perseus-grc2/ |
 | De Pythiae oraculis (Plut.De Pyth.or.) | AD 79-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg091.perseus-grc2/ |
 | De Sera Numinis Vindicta (Plut.De sera) | AD 79-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg107.perseus-grc2/ |
@@ -437,7 +437,7 @@
 | Yale papyri published in P.Bastianini, 1 text (P.Bastianini) | AD 1-200 |  |  |  |  |
 | De Defectu Oraculorum (Plut.De def.or.) | AD 83-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg092.perseus-grc2/ |
 | Epistulae (Plin.Ep.) | AD 97-112 | Pliny the Younger | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1318.phi001.perseus-lat1/ |
-| Dialogus (Tac.Dial.) | AD 100-110 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi003.perseus-lat2/ |
+| Dialogus (Tac.Dial.) | AD 100-110 | Tacitus | Latin | Rome | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi1351/phi003/phi1351.phi003.perseus-lat2.xml |
 | Historiae (Tac.Hist.) | AD 100-110 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi004.perseus-lat2/ |
 | De cohibenda ira (Plut.De cohib.ira) | AD 93-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg095.perseus-grc2/ |
 | De curiositate (Plut.De curios.) | AD 93-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg102.perseus-grc2/ |
@@ -516,7 +516,7 @@
 | De primo frigido (Plut.De prim.frig.) | AD 107-120 | Plutarch | Greek | Delphi | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg127.perseus-grc3/ |
 | De Tranquillitate Animi (Plut.De tranq.anim.) | AD 107-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg096.perseus-grc2/ |
 | Alexander (Plut.Alex.) | AD 110-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg047.perseus-grc2/ |
-| Annales (Tac.Ann.) | AD 110-120 | Tacitus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1351.phi005.perseus-lat2/ |
+| Annales (Tac.Ann.) | AD 110-120 | Tacitus | Latin | Rome | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi1351/phi005/phi1351.phi005.perseus-lat2.xml |
 | Caesar (Plut.Caes.) | AD 110-120 | Plutarch | Greek | Chaeronea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg048.perseus-grc2/ |
 | Saturae (Juv.) | AD 100-130 | Juvenal | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1276.phi001.perseus-lat2/ |
 | Yale papyri published in P.Bagnall, 1 text (P.Bagnall) | AD 116-117 |  |  |  |  |
@@ -663,13 +663,13 @@
 | Panegyricus dictus Manlio Theodoro consuli (Claud.Theod.) | AD 399 | Claudian | Latin | Mediolanum | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa013.perseus-lat2/ |
 | Carminum minorum corpusculum (Claud.Carm.min.) | AD 395-404 | Claudian | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa001.perseus-lat2/ |
 | de consulatu Stilichonis (Claud.Stil.) | AD 400 | Claudian | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa004.perseus-lat2/ |
-| De Re Coquinaria (Apic.) | AD 300-500 | Apicius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2003.phi001.perseus-lat1/ |
+| De Re Coquinaria (Apic.) | AD 300-500 | Apicius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2003.phi001.opp-lat3/ |
 | Yale papyri published in SB, 38 texts (SB) | AD 1-800 |  |  |  | https://papyri.info/browse/ddbdp/sb |
 | de Bello Gothico (Claud.Goth.) | AD 402 | Claudian | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa003.perseus-lat2/ |
 | Contra Orationem Symmachi (Prudent.C.Symm.) | AD 402-403 | Prudentius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0238.stoa007.perseus-lat2/ |
 | Panegyricus de sexto consulatu Honorii Augusti (Claud.VI Cons.Hon.) | AD 404 | Claudian | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa012.perseus-lat2/ |
 | Praefatio (Prudent.Praef.) | AD 405 | Prudentius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0238.stoa003.perseus-lat2/ |
-| Epistulae (Aug.Ep.) | AD 386-430 | Augustine | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0040.stoa011.perseus-lat2/ |
+| Epistulae (Aug.Ep.) | AD 386-430 | Augustine | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0040.stoa011.opp-lat2/ |
 | Alexander Severus (SHA.Alex.Sev.) | AD 395-425 | Scriptores Historiae Augustae | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2331.phi018.perseus-lat2/ |
 | Antoninus Caracalla (SHA.Carac.) | AD 395-425 | Scriptores Historiae Augustae | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2331.phi013.perseus-lat2/ |
 | Antoninus Geta (SHA.Geta) | AD 395-425 | Scriptores Historiae Augustae | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2331.phi014.perseus-lat2/ |
@@ -702,8 +702,8 @@
 | Verus (SHA.Verus) | AD 395-425 | Scriptores Historiae Augustae | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2331.phi005.perseus-lat2/ |
 | Yale papyri published in P.Worp, 1 text (P.Worp) | AD 433 |  |  |  |  |
 | Yale papyri published in P.Gascou, 1 text (P.Gascou) | AD 426-475 |  |  |  |  |
-| Carmina (Sid.Carm.) | AD 456-469 | Sidonius Apollinaris | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0261.stoa001.perseus-lat1/ |
-| Epistulae (Sid.Ep.) | AD 455-482 | Sidonius Apollinaris | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0261.stoa002.perseus-lat1/ |
+| Carmina (Sid.Carm.) | AD 456-469 | Sidonius Apollinaris | Latin |  | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/stoa0261/stoa001/stoa0261.stoa001.perseus-lat1.xml |
+| Epistulae (Sid.Ep.) | AD 455-482 | Sidonius Apollinaris | Latin |  | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat1.xml |
 | Liber De Persona et Duabus Naturis Contra Eutychen Et Nestorium (Boeth.C.Eut.) | AD 512-514 | Boethius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0058.stoa023.perseus-lat1/ |
 | De Fide Catholica (Boeth.Fid.cath.) | AD 512-523 | Boethius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0058.stoa006.perseus-lat1/ |
 | Quomodo Substantiae in Eo Quod Sint Bonae Sint Cum Non Sint Substantialia Bona (Boeth.Hebd.) | AD 512-523 | Boethius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0058.stoa003.perseus-lat1/ |
@@ -717,7 +717,7 @@
 | Yale papyri published in P.Ital., 1 text (P.Ital.) | AD 613-641 |  | Latin | Italy |  |
 | Yale papyri published in P.Mon.Apollo, 3 texts (P.Mon.Apollo) | AD 501-800 |  | Greek; Coptic | Egypt | https://papyri.info/browse/ddbdp/p.mon.apollo |
 | Yale papyri published in P.Bawit.Clackson, 12 texts (P.Bawit.Clackson) | AD 601-800 |  | Coptic | Egypt |  |
-| Historia Ecclesiastica Gentis Anglorum (Bede HE) | AD 731 | Bede | Latin | Jarrow | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0054.stoa006.perseus-lat1/ |
+| Historia Ecclesiastica Gentis Anglorum (Bede HE) | AD 731 | Bede | Latin | Jarrow | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/stoa0054/stoa006/stoa0054.stoa006.perseus-lat1.xml |
 | Yale papyri published in P.Brux.Bawit, 1 text (P.Brux.Bawit) | AD 701-800 |  |  |  |  |
 | Yale papyri published in P.Clackson, 3 texts (P.Clackson) | AD 701-800 |  |  |  |  |
 | Epitome historiarum (Vol. 1) (Zonar.) | AD 1118-1145 | Zonaras | Greek | Hagia Glykeria | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg3135.tlg001.opp-grc3/ |
