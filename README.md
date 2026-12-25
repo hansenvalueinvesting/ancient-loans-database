@@ -12,6 +12,7 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Ledger (`ledger.html`, new): filters in one row, the table, and the selected loan beside it with a "See details" button.
 - Coverage (`coverage.html`, new): the texts of `coverage_log.md` as a table with search, author and language filters.
 - Loan page: a one-sentence summary written from the fields, the fields as a list, the place on a map, and the original text beside its translation line by line. Where the notes say which lines hold the loan (48 loans), only those lines are shown (Hansen: "only show the lines for the loan, and remove the rest"); for the 50 loans whose text and translation are not divided into the same lines, the two are shown whole, side by side.
+- Top menu: a GitHub icon (no text) to the right of Coverage, linking to the repository (Hansen: "to the right of coverage, add a little github icon (no text)").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
 **2026-12-25 (papyrus source links repaired after the papyri.info redesign)**

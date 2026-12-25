@@ -135,3 +135,5 @@ dialog p, dialog ol, dialog ul { margin: 8px 0; }
   .loancols .mapbox { max-width: none; }
 }
 #coverage thead th { cursor: default; }
+.top nav { align-items: center; }
+.top nav a.gh { display: inline-flex; padding: 8px 0; }
