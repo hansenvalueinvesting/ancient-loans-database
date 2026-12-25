@@ -6,6 +6,10 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-25 (papyrus source links repaired after the papyri.info redesign)**
+- Fix (Hansen: "once i click into source i cant actually see text"): papyri.info now sends the old links (`papyri.info/ddbdp/<series;volume;number>`) to "historical edition" pages, and 67 of the 325 linked documents showed no text there. Every papyrus link now goes to the current text, `https://papyri.info/current/<number>` (the document's file number in the papyri.info data): 311 links in `ald.csv`, 139 in `need_review.md`. Each of the 325 new pages was opened in a browser: all load and show the Greek text, under the expected citation. IDs and citations are unchanged.
+- `coverage_log.md`: the 14 series links (`/browse/ddbdp/<series>`, now empty pages) changed to `/browse/editions/<series>`, or the series search page for single-volume series (P.Dura, P.Mich.Mchl., P.Pintaudi).
+
 **2026-12-25 (P.Oxy. gap check: 6 rows added)**
 - Check (Hansen: "close the gap first"): a scan of all papyri.info texts (HGV subject "Darlehen" or loan vocabulary in the text) listed 127 P.Oxy. candidates not in `ald.csv`. 57 were already in `need_review.md`, 1 was already covered by a row (P.Oxy. 48 3394, the same borrowing as 48 3393); the other 62 documents were read again in full against the working definition, each reported loan checked against the Greek.
 - Added (6 rows, 5 documents): ALD-P.Oxy.14.1641-1 (80 drachmas, AD 68, habitation in place of interest), ALD-P.Oxy.33.2666-1 (city money of Oxyrhynchus lent to Achilleus, Bassus and Arsinoe; no sum), ALD-P.Oxy.46.3274-1 (debts of Didymus to moneylenders; no sum), ALD-P.Oxy.56.3874-1 and -2 (account entries "as a loan": 600 talents from Aphynchius, 20 talents to Ptoleminus), ALD-P.Oxy.85.5515-1 (139 artabas of wheat advanced by Athenaeus for the dues of Sinthonis). Dates and places not fixed by the text are left empty. 490 rows.

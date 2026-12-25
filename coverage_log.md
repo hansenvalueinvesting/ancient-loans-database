@@ -344,9 +344,9 @@
 | De Consolatione ad Polybium (Sen.Polyb.) | AD 43-44 | Seneca | Latin | Corsica | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0255.stoa008.perseus-lat2/ |
 | Murecine tablets (archive of the Sulpicii) 1-127 (TPSulp.) | AD 26-61 |  | Latin; Greek | Puteoli | https://edcs.hist.uzh.ch/ |
 | De Ira (Sen.Ira) | AD 41-52 | Seneca | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0255.stoa010.perseus-lat2/ |
-| Dura-Europos papyri and parchments, with the re-editions in ChLA, Rom.Mil.Rec. and SB (P.Dura) | 200 BC-AD 300 |  | Greek; Latin | Europos | https://papyri.info/browse/ddbdp/p.dura |
+| Dura-Europos papyri and parchments, with the re-editions in ChLA, Rom.Mil.Rec. and SB (P.Dura) | 200 BC-AD 300 |  | Greek; Latin | Europos | https://papyri.info/search?COLLECTION=editions&SERIES=p.dura |
 | De Brevitate Vitae (Sen.Brev.vit.) | AD 49-55 | Seneca | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0255.stoa004.perseus-lat2/ |
-| Yale papyri published in P.Pintaudi, 1 text (P.Pintaudi) | AD 53 |  |  |  | https://papyri.info/browse/ddbdp/p.pintaudi |
+| Yale papyri published in P.Pintaudi, 1 text (P.Pintaudi) | AD 53 |  |  |  | https://papyri.info/search?COLLECTION=editions&SERIES=p.pintaudi |
 | De Constantia (Sen.Constant.) | AD 47-62 | Seneca | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0255.stoa009.perseus-lat2/ |
 | De Clementia (Sen.Clem.) | AD 55-56 | Seneca | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2/ |
 | De Tranquillitate Animi (Sen.Tranq.) | AD 49-62 | Seneca | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0255.stoa013.perseus-lat2/ |
@@ -527,7 +527,7 @@
 | Anabasis (Arr.Anab.) | AD 115-160 | Arrian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0074.tlg001.perseus-grc2/ |
 | Cynegeticus (Arr.Cyn.) | AD 115-160 | Arrian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0074.tlg003.perseus-grc2/ |
 | Indica (Arr.Ind.) | AD 115-160 | Arrian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0074.tlg002.perseus-grc2/ |
-| Michigan ostraca 1-4 (O.Mich.) | 325 BC-AD 600 |  | Greek | Karanis | https://papyri.info/browse/ddbdp/o.mich |
+| Michigan ostraca 1-4 (O.Mich.) | 325 BC-AD 600 |  | Greek | Karanis | https://papyri.info/browse/editions/o.mich |
 | Epitome Rerum Romanorum (Flor.) | AD 117-161 | Florus | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1242.phi001.perseus-lat1/ |
 | De Fato (Plut.De fato) | AD 101-200 | Plutarch | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0007.tlg108.perseus-grc2/ |
 | Yale papyri published in Aegyptus, 6 texts (Aegyptus) | AD 101-200 |  |  |  |  |
@@ -564,7 +564,7 @@
 | De Spectaculis (Tert.De spect.) | AD 197-200 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa027.perseus-lat2/ |
 | De Testimionio Animae (Tert.De test.anim.) | AD 197-200 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa028.opp-lat1/ |
 | Ad Martyras (Tert.Ad mart.) | AD 197-203 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa001.opp-lat1/ |
-| Yale papyri 1-4, with the re-editions in SB (P.Yale) | 300 BC-AD 700 |  | Greek |  | https://papyri.info/browse/ddbdp/p.yale |
+| Yale papyri 1-4, with the re-editions in SB (P.Yale) | 300 BC-AD 700 |  | Greek |  | https://papyri.info/browse/editions/p.yale |
 | De Patientia (Tert.De pat.) | AD 198-203 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa023.opp-lat1/ |
 | De Paenitentia (Tert.De paen.) | AD 198-204 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa021.opp-lat1/ |
 | De Cultu Feminarum (Tert.De cult.fem.) | AD 197-206 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa014.opp-lat1/ |
@@ -588,8 +588,8 @@
 | Deipnosophistae (Ath.) | AD 192-230 | Athenaeus | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0008.tlg001.perseus-grc4/ |
 | Ad Scapulam (Tert.Ad Scap.) | AD 212 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa003.opp-lat1/ |
 | De Fuga in Persecutione (Tert.De fug.) | AD 212-213 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa016.opp-lat1/ |
-| Michigan papyri 1-21 (P.Mich.) | 275 BC-AD 700 |  | Greek; Latin | Egypt | https://papyri.info/browse/ddbdp/p.mich |
-| Yale papyri published in ZPE, 36 texts (ZPE) | 225 BC-AD 650 |  |  |  | https://papyri.info/browse/ddbdp/zpe |
+| Michigan papyri 1-21 (P.Mich.) | 275 BC-AD 700 |  | Greek; Latin | Egypt | https://papyri.info/browse/editions/p.mich |
+| Yale papyri published in ZPE, 36 texts (ZPE) | 225 BC-AD 650 |  |  |  | https://papyri.info/browse/editions/zpe |
 | Adversus Praxean (Tert.Adv.Prax.) | AD 210-217 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa007.opp-lat1/ |
 | De Monogamia (Tert.De monog.) | AD 212-217 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa019.opp-lat1/ |
 | De Pudicitia (Tert.De pud.) | AD 210-222 | Tertullian | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0275.stoa025.opp-lat1/ |
@@ -599,19 +599,19 @@
 | Varia Historia (Ael.VH) | AD 200-235 | Aelian | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0545.tlg002.perseus-grc2/ |
 | Octavius (Min.Fel.Oct.) | AD 197-250 | Minucius Felix | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0203.stoa001.perseus-lat2/ |
 | Vitae philosophorum (Diog.Laert.) | AD 200-250 | Diogenes Laertius | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0004.tlg001.perseus-grc2/ |
-| Michigan Michael papyri (P.Mich.Mchl.) | AD 51-400 |  | Greek | Egypt | https://papyri.info/browse/ddbdp/p.mich.mchl |
+| Michigan Michael papyri (P.Mich.Mchl.) | AD 51-400 |  | Greek | Egypt | https://papyri.info/search?COLLECTION=editions&SERIES=p.mich.mchl |
 | Life of Apollonius of Tyana (Philostr.VA) | AD 217-238 | Philostratus | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0638.tlg001.perseus-grc2/ |
 | Lives of the Sophists (Philostr.VS) | AD 231-238 | Philostratus | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0638.tlg003.perseus-grc2/ |
-| Michigan papyri in Cairo 1-3 (P.Cair.Mich.) | AD 82-400 |  | Greek | Karanis | https://papyri.info/browse/ddbdp/p.cair.mich |
+| Michigan papyri in Cairo 1-3 (P.Cair.Mich.) | AD 82-400 |  | Greek | Karanis | https://papyri.info/browse/editions/p.cair.mich |
 | Yale papyri published in AnalPap, 1 text (AnalPap) | AD 201-300 |  |  |  |  |
-| Yale papyri published in BASP, 34 texts (BASP) | 200 BC-AD 800 |  |  |  | https://papyri.info/browse/ddbdp/basp |
+| Yale papyri published in BASP, 34 texts (BASP) | 200 BC-AD 800 |  |  |  | https://papyri.info/browse/editions/basp |
 | Ecclesiastical History (Euseb.Hist.eccl.) | AD 290-325 | Eusebius | Greek | Caesarea | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2018.tlg002.perseus-grc2/ |
 | Yale papyri published in JJP, 1 text (JJP) | AD 309 |  |  |  |  |
-| Yale papyri published in APF, 29 texts (APF) | 13 BC-AD 700 |  |  |  | https://papyri.info/browse/ddbdp/apf |
+| Yale papyri published in APF, 29 texts (APF) | 13 BC-AD 700 |  |  |  | https://papyri.info/browse/editions/apf |
 | Panegyric in Honor of the Emperor Constantius (Julian.Or.1) | AD 355-357 | Julian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2003.tlg001.perseus-grc2/ |
 | Panegyric on the Empress Eusebia (Julian.Or.3) | AD 356-357 | Julian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2003.tlg002.perseus-grc2/ |
 | The Heroic Deeds of the Emperor Constantius (Julian.Or.2) | AD 357-359 | Julian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2003.tlg003.perseus-grc2/ |
-| Oxyrhynchus papyri 1-87 (P.Oxy.) | 183 BC-AD 900 |  | Greek; Latin | Oxyrhynchus | https://papyri.info/browse/ddbdp/p.oxy |
+| Oxyrhynchus papyri 1-87 (P.Oxy.) | 183 BC-AD 900 |  | Greek; Latin | Oxyrhynchus | https://papyri.info/browse/editions/p.oxy |
 | Epistolae (Julian.Ep.) | AD 355-363 | Julian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2003.tlg013.perseus-grc2/ |
 | Letter to the Senate and People of Athens (Julian.Ep.ad Ath.) | AD 361 | Julian | Greek | Naissus | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2003.tlg005.perseus-grc2/ |
 | Misopogon (Julian.Mis.) | AD 363 | Julian | Greek | Antioch | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg2003.tlg012.perseus-grc2/ |
@@ -664,7 +664,7 @@
 | Carminum minorum corpusculum (Claud.Carm.min.) | AD 395-404 | Claudian | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa001.perseus-lat2/ |
 | de consulatu Stilichonis (Claud.Stil.) | AD 400 | Claudian | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa004.perseus-lat2/ |
 | De Re Coquinaria (Apic.) | AD 300-500 | Apicius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi2003.phi001.opp-lat3/ |
-| Yale papyri published in SB, 38 texts (SB) | AD 1-800 |  |  |  | https://papyri.info/browse/ddbdp/sb |
+| Yale papyri published in SB, 38 texts (SB) | AD 1-800 |  |  |  | https://papyri.info/browse/editions/sb |
 | de Bello Gothico (Claud.Goth.) | AD 402 | Claudian | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa003.perseus-lat2/ |
 | Contra Orationem Symmachi (Prudent.C.Symm.) | AD 402-403 | Prudentius | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0238.stoa007.perseus-lat2/ |
 | Panegyricus de sexto consulatu Honorii Augusti (Claud.VI Cons.Hon.) | AD 404 | Claudian | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0089.stoa012.perseus-lat2/ |
@@ -712,10 +712,10 @@
 | De consolatione philosophiae (Boeth.Cons.) | AD 523-524 | Boethius | Latin | Ticinum | https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0058.stoa001.perseus-lat2/ |
 | De Bellis (Procop.Bell.) | AD 545-554 | Procopius | Greek | Constantinople | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg4029.tlg001.perseus-grc2/ |
 | Historia Arcana (Procop.Arc.) | AD 550-558 | Procopius | Greek | Constantinople | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg4029.tlg002.perseus-grc2/ |
-| Yale papyri published in CdE, 1 text (CdE) | AD 566-567 |  |  |  | https://papyri.info/browse/ddbdp/cde |
+| Yale papyri published in CdE, 1 text (CdE) | AD 566-567 |  |  |  | https://papyri.info/browse/editions/cde |
 | Yale papyri published in P.Hoogendijk, 2 texts (P.Hoogendijk) | AD 429-800 |  |  |  |  |
 | Yale papyri published in P.Ital., 1 text (P.Ital.) | AD 613-641 |  | Latin | Italy |  |
-| Yale papyri published in P.Mon.Apollo, 3 texts (P.Mon.Apollo) | AD 501-800 |  | Greek; Coptic | Egypt | https://papyri.info/browse/ddbdp/p.mon.apollo |
+| Yale papyri published in P.Mon.Apollo, 3 texts (P.Mon.Apollo) | AD 501-800 |  | Greek; Coptic | Egypt | https://papyri.info/browse/editions/p.mon.apollo |
 | Yale papyri published in P.Bawit.Clackson, 12 texts (P.Bawit.Clackson) | AD 601-800 |  | Coptic | Egypt |  |
 | Historia Ecclesiastica Gentis Anglorum (Bede HE) | AD 731 | Bede | Latin | Jarrow | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/stoa0054/stoa006/stoa0054.stoa006.perseus-lat1.xml |
 | Yale papyri published in P.Brux.Bawit, 1 text (P.Brux.Bawit) | AD 701-800 |  |  |  |  |
