@@ -6,6 +6,9 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-24 (coverage log as a table)**
+- coverage_log.md rebuilt as one table (Hansen): Text (name + the abbreviation used in the database ids) | Year | Author | Language | Source Link; the same 720 entries as before, no headings, sorted by year from latest to earliest (a range by its midpoint). Year = when the text was written, a range where uncertain; left blank for the papyrus series and collections and for two speeches of unknown date (Andoc.4, [Demad.]1). No data change.
+
 **2026-12-04 (Iucundus tablets)**
 - Read in full: the wax tablets of Lucius Caecilius Iucundus, Pompeii (CIL 4 3340,1-155; EDCS texts via LIST, CC BY 4.0). Almost all are receipts for auction proceeds paid out by Iucundus to sellers, or receipts from the colony's slave for rents and dues he paid (fullery, pasture, market); none are loans.
 - Added ALD-CIL.4.3340.154-1: Dicidia Margaris lends Poppaea Note 1,550 sesterces, secured by a fiduciary sale of two slaves (3340,154-155, AD 61, Pompeii). Pompeii added to the map.

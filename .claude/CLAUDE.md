@@ -44,10 +44,14 @@ below applies to any source as the database expands.
   include. i can review them by hand"): loan-like transactions not entered. Format (Hansen, Nov 2026): only a table, no
   description, columns Source | Lines | Text (the passage: original, line by line with line numbers, copied by script from
   the edition, then an English translation) | Flagged for review (reason); one row per document or passage; most recent first.
-- **Coverage log: `coverage_log.md`** (Hansen, Nov 2026: "more organized, and easier to read, without cluttering with
-  unnecessary descriptions"): texts read in full only, grouped by corpus (`## Latin literature (Perseus)`, `## Documents`)
-  and author or series (`### Cicero`, alphabetical), one "- Title" per line; texts in progress marked "(IN PROGRESS)"; no
-  other descriptions. Searched-only corpora (P.Oxy., P.Mich. by keyword/tag) are not listed. Update it with every batch.
+- **Coverage log: `coverage_log.md`** (Hansen, Dec 2026: "i don't want all the headings or whatever, it should just be a
+  table"; "have it sorted by year from latest to earliest"; replaces the grouped list of Nov 2026): texts read in full
+  only; only a table, columns Text (name + abbreviation used for the database, e.g. `Letters to Atticus (Cic.Att.)`) |
+  Year | Author | Language | Source Link; one row per text; sorted by year, latest first (a range by its midpoint; no
+  year = at the bottom). Year = when the text was written, in the date formats of `ald.csv`; a range where the date is
+  uncertain (the author's working years when nothing closer is known); blank if unknown (papyrus series and collections:
+  not yet filled). Source Link = the edition read (Scaife reader; papyri.info series page). Searched-only corpora are not
+  listed. Update it with every batch.
 - **Archive: `ald-old.csv`** (Hansen, Nov 2026: "empty out ald.csv so it starts blank, and move all current data into
   ald-old.csv just so we don't lose it in case i decide to shift back"): the 1,349 rows as of the restart, unchanged.
   Not read by the site; do not edit it.
