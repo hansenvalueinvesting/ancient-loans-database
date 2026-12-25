@@ -22,7 +22,7 @@ below applies to any source as the database expands.
 - Never change inclusion rules, `reference/codebook.md`, field formats or the schema on your own. If a
   source raises a question the rules do not answer, ask Hansen; do not decide it and do not label
   your own choices as Hansen's.
-- Do not add tools, scripts or data files to the repo other than `ald.csv`, `need_review.md`, `coverage_log.md` and the archive `ald-old.csv`. Working files live in the
+- Do not add tools, scripts or data files to the repo other than `ald.csv`, `need_review.md` and `coverage_log.md`. Working files live in the
   session's scratch folder (they are lost when the session ends, so record results in `ald.csv` and
   the README change log).
 - Work on `main`; commit and push directly to `main` (Hansen, Oct 2026; Dec 2026: "i want you to work directly on main"). A new session may start on a `claude/...` branch: switch to `main` first (`git checkout -B main origin/main`), never commit or push to the session branch. Be concise and organized.
@@ -52,9 +52,8 @@ below applies to any source as the database expands.
   uncertain (the author's working years when nothing closer is known); blank if unknown (papyrus series and collections:
   not yet filled). Source Link = the edition read (Scaife reader; papyri.info series page). Searched-only corpora are not
   listed. Update it with every batch.
-- **Archive: `ald-old.csv`** (Hansen, Nov 2026: "empty out ald.csv so it starts blank, and move all current data into
-  ald-old.csv just so we don't lose it in case i decide to shift back"): the 1,349 rows as of the restart, unchanged.
-  Not read by the site; do not edit it.
+- **Archive: `ald-old.csv`**: deleted from the repo by Hansen on GitHub (Dec 2026). It held the 1,349 rows as of the
+  Nov 2026 restart; its last version is in git history (`git show f8a906f:ald-old.csv`). Do not restore it unless Hansen asks.
 - **Repo**: `README.md` (brief description + change log), `ald.csv`, `docs/` (GitHub Pages site),
   `reference/codebook.md`. The review ledger `reviewed.md` was removed (Hansen, Oct 2026); its last
   version is in git history (`git show 4d2672d:reviewed.md`).
