@@ -66,7 +66,7 @@ table.t tr.sel > * { background: #f0f0f0; }
 fieldset.facet { border: 0; border-top: 1px solid var(--ink); margin: 0; padding: 10px 0 0; display: flex; flex-direction: column; }
 fieldset.facet legend { float: left; width: 100%; padding: 0; margin-bottom: 4px; }
 .facet .list { clear: both; display: flex; flex-direction: column; max-height: 420px; overflow-y: auto; }
-.facet label { display: flex; align-items: baseline; gap: 8px; min-height: 28px; cursor: pointer; }
+.facet label { display: flex; flex-shrink: 0; align-items: baseline; gap: 8px; min-height: 28px; cursor: pointer; }   /* flex-shrink 0: a long name wraps onto a second line instead of running into the next one */
 .facet label input { margin: 0; position: relative; top: 1px; }
 .facet label span:first-of-type { flex: 1; }
 .facet label .n { color: var(--mut); font-variant-numeric: tabular-nums; }
