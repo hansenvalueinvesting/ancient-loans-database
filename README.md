@@ -6,6 +6,14 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-25 (site redesigned)**
+- Site (Hansen: "i want to change the design of the ancient loans database a bit. still keeping it professional, but also changing the way that things are laid out"; after the mock-ups: "great, i am happy with this design. make it happen"): three pages under one top bar, Overview, Ledger and Coverage, with the number of loans in the database beside the name. One typeface (Gentium Book Plus), black on white, tables ruled like a printed book; the look is in the new `docs/style.css`.
+- Overview (`index.html`): filters at the left (search, years, Location and Currency as checklists sorted by number of loans, unknown last; Currency is a new filter), a note under them opening the working definition; map and Loans Over Time side by side, then the table. Every visual says how many loans it shows (Hansen: "we should always indicate how many loans are in each visual"): "364 of 490 loans", "126 loans missing location.", "76 loans missing date.".
+- Ledger (`ledger.html`, new): filters in one row, the table, and the selected loan beside it with a "See details" button.
+- Coverage (`coverage.html`, new): the texts of `coverage_log.md` as a table with search, author and language filters.
+- Loan page: a one-sentence summary written from the fields, the fields as a list, the place on a map, and the original text beside its translation line by line. Where the notes say which lines hold the loan (48 loans), only those lines are shown (Hansen: "only show the lines for the loan, and remove the rest"); for the 50 loans whose text and translation are not divided into the same lines, the two are shown whole, side by side.
+- No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
+
 **2026-12-25 (papyrus source links repaired after the papyri.info redesign)**
 - Fix (Hansen: "once i click into source i cant actually see text"): papyri.info now sends the old links (`papyri.info/ddbdp/<series;volume;number>`) to "historical edition" pages, and 67 of the 325 linked documents showed no text there. Every papyrus link now goes to the current text, `https://papyri.info/current/<number>` (the document's file number in the papyri.info data): 311 links in `ald.csv`, 139 in `need_review.md`. Each of the 325 new pages was opened in a browser: all load and show the Greek text, under the expected citation. IDs and citations are unchanged.
 - `coverage_log.md`: the 14 series links (`/browse/ddbdp/<series>`, now empty pages) changed to `/browse/editions/<series>`, or the series search page for single-volume series (P.Dura, P.Mich.Mchl., P.Pintaudi).

@@ -1,10 +1,13 @@
-// The Ancient Loans Database — frontend for index.html (filters and loan table) and loan.html (one loan).
-// Reads ald.csv from the repository (CSV_URL in config.js).
+// The Ancient Loans Database: the script of every page. <body data-page> says which page it is:
+// overview (index.html: filters, map, timeline, table), ledger (ledger.html: table and the selected loan),
+// coverage (coverage.html: the texts read) and loan (loan.html: one loan). Looks: style.css.
+// Reads ald.csv and coverage_log.md from the repository (config.js).
 
-const { CSV_URL } = window.ALD_CONFIG;
+const { CSV_URL, COVERAGE_URL } = window.ALD_CONFIG;
+const PAGE = document.body.dataset.page;
 
 const $ = (id) => document.getElementById(id);
-const state = { all: [], picked: {}, keywords: new Set(), sortKey: 'id', sortDir: 1, shown: [] };
+const state = { all: [], picked: {}, keywords: new Set(), sortKey: 'id', sortDir: 1, shown: [], sel: null, open: {} };
 
 // CSV columns (in order) and the columns shown in the table.
 const COLS = ['id', 'place', 'date', 'duration (years)', 'borrower', 'lender', 'volume', 'currency', 'interest (%)', 'notes'];  // order set by Hansen (Nov 2026)
@@ -72,13 +75,16 @@ const fmtYear = (n) => (n < 0 ? `${-n} BC` : `AD ${n}`);
 // ---------- multi-select filters (type to search, pick several) ----------
 
 // Columns with a multi-select filter. A blank value is offered as BLANK[col].
-const MULTI = ['place'];
-const BLANK = { place: '(location unknown)' };
+// Overview: Location and Currency, as checklists. Ledger: Location, typed.
+const MULTI = PAGE === 'overview' ? ['place', 'currency'] : ['place'];
+const BLANK = { place: '(location unknown)', currency: '(currency unknown)' };
+const FACET_TOP = 6;   // a checklist shows its 6 largest values, then the unknown one; a link opens the rest
 const shownValue = (col, v) => (v === '' ? BLANK[col] : v);
 
 // Fill each filter's suggestion list with the values not yet picked, with their number of loans.
 function fillOptions() {
   MULTI.forEach((col) => {
+    if (!$(`dl-${col}`)) return drawFacet(col);
     const counts = new Map();
     state.all.forEach((l) => counts.set(l[col], (counts.get(l[col]) || 0) + 1));
     $(`dl-${col}`).innerHTML = [...counts].filter(([v]) => !state.picked[col].has(v))
@@ -87,10 +93,26 @@ function fillOptions() {
   });
 }
 
+// A checklist of a column's values (Hansen, Dec 2026): sorted by number of loans, the unknown one last.
+function drawFacet(col) {
+  const box = $(`facet-${col}`);
+  const counts = new Map();
+  state.all.forEach((l) => counts.set(l[col], (counts.get(l[col]) || 0) + 1));
+  const vals = [...counts].sort((a, b) => (a[0] === '') - (b[0] === '') || b[1] - a[1] || a[0].localeCompare(b[0]));
+  const named = vals.filter(([v]) => v !== '');
+  const top = new Set(named.slice(0, FACET_TOP).map(([v]) => v));
+  const shown = state.open[col] ? vals : vals.filter(([v]) => v === '' || top.has(v) || state.picked[col].has(v));
+  box.querySelector('.list').innerHTML = shown.map(([v, n]) =>
+    `<label><input type="checkbox" value="${esc(v)}"${state.picked[col].has(v) ? ' checked' : ''}><span>${esc(shownValue(col, v))}</span><span class="n">${n.toLocaleString()}</span></label>`).join('');
+  const more = box.querySelector('button');
+  more.hidden = named.length <= FACET_TOP;
+  more.textContent = state.open[col] ? 'Show fewer' : `All ${named.length.toLocaleString()} ${col === 'place' ? 'locations' : 'currencies'}`;
+}
+
 // Picked values, shown as buttons; clicking one removes it.
 function showPicked() {
   MULTI.forEach((col) => {
-    $(`picked-${col}`).innerHTML = [...state.picked[col]].map((v) =>
+    if ($(`picked-${col}`)) $(`picked-${col}`).innerHTML = [...state.picked[col]].map((v) =>
       `<button type="button" data-col="${col}" data-value="${esc(v)}" title="Remove">${esc(shownValue(col, v))} ×</button>`).join(' ');
   });
   $('picked-q').innerHTML = [...state.keywords].map((k) =>
@@ -108,12 +130,12 @@ function matchValue(col, text) {
 
 function pick(col, v) {
   state.picked[col].add(v);
-  $(`f-${col}`).value = '';
+  if ($(`f-${col}`)) $(`f-${col}`).value = '';
   update();
 }
 
 // ---------- filters in the URL (shareable links) ----------
-// #from=100 BC&to=AD 100&place=Oxyrhynchus|Tebtunis (Arsinoite nome)&q=Sarapion|talent
+// #from=100 BC&to=AD 100&place=Oxyrhynchus|Tebtunis&currency=drachma|talent&q=Sarapion|talent
 
 function writeHash() {
   const prm = new URLSearchParams();
@@ -164,7 +186,14 @@ const colLabel = (c) => (c === 'place' ? 'Location' : c[0].toUpperCase() + c.sli
 
 function setStatus(msg) {
   $('status').textContent = msg;
+  $('status').hidden = !msg;
 }
+// 'n of N loans': how many loans a visual or table shows (Hansen, Dec 2026: "we should always indicate how many loans are in each visual").
+const ofTotal = (n) => `${n.toLocaleString()} of ${state.all.length.toLocaleString()} loans`;
+const nLoans = (n) => `${n.toLocaleString()} loan${n === 1 ? '' : 's'}`;
+// Top bar: the number of loans in the database (does not follow the filters).
+const showTotal = (n) => { $('db-count').textContent = nLoans(n); };
+const DOT = '#a3271f', INK = '#111';
 
 // ---------- map and chart (index page) ----------
 
@@ -227,8 +256,7 @@ const spreadPx = (n) => DOT_GAP * Math.sqrt(Math.max(n - 1, 0)) + DOT_R;
 const kmPerPx = (lat, z) => (40075.016686 * Math.cos(lat * Math.PI / 180)) / (256 * 2 ** z);
 // A Leaflet map in el on the Digital Atlas of the Roman Empire (ancient place names).
 function baseMap(el) {
-  el.style.height = '420px';
-  const m = L.map(el, { zoomSnap: 0.25 });
+  const m = L.map(el, { zoomSnap: 0.25, fadeAnimation: false });
   L.tileLayer('https://dh.gu.se/tiles/imperium/{z}/{x}/{y}.png', {
     maxNativeZoom: 11, maxZoom: 15, attribution: '<a href="https://imperium.ahlfeldt.se/">Digital Atlas of the Roman Empire</a> (CC BY 4.0)',
   }).addTo(m);
@@ -253,7 +281,7 @@ function drawMap(rows) {
     const z = viz.map.getZoom();
     if (spreadPx(loans.length) * kmPerPx(p[0], z) > SPREAD_KM) {
       const n = loans.length;
-      L.circleMarker([p[0], p[1]], { radius: BLOB_MIN + (BLOB_MAX - BLOB_MIN) * Math.sqrt(n / nMax), weight: 1, color: '#123', fillColor: '#3388ff', fillOpacity: 0.7 })
+      L.circleMarker([p[0], p[1]], { radius: BLOB_MIN + (BLOB_MAX - BLOB_MIN) * Math.sqrt(n / nMax), weight: 1, color: INK, fillColor: DOT, fillOpacity: 0.75 })
         .bindTooltip(`${esc(place)}: ${n.toLocaleString()} loan${n === 1 ? '' : 's'} (click to zoom in)`)
         .on('click', () => {
           let zz = z;
@@ -267,13 +295,14 @@ function drawMap(rows) {
     loans.forEach((l, i) => {
       const r = DOT_GAP * Math.sqrt(i), a = i * 2.39996;   // golden angle
       const pos = viz.map.layerPointToLatLng(L.point(c.x + r * Math.cos(a), c.y + r * Math.sin(a)));
-      L.circleMarker(pos, { radius: DOT_R, weight: 1, color: '#123', fillColor: '#3388ff', fillOpacity: 0.9 })
+      L.circleMarker(pos, { radius: DOT_R, weight: 1, color: INK, fillColor: DOT, fillOpacity: 0.9 })
         .bindTooltip([esc(place), ...loanTip(l).map(esc)].join('<br>'))
         .on('click', () => openLoan(l))
         .addTo(viz.layer);
     });
   });
-  $('map-note').textContent = off ? `${off.toLocaleString()} loan${off === 1 ? '' : 's'} not on the map (location unknown or not yet located).` : '';
+  $('map-count').textContent = ofTotal(rows.length - off);
+  $('map-note').textContent = off ? `${nLoans(off)} missing location.` : '';
 }
 
 // Chart: a timeline with one dot per loan at its exact date (a date range at its middle). Only loans with the
@@ -295,11 +324,12 @@ function drawChart(rows) {
   const ymax = Math.max(3, ...points.map((p) => p.y)) + 1;
   const xmin = xs.length ? Math.floor(Math.min(...xs) / BIN) * BIN : 0, xmax = xs.length ? Math.ceil(Math.max(...xs) / BIN) * BIN : BIN;
   if (!viz.chart) {
-    $('chart-box').style.height = '420px';   // same height as the map beside it
-    $('chart-box').style.position = 'relative';
+    Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+    Chart.defaults.font.size = 13;
+    Chart.defaults.color = '#555';
     viz.chart = new Chart($('chart-time'), {
       type: 'scatter',
-      data: { datasets: [{ data: points, pointRadius: 4, pointHoverRadius: 6, backgroundColor: '#3388ff' }] },
+      data: { datasets: [{ data: points, pointRadius: 4, pointHoverRadius: 6, backgroundColor: DOT }] },
       options: {
         maintainAspectRatio: false, animation: false,
         plugins: {
@@ -327,7 +357,8 @@ function drawChart(rows) {
     viz.chart.update();
     if (viz.chart.resetZoom) viz.chart.resetZoom('none');
   }
-  $('chart-note').textContent = undated ? `${undated.toLocaleString()} undated loan${undated === 1 ? '' : 's'} not shown.` : '';
+  $('chart-count').textContent = ofTotal(dated.length);
+  $('chart-note').textContent = undated ? `${nLoans(undated)} missing date.` : '';
 }
 
 // ---------- filtering & table ----------
@@ -362,22 +393,68 @@ function sortRows(rows) {
   });
 }
 
+const numCol = (c) => c === 'duration (years)' || c === 'volume' || c === 'interest (%)';
 function render() {
   state.shown = sortRows(filtered());
+  if (PAGE === 'ledger' && !state.shown.some((l) => l.id === state.sel)) state.sel = state.shown[0]?.id ?? null;
   $('loans').querySelector('tbody').innerHTML = state.shown.map((l) => `
-    <tr><td><a href="loan.html?id=${encodeURIComponent(l.id)}">${esc(l.id)}</a></td>${
-      LIST_COLS.slice(1).map((c) => `<td>${cellHtml(l, c)}</td>`).join('')}</tr>`).join('');
+    <tr data-id="${esc(l.id)}"${l.id === state.sel ? ' class="sel"' : ''}><td><a href="loan.html?id=${encodeURIComponent(l.id)}">${esc(l.id)}</a></td>${
+      LIST_COLS.slice(1).map((c) => `<td${numCol(c) ? ' class="num"' : c === 'date' ? ' class="nw"' : ''}>${cellHtml(l, c)}</td>`).join('')}</tr>`).join('');
 
   document.querySelectorAll('th[data-sort]').forEach((th) => {
     th.dataset.label ||= th.textContent;
     th.textContent = th.dataset.label + (th.dataset.sort === state.sortKey ? (state.sortDir === 1 ? ' ▲' : ' ▼') : '');
   });
   const bad = ['f-from', 'f-to'].filter((id) => Number.isNaN(parseYear($(id).value)));
-  drawMap(state.shown);
-  drawChart(state.shown);
-  setStatus(bad.length
-    ? 'Year not understood: enter a year like 100 BC or AD 57.'
-    : `${state.shown.length.toLocaleString()} of ${state.all.length.toLocaleString()} loans`);
+  if (PAGE === 'overview') {
+    drawMap(state.shown);
+    drawChart(state.shown);
+    $('table-count').textContent = ofTotal(state.shown.length);
+    setStatus(bad.length ? 'Year not understood: enter a year like 100 BC or AD 57.' : '');
+  } else {
+    drawPanel();
+    setStatus(bad.length ? 'Year not understood: enter a year like 100 BC or AD 57.' : ofTotal(state.shown.length));
+  }
+}
+
+// ---------- notes ----------
+
+// A loan's notes, taken apart: source citation and link, original text, translation, the note lines and the credit line.
+function parseNotes(notes) {
+  const n = { cite: '', url: '', orig: [], trans: [], lines: [], credit: '' };
+  const m = notes.match(/^Source: (.+?) \((https?:\/\/[^\s)]+)\)$/m);
+  if (m) [, n.cite, n.url] = m;
+  const o = notes.indexOf('Original Text:\n'), t = notes.indexOf('\nEnglish translation:\n');
+  if (o < 0 || t < o) return n;
+  n.orig = notes.slice(o + 15, t).trim().split('\n');
+  const rest = notes.slice(t + 22).split('\n\n');
+  n.trans = rest[0].trim().split('\n');
+  const tail = rest.slice(1);
+  if (tail.length && tail[tail.length - 1].startsWith('Original text:')) n.credit = tail.pop();
+  n.lines = tail.join('\n').split('\n').filter(Boolean);
+  return n;
+}
+// The note line 'Loan in ll. 3-12; ...' (the lines of the loan within the text), if any.
+const loanLines = (n) => n.lines.find((s) => /^Loan in ll?\. ?\d/.test(s)) || '';
+
+// ---------- selected loan (ledger page) ----------
+
+function drawPanel() {
+  const l = state.shown.find((r) => r.id === state.sel);
+  if (!l) { $('panel').innerHTML = ''; return; }
+  const n = parseNotes(l.notes);
+  const row = (k, v) => (v ? `<div><dt>${k}</dt><dd>${v}</dd></div>` : '');
+  $('panel').innerHTML = `
+    <div><span class="sc">Selected loan</span><h2>${esc(l.id)}</h2></div>
+    <dl class="facts">${[
+      row('Location', esc(l.place)), row('Date', esc(l.date)), row('Duration', l['duration (years)'] && `${esc(l['duration (years)'])} years`),
+      row('Borrower', esc(l.borrower)), row('Lender', esc(l.lender)),
+      row('Volume', esc([fmtVolume(l.volume), l.currency].filter(Boolean).join(' '))),
+      row('Interest', l['interest (%)'] && `${esc(l['interest (%)'])}% a year`),
+      row('Source', n.url && `<a href="${n.url}" target="_blank" rel="noopener">${esc(n.cite)}</a>`),
+    ].join('')}</dl>
+    ${loanLines(n) ? `<p class="small">${esc(loanLines(n))}</p>` : ''}
+    <a class="btn dark" href="loan.html?id=${encodeURIComponent(l.id)}">See details</a>`;
 }
 
 // Filters changed: refresh picked values, suggestions, table and URL.
@@ -398,6 +475,7 @@ async function load() {
   const ye = state.all.map((l) => l.yearEnd).filter((y) => y != null);
   if (ys.length) $('f-from').placeholder = fmtYear(Math.min(...ys));
   if (ye.length) $('f-to').placeholder = fmtYear(Math.max(...ye));
+  showTotal(state.all.length);
   readHash();
   update();
 }
@@ -417,21 +495,104 @@ function downloadCsv() {
 
 // ---------- loan page ----------
 
+// '100' + 'drachma (silver)' -> '100 silver drachmas'; '23' + 'artaba (wheat)' -> '23 artabas of wheat'.
+// Anything else (several units, a lost part) is shown as written.
+function sumText(l) {
+  if (!l.volume) return '';
+  const m = l.currency.match(/^([a-z]+)(?: \(([a-z ]+)\))?$/);
+  if (!m || !/^\d+( \d+\/\d+)?$|^\d+\/\d+$/.test(l.volume)) {
+    const v = l.volume.split('; '), c = l.currency.split('; ');
+    return v.map((x, i) => [fmtVolume(x), c[i]].filter(Boolean).join(' ')).join(' and ');
+  }
+  const one = l.volume === '1' || /^\d+\/\d+$/.test(l.volume);
+  const unit = one ? m[1] : ({ denarius: 'denarii', sestertius: 'sestertii', solidus: 'solidi', as: 'asses', nomisma: 'nomismata' }[m[1]] || `${m[1]}s`);
+  const metal = ['silver', 'gold', 'copper', 'bronze'].includes(m[2]);
+  return `${fmtVolume(l.volume)} ${metal ? `${m[2]} ` : ''}${unit}${m[2] && !metal ? ` of ${m[2]}` : ''}`;
+}
+// One sentence from the fields; a field the source does not give is left out.
+function summary(l) {
+  const who = (s) => s.split('; ').join(' and ');
+  const sum = sumText(l);
+  let s;
+  if (l.lender && l.borrower) s = sum ? `${who(l.lender)} lent ${sum} to ${who(l.borrower)}` : `${who(l.lender)} made a loan to ${who(l.borrower)}`;
+  else if (l.borrower) s = `${who(l.borrower)} borrowed ${sum || 'on loan'}`;
+  else if (l.lender) s = `${who(l.lender)} lent ${sum || 'on loan'}`;
+  else if (sum) s = `A loan of ${sum}`;
+  else return '';
+  if (l.place) s += ` at ${l.place}`;
+  if (l.date) s += /^(AD \d+|\d+ BC)$/.test(l.date) ? ` in ${l.date}` : `, ${l.date}`;
+  const i = l['interest (%)'];
+  if (i) s += i === '0' ? ', interest-free' : `, at ${i}% a year`;
+  return `${s[0].toUpperCase()}${s.slice(1)}.`;
+}
+
+// Text lines '<label> <text>'; a line like '(2)' or '(verso)' marks a face, column or fragment.
+const splitLine = (s) => {
+  if (/^\([^)]*\)$/.test(s.trim())) return { mark: s.trim() };
+  const m = s.match(/^(\S+) (.*)$/);
+  return m && /\d/.test(m[1]) ? { no: m[1], text: m[2] } : { no: '', text: s };
+};
+// Original text beside the translation, line by line; only the lines of the loan when the notes say which they are
+// (Hansen, Dec 2026: "only show the lines for the loan, and remove the rest").
+function textHtml(n) {
+  const head = '<div class="hd"><span></span><span class="sc">Original text</span><span class="sc">English translation</span></div>';
+  if (n.orig.length !== n.trans.length) {
+    return `<div class="lines">${head}<div><span></span><span class="whole">${esc(n.orig.join('\n'))}</span><span class="whole">${esc(n.trans.join('\n'))}</span></div></div>`;
+  }
+  let rows = n.orig.map((s, i) => ({ o: splitLine(s), t: splitLine(n.trans[i]) }));
+  const m = loanLines(n).match(/^Loan in ll?\. ?(\d+)(?:-(\d+))?/);
+  if (m) {
+    const a = rows.findIndex((r) => r.o.no === m[1]);
+    const b = a < 0 ? -1 : rows.findIndex((r, i) => i >= a && r.o.no === (m[2] || m[1]));
+    if (b >= 0) rows = rows.slice(a, b + 1);
+  }
+  return `<div class="lines">${head}${rows.map(({ o, t }) => (o.mark
+    ? `<div><span></span><span class="mark">${esc(o.mark)}</span><span class="mark">${esc(t.mark ?? t.text ?? '')}</span></div>`
+    : `<div><span class="no">${esc(o.no)}</span><span>${esc(o.text)}</span><span>${esc(t.mark ?? t.text)}</span></div>`)).join('')}</div>`;
+}
+
 async function loadLoan() {
   const id = new URLSearchParams(location.search).get('id');
   if (!id) return setStatus('No loan ID given.');
   try {
-    const l = (await fetchLoans()).find((r) => r.id === id);
+    const all = await fetchLoans();
+    showTotal(all.length);
+    const l = all.find((r) => r.id === id);
     if (!l) return setStatus(`Loan ${id} not found.`);
     document.title = `${l.id} | Ancient Loans Database`;
+    const n = parseNotes(l.notes);
     $('loan-id').textContent = l.id;
-    $('loan').innerHTML = COLS.slice(1).map((c) =>
-      `<tr><th align="left">${colLabel(c)}</th><td>${cellHtml(l, c)}${c === 'place' ? '<div id="loan-map"></div>' : ''}</td></tr>`).join('');
-    // Under the location: a map with the place marked (if its coordinates are known).
+    if (n.url) $('loan-source').innerHTML = `<a class="btn" href="${n.url}" target="_blank" rel="noopener">View source: ${esc(n.cite)}</a>`;
+    $('loan-summary').textContent = summary(l);
+
+    // Facts: the columns, then the note lines 'Interest: ...', 'Term: ...', 'Date: ...', and the other loans of the same document.
+    const noted = (k) => n.lines.filter((s) => s.startsWith(`${k}: `)).map((s) => esc(s.slice(k.length + 2))).join('<br>');
+    const same = all.filter((r) => r.id !== l.id && n.cite && parseNotes(r.notes).cite === n.cite);
+    const row = (k, v) => (v ? `<div><dt>${k}</dt><dd>${v}</dd></div>` : '');
+    const facts = [
+      row('Location', esc(l.place)), row('Date', esc(l.date)), row('Duration', l['duration (years)'] && `${esc(l['duration (years)'])} years`),
+      row('Borrower', esc(l.borrower)), row('Lender', esc(l.lender)),
+      row('Volume', esc([fmtVolume(l.volume), l.currency].filter(Boolean).join(' '))),
+      row('Interest', l['interest (%)'] && `${esc(l['interest (%)'])}% a year`),
+      row('Written rate', noted('Interest')), row('Term', noted('Term')), row('Dated', noted('Date')),
+      row('Same document', same.map((r) => `<a href="loan.html?id=${encodeURIComponent(r.id)}">${esc(r.id)}</a>`).join(', ')),
+    ].join('');
+    const other = n.lines.filter((s) => !/^(Interest|Term|Date): /.test(s));
     const p = PLACES[l.place];
+    $('loan-body').innerHTML = `
+      <div class="page" style="padding: 0; gap: 28px">
+      <div class="loancols">
+        <dl class="facts">${facts}</dl>
+        ${p ? `<div class="mapbox"><div id="loan-map"></div><p class="small">${esc(l.place)}. <a href="https://pleiades.stoa.org/places/${p[2]}" target="_blank" rel="noopener">Pleiades ${p[2]}</a></p></div>` : ''}
+      </div>
+      ${n.orig.length ? `<section class="text"><h2>Text and translation</h2><div class="scroll">${textHtml(n)}</div></section>` : ''}
+      ${other.length ? `<p class="notes">${esc(other.join('\n'))}</p>` : ''}
+      ${n.credit ? `<p class="small credit">${esc(n.credit)}</p>` : ''}
+      </div>`;
+    // The place on the map (if its coordinates are known).
     if (p && window.L) {
       const m = baseMap($('loan-map')).setView([p[0], p[1]], 9);
-      L.circleMarker([p[0], p[1]], { radius: 7, weight: 1, color: '#123', fillColor: '#3388ff', fillOpacity: 0.9 })
+      L.circleMarker([p[0], p[1]], { radius: 7, weight: 1, color: INK, fillColor: DOT, fillOpacity: 0.9 })
         .bindTooltip(esc(l.place)).addTo(m);
     }
     setStatus('');
@@ -440,13 +601,61 @@ async function loadLoan() {
   }
 }
 
+// ---------- coverage page ----------
+
+// coverage_log.md is one table: Text | Year | Author | Language | Location | Source Link, earliest first.
+async function loadCoverage() {
+  fetchLoans().then((all) => showTotal(all.length)).catch(() => {});
+  let rows;
+  try {
+    const res = await fetch(COVERAGE_URL, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    rows = (await res.text()).split('\n').filter((s) => s.startsWith('|')).slice(2)
+      .map((s) => s.replace(/^\||\|\s*$/g, '').split('|').map((c) => c.trim()));
+  } catch (err) {
+    return setStatus(`Could not load data. ${err.message}`);
+  }
+  const count = (f) => rows.filter(f).length.toLocaleString();
+  const authors = [...new Set(rows.map((r) => r[2]).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  $('figs').innerHTML = [
+    [rows.length.toLocaleString(), 'texts read in full'], [count((r) => r[3] === 'Greek'), 'Greek'], [count((r) => r[3] === 'Latin'), 'Latin'],
+    [count((r) => r[3] !== 'Greek' && r[3] !== 'Latin'), 'other or not recorded'], [authors.length.toLocaleString(), 'authors'],
+  ].map(([n, k]) => `<div><b>${n}</b><span>${k}</span></div>`).join('');
+  $('dl-author').innerHTML = authors.map((a) => `<option value="${esc(a)}">`).join('');
+  $('c-lang').innerHTML += [...new Set(rows.map((r) => r[3]))].sort().map((v) => `<option value="${esc(v)}">${esc(v || '(not recorded)')}</option>`).join('').replace('<option value="">(', '<option value="-">(');
+  const site = (u) => (/scaife\.perseus/.test(u) ? 'Scaife reader' : /papyri\.info/.test(u) ? 'papyri.info' : /edcs\./.test(u) ? 'EDCS' : new URL(u).hostname.replace(/^www\./, ''));
+  const draw = () => {
+    const q = $('c-search').value.trim().toLowerCase(), a = $('c-author').value.trim().toLowerCase(), lang = $('c-lang').value;
+    const shown = rows.filter((r) => (!q || r[0].toLowerCase().includes(q)) && (!a || r[2].toLowerCase().includes(a))
+      && (!lang || r[3] === (lang === '-' ? '' : lang)));
+    $('coverage').querySelector('tbody').innerHTML = shown.map((r) => `<tr><td>${esc(r[0])}</td><td class="nw">${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${
+      /^https?:/.test(r[5]) ? `<a href="${esc(r[5])}" target="_blank" rel="noopener">${site(r[5])}</a>` : esc(r[5])}</td></tr>`).join('');
+    setStatus(`${shown.length.toLocaleString()} of ${rows.length.toLocaleString()} texts`);
+  };
+  ['c-search', 'c-author', 'c-lang'].forEach((id) => $(id).addEventListener('input', draw));
+  $('c-reset').addEventListener('click', () => { ['c-search', 'c-author', 'c-lang'].forEach((id) => { $(id).value = ''; }); draw(); });
+  draw();
+}
+
 // ---------- wiring ----------
 
-if ($('loan')) {
+if (PAGE === 'loan') {
   loadLoan();
+} else if (PAGE === 'coverage') {
+  loadCoverage();
 } else {
   MULTI.forEach((col) => {
     const input = $(`f-${col}`);
+    if (!input) {
+      // Checklist: ticking a value filters by it; the link under the list shows every value.
+      const box = $(`facet-${col}`);
+      box.addEventListener('change', (e) => {
+        state.picked[col][e.target.checked ? 'add' : 'delete'](e.target.value);
+        update();
+      });
+      box.querySelector('button').addEventListener('click', () => { state.open[col] = !state.open[col]; drawFacet(col); });
+      return;
+    }
     // A value chosen from the suggestion list is picked at once; Enter picks the best match of the typed text.
     input.addEventListener('input', () => {
       const v = matchValue(col, input.value);
@@ -482,14 +691,27 @@ if ($('loan')) {
     update();
   });
   $('btn-reset').addEventListener('click', () => {
-    ['f-from', 'f-to', 'f-search', ...MULTI.map((c) => `f-${c}`)].forEach((id) => { $(id).value = ''; });
+    ['f-from', 'f-to', 'f-search', ...MULTI.map((c) => `f-${c}`)].forEach((id) => { if ($(id)) $(id).value = ''; });
     MULTI.forEach((col) => state.picked[col].clear());
     state.keywords.clear();
     update();
   });
   $('btn-csv').addEventListener('click', downloadCsv);
-  $('btn-zoom').addEventListener('click', () => { if (viz.chart && viz.chart.resetZoom) viz.chart.resetZoom(); });
-  $('btn-map-zoom').addEventListener('click', () => { if (viz.map) viz.map.fitBounds([[27.3, -3.5], [47, 38.3]]); });
+  if (PAGE === 'overview') {
+    $('btn-zoom').addEventListener('click', () => { if (viz.chart && viz.chart.resetZoom) viz.chart.resetZoom(); });
+    $('btn-map-zoom').addEventListener('click', () => { if (viz.map) viz.map.fitBounds([[27.3, -3.5], [47, 38.3]]); });
+  } else {
+    // Ledger: a click on a row selects the loan (shown beside the table); on a phone it opens the loan page.
+    $('loans').querySelector('tbody').addEventListener('click', (e) => {
+      const tr = e.target.closest('tr');
+      if (!tr || e.target.closest('a')) return;
+      if (matchMedia('(max-width: 760px)').matches) { location.href = `loan.html?id=${encodeURIComponent(tr.dataset.id)}`; return; }
+      state.sel = tr.dataset.id;
+      $('loans').querySelectorAll('tr.sel').forEach((r) => r.classList.remove('sel'));
+      tr.classList.add('sel');
+      drawPanel();
+    });
+  }
   document.querySelectorAll('th[data-sort]').forEach((th) => th.addEventListener('click', () => {
     state.sortDir = state.sortKey === th.dataset.sort ? -state.sortDir : 1;
     state.sortKey = th.dataset.sort;

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ledger | Ancient Loans Database</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="style.css?v=2026-12-25">
+</head>
+<body data-page="ledger">
+  <header class="top"><div class="top-in">
+    <div class="brand"><p class="name"><a href="./">Ancient Loans Database</a></p><span id="db-count" class="small"></span></div>
+    <nav><a href="./">Overview</a><a href="ledger.html" aria-current="page">Ledger</a><a href="coverage.html">Coverage</a></nav>
+  </div></header>
+
+  <div class="page">
+    <div class="filters">
+      <label class="f grow">Search<input id="f-search" type="search" placeholder="Type a word, Enter to add"></label>
+      <label class="f grow">Location<input id="f-place" type="text" list="dl-place" placeholder="Type to search, Enter to add"></label>
+      <datalist id="dl-place"></datalist>
+      <label class="f">From year<input id="f-from" class="year" type="text"></label>
+      <label class="f">To year<input id="f-to" class="year" type="text"></label>
+      <button id="btn-reset" class="btn" type="button">Reset</button>
+      <button id="btn-csv" class="btn" type="button">Download CSV</button>
+    </div>
+    <div id="picked-q" class="picked"></div>
+    <div id="picked-place" class="picked"></div>
+    <p id="status" class="small" role="status">Loading…</p>
+
+    <div class="ledger">
+      <div class="tablebox">
+        <div class="scroll">
+        <table id="loans" class="t">
+          <thead>
+            <tr>
+              <th data-sort="id" style="width: 17%">ID</th>
+              <th data-sort="place" style="width: 11%">Location</th>
+              <th data-sort="date" style="width: 8%">Date</th>
+              <th data-sort="duration (years)" class="num" style="width: 8%">Duration (years)</th>
+              <th data-sort="borrower" style="width: 17%">Borrower</th>
+              <th data-sort="lender" style="width: 16%">Lender</th>
+              <th data-sort="volume" class="num" style="width: 7%">Volume</th>
+              <th data-sort="currency" style="width: 9%">Currency</th>
+              <th data-sort="interest (%)" class="num" style="width: 7%">Interest (%)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        </div>
+      </div>
+      <aside id="panel" class="panel" aria-label="Selected loan" aria-live="polite"></aside>
+    </div>
+
+    <footer>Data CC BY 4.0, code MIT.</footer>
+  </div>
+
+  <script src="config.js?v=2026-12-25"></script>
+  <script src="app.js?v=2026-12-25"></script>
+</body>
+</html>

@@ -64,7 +64,36 @@ below applies to any source as the database expands.
 - **Repo**: `README.md` (brief description + change log), `ald.csv`, `docs/` (GitHub Pages site),
   `reference/codebook.md`. The review ledger `reviewed.md` was removed (Hansen, Oct 2026); its last
   version is in git history (`git show 4d2672d:reviewed.md`).
-- Site: plain HTML + `docs/app.js`, no CSS (Hansen's preference). Reads `ald.csv` from the main
+- Site REDESIGN (Hansen, Dec 2026: "still keeping it professional, but also changing the way that things are laid out";
+  approved from mock-ups: "great, i am happy with this design. make it happen"; supersedes the layout notes below, the map,
+  timeline, search and URL behaviours below still hold): plain HTML + `docs/app.js` + `docs/style.css` (CSS is now used;
+  `<body data-page>` tells app.js which page it is). Look (Hansen: "the aesthetic looks AI generated. lets find a way to
+  solve that"): one typeface, Gentium Book Plus (Google Fonts), black on white, underlined blue links, square corners, no
+  shadows or filled cards, small-caps labels, tables ruled like a printed book, map and timeline dots #a3271f.
+  Top bar on every page: "Ancient Loans Database" + a small counter of the loans in the database (Hansen: "in small font,
+  add a counter"; does not follow the filters) + menu Overview, Ledger, Coverage (no big page title repeating the name; no
+  working definition in the menu). Rule (Hansen): "we should always indicate how many loans are in each visual" -> "n of N
+  loans" beside the Map, Loans Over Time and Loans headings; captions exactly "n loans missing location." and "n loans
+  missing date.".
+  Overview (`index.html`): tagline and contact note; filters at the left: Search (keywords), From/To year, Location and
+  Currency checklists (Hansen: "sorted by whichever currencies and locations have the most samples. with unknown being the
+  last one"; 6 largest + unknown shown, a link opens all; URL keys `place`, `currency`), then a small note "What counts as
+  a loan? See the working definition." opening the popup (Hansen: "just add it underneath the filters area, a small
+  note"); right: map and timeline side by side (340 px high; set in style.css), then the table with Download CSV.
+  Ledger (`ledger.html`): one row of filters (Search, Location typed, years, Reset, Download CSV), a small line "n of N
+  loans" (Hansen: no stats there), the table; clicking a row selects it and shows it beside the table with a "See details"
+  button (on phones the click opens the loan page); no map or timeline.
+  Coverage (`coverage.html`): heading only, no caption under it (Hansen), figures (texts, Greek, Latin, other, authors),
+  filters (Search, Author, Language), the table of `coverage_log.md` (read from the main branch, `COVERAGE_URL` in config.js).
+  Loan page (`loan.html`): "← All loans", ID, "View source" button, one sentence written from the fields, the fields as a
+  list plus the note lines `Interest:` (Written rate), `Term:`, `Date:` (Dated) and the other loans of the same source,
+  the place on a map with its Pleiades link, then original text beside translation line by line: only the loan's lines
+  when the notes have `Loan in ll. a-b` (Hansen: "only show the lines for the loan, and remove the rest"; no note about
+  line counts), the whole text otherwise; when text and translation have different line counts they are shown whole side
+  by side; other note lines and the credit line below.
+  Script and style tags carry a version (`?v=2026-12-25`): change it in all four pages whenever app.js, config.js or
+  style.css changes.
+- Site (before the Dec 2026 redesign): plain HTML + `docs/app.js`, no CSS. Reads `ald.csv` from the main
   branch (`CSV_URL` in `docs/config.js`). Main page = filters like the taxation database (Hansen,
   Oct 2026: "build the loans database filters to be like the taxation database"; catalogue tree
   removed): year range (from/to; a loan matches if its year range overlaps), Period, Place and

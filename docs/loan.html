@@ -4,22 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Loan | Ancient Loans Database</title>
-<link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css?v=2026-12-25">
 </head>
-<body>
-  <p><a href="./">← All loans</a></p>
-  <h1 id="loan-id">Loan</h1>
+<body data-page="loan">
+  <header class="top"><div class="top-in">
+    <div class="brand"><p class="name"><a href="./">Ancient Loans Database</a></p><span id="db-count" class="small"></span></div>
+    <nav><a href="./">Overview</a><a href="ledger.html">Ledger</a><a href="coverage.html">Coverage</a></nav>
+  </div></header>
 
-  <p id="status" role="status">Loading…</p>
+  <div class="page">
+    <div class="loanhead">
+      <a href="ledger.html">← All loans</a>
+      <div class="row"><h1 id="loan-id">Loan</h1><span id="loan-source"></span></div>
+      <p id="loan-summary" class="lead"></p>
+    </div>
+    <p id="status" class="small" role="status">Loading…</p>
+    <div id="loan-body"></div>
 
-  <table id="loan" border="1" cellpadding="4" cellspacing="0"></table>
-
-  <hr>
-  <p>Data CC BY 4.0, code MIT. Place coordinates: <a href="https://pleiades.stoa.org">Pleiades</a> (CC BY 3.0). Map: <a href="https://imperium.ahlfeldt.se/">Digital Atlas of the Roman Empire</a>, Johan Åhlfeldt (CC BY 4.0).</p>
+    <footer>Data CC BY 4.0, code MIT. Place coordinates: <a href="https://pleiades.stoa.org">Pleiades</a> (CC BY 3.0). Map: <a href="https://imperium.ahlfeldt.se/">Digital Atlas of the Roman Empire</a>, Johan Åhlfeldt (CC BY 4.0).</footer>
+  </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-  <script src="config.js?v=2026-11-24"></script>
-  <script src="app.js?v=2026-12-04"></script>
+  <script src="config.js?v=2026-12-25"></script>
+  <script src="app.js?v=2026-12-25"></script>
 </body>
 </html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coverage | Ancient Loans Database</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="style.css?v=2026-12-25">
+</head>
+<body data-page="coverage">
+  <header class="top"><div class="top-in">
+    <div class="brand"><p class="name"><a href="./">Ancient Loans Database</a></p><span id="db-count" class="small"></span></div>
+    <nav><a href="./">Overview</a><a href="ledger.html">Ledger</a><a href="coverage.html" aria-current="page">Coverage</a></nav>
+  </div></header>
+
+  <div class="page">
+    <h1>Coverage</h1>
+    <div id="figs" class="figs"></div>
+    <div class="filters">
+      <label class="f grow" style="max-width: 360px">Search<input id="c-search" type="search" placeholder="Title or abbreviation"></label>
+      <label class="f grow" style="max-width: 280px">Author<input id="c-author" type="text" list="dl-author" placeholder="Type to search"></label>
+      <datalist id="dl-author"></datalist>
+      <label class="f">Language<select id="c-lang" style="width: 150px"><option value="">All</option></select></label>
+      <button id="c-reset" class="btn" type="button">Reset</button>
+    </div>
+    <p id="status" class="small" role="status">Loading…</p>
+    <div class="scroll">
+    <table id="coverage" class="t">
+      <thead>
+        <tr>
+          <th data-col="0" style="width: 36%">Text</th>
+          <th data-col="1" style="width: 12%">Year</th>
+          <th data-col="2" style="width: 18%">Author</th>
+          <th data-col="3" style="width: 10%">Language</th>
+          <th data-col="4" style="width: 12%">Location</th>
+          <th data-col="5" style="width: 12%">Source Link</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    </div>
+
+    <footer>Data CC BY 4.0, code MIT.</footer>
+  </div>
+
+  <script src="config.js?v=2026-12-25"></script>
+  <script src="app.js?v=2026-12-25"></script>
+</body>
+</html>
