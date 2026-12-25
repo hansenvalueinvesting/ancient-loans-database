@@ -6,6 +6,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-25 (coverage log: dates checked, Location added, sorted earliest first)**
+- coverage_log.md: every Year checked against outside sources; 187 of the 688 literary dates changed (mostly narrowed from the author's working years to the work's own date: Demosthenes' private speeches, Isaeus, Lysias, Isocrates, Xenophon, Ausonius, Plautus, Nepos, Tertullian, Seneca, Plutarch's Moralia; the Historia Augusta lives moved to AD 395-425; Horace's collections given their years of writing), 60 could not be checked work by work and keep the author's working years. Document series and the Yale groups now carry the HGV date range of their texts. One text has no year ([Demad.]1, spurious, date unknown).
+- New column Location after Language (Hansen): where the text was written or the speech delivered; blank where unknown or written in several places (213 rows).
+- Sorted by year ascending (Hansen). No data change.
+
 **2026-12-24 (coverage log as a table)**
 - coverage_log.md rebuilt as one table (Hansen): Text (name + the abbreviation used in the database ids) | Year | Author | Language | Source Link; the same 720 entries as before, no headings, sorted by year from latest to earliest (a range by its midpoint). Year = when the text was written, a range where uncertain; left blank for the papyrus series and collections and for two speeches of unknown date (Andoc.4, [Demad.]1). No data change.
 

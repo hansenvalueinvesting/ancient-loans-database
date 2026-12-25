@@ -45,13 +45,17 @@ below applies to any source as the database expands.
   description, columns Source | Lines | Text (the passage: original, line by line with line numbers, copied by script from
   the edition, then an English translation) | Flagged for review (reason); one row per document or passage; most recent first.
 - **Coverage log: `coverage_log.md`** (Hansen, Dec 2026: "i don't want all the headings or whatever, it should just be a
-  table"; "have it sorted by year from latest to earliest"; replaces the grouped list of Nov 2026): texts read in full
-  only; only a table, columns Text (name + abbreviation used for the database, e.g. `Letters to Atticus (Cic.Att.)`) |
-  Year | Author | Language | Source Link; one row per text; sorted by year, latest first (a range by its midpoint; no
-  year = at the bottom). Year = when the text was written, in the date formats of `ald.csv`; a range where the date is
-  uncertain (the author's working years when nothing closer is known); blank if unknown (papyrus series and collections:
-  not yet filled). Source Link = the edition read (Scaife reader; papyri.info series page). Searched-only corpora are not
-  listed. Update it with every batch.
+  table"; replaces the grouped list of Nov 2026): texts read in full only; only a table, columns Text (name +
+  abbreviation used for the database, e.g. `Letters to Atticus (Cic.Att.)`) | Year | Author | Language | Location |
+  Source Link (Location added by Hansen, Dec 2026: "add location after language"); one row per text; sorted by year
+  ascending, earliest first (Hansen, Dec 2026: "sort it ascending instead"; a range by its midpoint; no year = at the
+  bottom). Year = when the text was written, in the date formats of `ald.csv`; a range where the date is uncertain (the
+  author's working years when nothing closer is known); blank if unknown. Dates checked against outside sources (Dec
+  2026, Hansen: "check all the dates"; helper agents, mostly Wikipedia, Loeb introductions, Dobson's Greek Orators);
+  document series = the HGV date range of their texts. Location = where the text was written or the speech delivered
+  (Claude's reading of "location"; often inferred from where the author lived), ancient name; documents: where written
+  or found; blank if unknown or several places. Source Link = the edition read (Scaife reader; papyri.info series page).
+  Searched-only corpora are not listed. Update it with every batch.
 - **Archive: `ald-old.csv`**: deleted from the repo by Hansen on GitHub (Dec 2026). It held the 1,349 rows as of the
   Nov 2026 restart; its last version is in git history (`git show f8a906f:ald-old.csv`). Do not restore it unless Hansen asks.
 - **Repo**: `README.md` (brief description + change log), `ald.csv`, `docs/` (GitHub Pages site),
