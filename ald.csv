@@ -109,7 +109,7 @@ Interest: high interest; rate not stated (Plutarch: repaid double, 120,000 talen
 Date: Sulla's settlement of Asia (84 BC).
 
 Original text: Appian, Historia Romana, ed. L. Mendelssohn (Leipzig); Plutarch, Lives, ed. B. Perrin (Cambridge, Mass. and London); Perseus Digital Library (canonical-greekLit), licensed CC BY-SA 4.0."
-ALD-Apul.Apol.76-1,,AD 158-159,,Herennius Rufinus,creditor (unnamed),400000,sestertius,,"Source: Apul. Apol. 76, 92 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi1212.phi001.perseus-lat1:76/)
+ALD-Apul.Apol.76-1,,,,Herennius Rufinus,creditor (unnamed),400000,sestertius,,"Source: Apul. Apol. 76, 92 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi1212.phi001.perseus-lat1:76/)
 
 Original Text:
 76 Ceterum uxor iam propemodum uetula et effeta totam domum contumeliis alere abnuit; filia autem per adulescentulos ditiores inuitamento matris suae nequicquam circumlata, quibusdam etiam procis ad experiundum permissa, nisi in facilitatem Pontiani incidisset, fortasse an adhuc uidua ante quam nubta domi sedisset. Pontianus ei multum quidem dehortantibus nobis nuptiarum titulum falsum et imaginarium donauit, non nescius eam paulo ante, quam duceret, a quodam honestissimo iuuene, cui prius pacta fuerat, post satietatem derelictam. uenit igitur ad eum noua nupta secura et intrepida, pudore dispoliato, flore exsoleto, flammeo obsoleto, uirgo rursum post recens repudium, nomen potius adferens puellae quam integritatem. uectabatur octaphoro, uidistis profecto qui adfuistis, quam improba iuuenum circumspectatrix, quam inmodica sui ostentatrix. quis non disciplinam matris agnouit, cum in puella uideret immedicatum os et purpurissatas genas et inlices oculos. dos erat a creditore omnis ad terruncium pridie sumpta et quidem grandior quam domus exhausta et plena liberis postulabat.
@@ -121,7 +121,7 @@ English translation:
 
 Literary source: the passage is cited by section; each line is one section.
 Apuleius, defending himself on a charge of magic at Sabratha, says that his accuser's instigator Herennius Rufinus borrowed his daughter's whole dowry from a creditor the day before her wedding to Sicinius Pontianus (§76): 400,000 sesterces (§92).
-Date: not stated; the year of the speech (the proconsulship of Claudius Maximus, AD 158-159); the loan was made shortly before, before Pontianus' death.
+Date: not stated, left empty; the loan is earlier than the speech (the proconsulship of Claudius Maximus, AD 158-159); the loan was made shortly before, before Pontianus' death.
 
 Original text: Apuleius, Pro se de magia (Apologia), ed. R. Helm (Leipzig 1912); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
 ALD-Arist.Ath.Pol.16.2-1,Athens,561-528 BC,,poor farmers (unnamed),Peisistratus,,,,"Source: Arist. Ath. Pol. 16.2 (https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0086.tlg003.perseus-grc2:16.2/)
@@ -691,7 +691,7 @@ Date: the loan was made under the consuls Lentulus and Philippus (§11), i.e. 56
 Place: borrowed at Rome (§12).
 
 Original text: Cicero, Epistulae ad Atticum, ed. L. C. Purser (Oxford 1903); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Att.6.1.3-1,,50 BC,,Ariobarzanes III (king of Cappadocia),Gnaeus Pompeius Magnus,,,,"Source: Cic. Att. 6.1.3 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1:6.1.3/)
+ALD-Cic.Att.6.1.3-1,,,,Ariobarzanes III (king of Cappadocia),Gnaeus Pompeius Magnus,,,,"Source: Cic. Att. 6.1.3 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1:6.1.3/)
 
 Original Text:
 3 nunc venio ad Brutum quem ego omni studio te auctore sum complexus, quem etiam amare coeperam; sed ilico me revocavi, ne te offenderem. noli enim putare me quicquam maluisse quam ut mandatis satis facerem nec ulla de re plus laborasse. mandatorum autem mihi libellum dedit, isdemque de rebus tu mecum egeras. omnia sum diligentissime persecutus. primum ab Ariobarzane sic contendi ut talenta quae mihi pollicebatur illi daret. quoad mecum rex fuit, perbono loco res erat; post a Pompei procuratoribus sescentis premi coeptus est. Pompeius autem quom ob ceteras causas plus potest unus quam ceteri omnes, tum quod putatur ad bellum Parthicum esse venturus. ei tamen sic nunc solvitur, tricesimo quoque die talenta Attica xxxiii et hoc ex tributis. nec inde satis efficitur in usuram menstruam. sed Gnaeus noster clementer id fert; sorte caret, usura nec ea solida contentus est. alii neque solvit cuiquam nec potest solvere; nullum enim aerarium, nullum vectigal habet. Appi instituto tributa imperat. ea vix in faenus Pompei quod satis sit efficiunt. amici regis duo tresve perdivites sunt sed ii suum tam diligenter tenent quam ego aut tu. equidem non desino tamen per litteras rogare, suadere, accusare regem.
@@ -702,7 +702,7 @@ English translation:
 Literary source: the passage is cited by section; each line is one section.
 Pompeius' loan to King Ariobarzanes of Cappadocia: the king pays 33 Attic talents every thirty days out of taxes, which does not cover the monthly interest; Pompeius forgoes the principal (sors) for now. The king's debt to Brutus, in the same passage, is not called a loan (need_review.md).
 Interest: monthly interest (usura menstrua), not covered by the payments; no rate.
-Date: not stated; the year of the letter (Laodicea, 50 BC); the loan was made earlier.
+Date: not stated, left empty; the loan is earlier than the letter (Laodicea, 50 BC); the loan was made earlier.
 
 Original text: Cicero, Epistulae ad Atticum, ed. L. C. Purser (Oxford 1903); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
 ALD-Cic.Att.7.7.2-1,,54 BC,3.58,Philogenes,Marcus Tullius Cicero,,,,"Source: Cic. Att. 7.7.2 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1:7.7.2/)
@@ -732,7 +732,7 @@ Cicero's freedman and secretary Tiro, recovering from fever, borrowed from other
 Date: the year of the letter (Formiae, 49 BC).
 
 Original text: Cicero, Epistulae ad Atticum, ed. L. C. Purser (Oxford 1903); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Att.10.11.2-1,,49 BC,,son of Quintus Axius,Marcus Tullius Cicero,13000,sestertius,,"Source: Cic. Att. 10.11.2 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1:10.11.2/)
+ALD-Cic.Att.10.11.2-1,,,,son of Quintus Axius,Marcus Tullius Cicero,13000,sestertius,,"Source: Cic. Att. 10.11.2 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1:10.11.2/)
 
 Original Text:
 2 illa de ratione nummaria non sunt eius modi (saepe enim audio ex ipso) ut non cupiat tibi praestare et in eo laboret. sed si mihi Q. Axius in hac mea fuga HS ⅹ̅ⅰ̅ⅰ̅ⅰ̅ non reddit quae dedi eius filio mutua et utitur excusatione temporis, si Lepta, si ceteri, soleo mirari de nescio quis HS ⅹ̅ⅹ̅ cum audio ex illo se urgeri. vides enim profecto angustias. curari tamen ea tibi utique iubet. an existimas illum in isto genere lentulum aut restrictum? nemo est minus.
@@ -742,7 +742,7 @@ English translation:
 
 Literary source: the passage is cited by section; each line is one section.
 Cicero complains that Quintus Axius does not repay the 13,000 sesterces Cicero lent his son; in Att. 10.15.4 the sum is twelve thousand.
-Date: not stated; the year of the letter (Cumae, 49 BC); the loan was made earlier.
+Date: not stated, left empty; the loan is earlier than the letter (Cumae, 49 BC); the loan was made earlier.
 
 Original text: Cicero, Epistulae ad Atticum, ed. L. C. Purser (Oxford 1903); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
 ALD-Cic.Att.11.3.3-1,,48 BC,,Gnaeus Pompeius Magnus,Marcus Tullius Cicero,,,,"Source: Cic. Att. 11.3.3 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat1:11.3.3/)
@@ -811,7 +811,7 @@ Interest: ""at most unfair interest"" (iniquissimo faenore); no rate.
 Date: the year of the letter (44 BC).
 
 Original text: Cicero, Epistulae ad Atticum, ed. L. C. Purser (Oxford 1903); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Caecin.16-1,Rome,69 BC,,Sextus Aebutius,banker (unnamed),,,,"Source: Cic. Caecin. 16-17 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:16-17/)
+ALD-Cic.Caecin.16-1,Rome,,,Sextus Aebutius,banker (unnamed),,,,"Source: Cic. Caecin. 16-17 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:16-17/)
 
 Original Text:
 16 recte attenditis. Aebutio negotium datur. adest ad tabulam, licetur Aebutius; deterrentur emptores multi partim gratia Caesenniae, partim etiam pretio. fundus addicitur Aebutio; pecuniam argentario promittit Aebutius; quo testimonio nunc vir optimus utitur sibi emptum esse. quasi vero aut nos ei negemus addictum aut tum quisquam fuerit qui dubitaret quin emeretur Caesenniae, cum id plerique scirent, omnes fere audissent, qui non audisset, is coniectura adsequi posset, cum pecunia Caesenniae ex illa hereditate deberetur, eam porro in praediis conlocari maxime expediret, essent autem praedia quae mulieri maxime convenirent, ea venirent, liceretur is quem Caesenniae dare operam nemo miraretur, sibi emere nemo posset suspicari. hac emptione facta pecunia solvitur a Caesennia;
@@ -822,7 +822,7 @@ English translation:
 
 Literary source: the passage is cited by section; each line is one section.
 At the auction of a farm bought for Caesennia, Aebutius made the purchase and promised the money to the banker; the banker's accounts show the money paid out to Aebutius (expensa lata) and repaid (accepta relata), Caesennia paying it. The sum is not given.
-Date: not stated; the year of the speech (69 BC); the purchase was made some years earlier.
+Date: not stated, left empty; the loan is earlier than the speech (69 BC); the purchase was made some years earlier.
 Place: Rome; the auction at which the money was promised was held at Rome (Caecin. 15: constituta auctio Romae).
 
 Original text: Cicero, Pro A. Caecina, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
@@ -839,7 +839,7 @@ Friends of Publius Lentulus Spinther, governor of Cilicia, had lent money to Kin
 Date: not stated; the year of the letter (56 BC); the loans were made during Lentulus' command in Cilicia.
 
 Original text: Cicero, Epistulae ad familiares, ed. L. C. Purser (Oxford 1901); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Flac.46-1,Rome,59 BC,,Heraclides,Sextus Stloga,,,,"Source: Cic. Flac. 46 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:46-48/)
+ALD-Cic.Flac.46-1,Rome,,,Heraclides,Sextus Stloga,,,,"Source: Cic. Flac. 46 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:46-48/)
 
 Original Text:
 46 atque ut eius impudentiam perspicere possitis, causam ipsam quae levissimi hominis animum in Flaccum incitavit, quaeso, cognoscite. fundum Cymaeum Romae mercatus est de pupillo Meculonio. Cum verbis se locupletem faceret, haberet nihil praeter illam impudentiam quam videtis, pecuniam sumpsit mutuam a Sex. Stloga, iudice hoc nostro, primario viro, qui et rem agnoscit neque hominem ignorat; qui tamen credidit P. Fulvi Nerati, lectissimi hominis, fide. ei cum solveret, sumpsit a C. M. Fufiis, equitibus Romanis, primariis viris. hic hercule cornici oculum, ut dicitur. nam hunc Hermippum, hominem eruditum, civem suum, cui debebat esse notissimus, percussit. eius enim fide sumpsit a Fufiis. securus Hermippus Temnum proficiscitur, cum iste se pecuniam quam huius fide sumpserat a discipulis suis diceret Fufiis persoluturum.
@@ -853,11 +853,11 @@ English translation:
 
 Literary source: the passage is cited by section; each line is one section.
 Heraclides of Temnus, a rhetor, borrowed at Rome from Sextus Stloga on the credit (fides) of Publius Fulvius Neratus; to repay him he borrowed from the Fufii.
-Date: not stated; the year of the speech (59 BC); the loan was made some years earlier.
+Date: not stated, left empty; the loan is earlier than the speech (59 BC); the loan was made some years earlier.
 Place: at Rome (§§46, 48).
 
 Original text: Cicero, Pro L. Flacco, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Flac.46-2,Rome,59 BC,,Heraclides,Gaius Fufius; Marcus Fufius,,,,"Source: Cic. Flac. 46 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:46-48/)
+ALD-Cic.Flac.46-2,Rome,,,Heraclides,Gaius Fufius; Marcus Fufius,,,,"Source: Cic. Flac. 46 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:46-48/)
 
 Original Text:
 46 atque ut eius impudentiam perspicere possitis, causam ipsam quae levissimi hominis animum in Flaccum incitavit, quaeso, cognoscite. fundum Cymaeum Romae mercatus est de pupillo Meculonio. Cum verbis se locupletem faceret, haberet nihil praeter illam impudentiam quam videtis, pecuniam sumpsit mutuam a Sex. Stloga, iudice hoc nostro, primario viro, qui et rem agnoscit neque hominem ignorat; qui tamen credidit P. Fulvi Nerati, lectissimi hominis, fide. ei cum solveret, sumpsit a C. M. Fufiis, equitibus Romanis, primariis viris. hic hercule cornici oculum, ut dicitur. nam hunc Hermippum, hominem eruditum, civem suum, cui debebat esse notissimus, percussit. eius enim fide sumpsit a Fufiis. securus Hermippus Temnum proficiscitur, cum iste se pecuniam quam huius fide sumpserat a discipulis suis diceret Fufiis persoluturum.
@@ -871,11 +871,11 @@ English translation:
 
 Literary source: the passage is cited by section; each line is one section.
 Heraclides of Temnus borrowed from the Roman knights Gaius and Marcus Fufius to repay Sextus Stloga, on the credit of his fellow citizen Hermippus, who later paid the Fufii himself and won judgment against Heraclides before recuperators (§§47-48).
-Date: not stated; the year of the speech (59 BC); the loan was made some years earlier.
+Date: not stated, left empty; the loan is earlier than the speech (59 BC); the loan was made some years earlier.
 Place: at Rome (§48: ""any loan at all at Rome"").
 
 Original text: Cicero, Pro L. Flacco, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Flac.51-1,Apollonis,59 BC,,Lysanias,Decianus,,,,"Source: Cic. Flac. 51 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:51/)
+ALD-Cic.Flac.51-1,Apollonis,,,Lysanias,Decianus,,,,"Source: Cic. Flac. 51 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:51/)
 
 Original Text:
 51 venio ad Lysaniam eiusdem civitatis, peculiarem tuum, Deciane, testem; quem tu cum ephebum Temni cognosses, quia tum te nudus delectarat, semper nudum esse voluisti. abduxisti Temno Apollonidem; pecuniam adulescentulo grandi faenore, fiducia tamen accepta, occupavisti. hanc fiduciam commissam tibi dicis; tenes hodie ac possides. Eum tu testem spe recuperandi fundi paterni venire ad testimonium dicendum coegisti; qui quoniam testimonium nondum dixit, quidnam sit dicturus exspecto. Novi genus hominum, novi consuetudinem, novi libidinem. itaque, etsi teneo quid sit dicere paratus, nihil tamen contra disputabo prius quam dixerit. totum enim convertet atque alia finget. quam ob rem et ille servet quod paravit, et ego me ad id quod adtulerit integrum conservabo.
@@ -886,11 +886,11 @@ English translation:
 Literary source: the passage is cited by section; each line is one section.
 Decianus (the prosecutor's ally) took the young Lysanias of Temnus away from Temnus to Apollonis and lent him money at great interest, taking a fiducia on his father's farm, which he says was forfeited to him (""Apollonidem"" is the town Apollonis, not a person).
 Interest: ""at great interest"" (grandi faenore); no rate.
-Date: not stated; the year of the speech (59 BC); the loan was made earlier.
+Date: not stated, left empty; the loan is earlier than the speech (59 BC); the loan was made earlier.
 Place: Apollonis; Decianus lent the money after taking Lysanias from Temnus to Apollonis (51).
 
 Original text: Cicero, Pro L. Flacco, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Flac.56-1,Tralles,59 BC,,others (unnamed),Tralles (city),,,,"Source: Cic. Flac. 56, 59 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:56/)
+ALD-Cic.Flac.56-1,Tralles,,,others (unnamed),Tralles (city),,,,"Source: Cic. Flac. 56, 59 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi017.perseus-lat2:56/)
 
 Original Text:
 56 hanc te, inquit, capere non licuit. iam id videro, sed primum illud tenebo. queritur gravis, locuples, ornata civitas, quod non retinet alienum; spoliatam se dicit, quod id non habet quod eius non fuit. quid hoc impudentius dici aut fingi potest? delectum est oppidum, quo in oppido universa pecunia a tota Asia ad honores L. Flacci poneretur. haec pecunia tota ab honoribus translata est in quaestum et faenerationem; recuperata est multis post annis.
@@ -903,7 +903,7 @@ English translation:
 Literary source: the passage is cited by section; each line is one section.
 The money collected throughout Asia for the honours of the elder Lucius Flaccus was deposited at Tralles; the people of Tralles lent it out at heavy interest for many years until it was recovered (by the younger Flaccus, 62 BC). Borrowers and sums not stated.
 Interest: heavy interest (gravi faenore); no rate.
-Date: not stated; the year of the speech (59 BC); the money had been out at interest for many years before 62 BC.
+Date: not stated, left empty; the loan is earlier than the speech (59 BC); the money had been out at interest for many years before 62 BC.
 Place: Tralles; the money was deposited in that town and lent out by the Trallians (56, 59).
 
 Original text: Cicero, Pro L. Flacco, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
@@ -933,7 +933,7 @@ In the slave war in Sicily Manius Aquilius gave the cities grain as a loan (mutu
 Date: Aquilius' command in the Sicilian slave war (consul 101 BC, proconsul to 99 BC).
 
 Original text: Cicero, De lege agraria, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
-ALD-Cic.Pis.86-1,,55 BC,,Apollonia (city),Fufidius,,,,"Source: Cic. Pis. 86 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi027.perseus-lat2:86/)
+ALD-Cic.Pis.86-1,,,,Apollonia (city),Fufidius,,,,"Source: Cic. Pis. 86 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi027.perseus-lat2:86/)
 
 Original Text:
 86 quid avaritiae, quae criminibus infinitis implicata est, summam nunc explicem? generatim ea quae maxime nota sunt dicam. nonne sestertium centiens et octogiens, quod quasi vasari nomine in venditione mei capitis ascripseras, ex aerario tibi attributum Romae in quaestu reliquisti? nonne, cum cc talenta tibi Apolloniatae Romae dedissent ne pecunias creditas solverent, ultro Fufidium, equitem Romanum, hominem ornatissimum, creditorem debitoribus suis addixisti? nonne, hiberna cum legato praefectoque tuo tradidisses, evertisti miseras funditus civitates, quae non solum bonis sunt exhaustae sed etiam nefarias libidinum contumelias turpitudinesque subierunt? qui modus tibi fuit frumenti aestimandi, qui honorarii? si quidem potest vi et metu extortum honorarium nominari. quod cum peraeque omnes, tum acerbissime Bottiaei, Byzantii, Cherronensus, Thessalonica sensit. Vnus tu dominus, unus aestimator, unus venditor tota in provincia per triennium frumenti omnis fuisti.
@@ -943,7 +943,7 @@ English translation:
 
 Literary source: the passage is cited by section; each line is one section.
 The people of Apollonia owed money lent to them by Fufidius, a Roman knight; they paid Piso 200 talents at Rome not to repay it, and Piso handed the creditor over to his debtors.
-Date: not stated; the year of the speech (55 BC); the loan was made before Piso's governorship of Macedonia (57-55 BC).
+Date: not stated, left empty; the loan is earlier than the speech (55 BC); the loan was made before Piso's governorship of Macedonia (57-55 BC).
 
 Original text: Cicero, In L. Calpurnium Pisonem, ed. A. C. Clark (Oxford 1909); Perseus Digital Library (canonical-latinLit), licensed CC BY-SA 4.0."
 ALD-Cic.Rab.Post.4-1,,80-58 BC,,Ptolemy XII Auletes (king of Egypt),Gaius Rabirius Postumus,,,,"Source: Cic. Rab. Post. 4 (https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi030.perseus-lat2:4-6/)
