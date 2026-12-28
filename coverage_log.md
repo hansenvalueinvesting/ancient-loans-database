@@ -185,6 +185,7 @@
 | Against Dionysodorus (Dem.56) | 323-322 BC | Demosthenes | Greek | Athens | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0014.tlg056.perseus-grc2/ |
 | Funeral Oration (Hyp.6) | 322 BC | Hyperides | Greek | Athens | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0030.tlg006.perseus-grc2/ |
 | Economics (Arist.Oec.) | 325-250 BC | Aristotle | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0086.tlg029.perseus-grc2/ |
+| Corpus Papyrorum Raineri 18, register of contract abstracts from Theogonis (CPR 18) | 232-231 BC |  | Greek | Theogonis | https://papyri.info/browse/editions/cpr |
 | Miles Gloriosus (Plaut.Mil.) | 206-204 BC | Plautus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0119.phi012.perseus-lat2/ |
 | Cistellaria (Plaut.Cist.) | 205-201 BC | Plautus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0119.phi007.perseus-lat2/ |
 | Stichus (Plaut.Stich.) | 200 BC | Plautus | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0119.phi018.perseus-lat2/ |
@@ -213,6 +214,8 @@
 | Adelphi (Ter.Ad.) | 160 BC | Terence | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0134.phi006.perseus-lat2/ |
 | De agricultura (Cato Agr.) | 170-149 BC | Cato | Latin |  | https://github.com/PerseusDL/canonical-latinLit/blob/master/data/stoa0079/stoa001/stoa0079.stoa001.perseus-lat1.xml |
 | Histories (Polyb.) | 167-118 BC | Polybius | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0543.tlg001.perseus-grc2/ |
+| Archive of Dionysius son of Cephalas, Greek texts (P.Dion.) | 175-104 BC |  | Greek | Acoris | https://papyri.info/search?COLLECTION=editions&SERIES=p.dion |
+| Adler papyri, Greek texts (P.Adl.) | 134-98 BC |  | Greek | Pathyris | https://papyri.info/search?COLLECTION=editions&SERIES=p.adl |
 | De Inventione (Cic.Inv.rhet.) | 91-83 BC | Cicero | Latin |  | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat1/ |
 | Pro P. Quinctio (Cic.Quinct.) | 81 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi001.perseus-lat2/ |
 | Pro S. Roscio Amerino (Cic.Rosc.Am.) | 80 BC | Cicero | Latin | Rome | https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi002.perseus-lat2/ |
@@ -548,6 +551,7 @@
 | Wars in Spain (App.Hisp.) | AD 145-165 | Appian | Greek | Rome | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0551.tlg007.perseus-grc2/ |
 | Nigrinus (Lucian.Nigr.) | AD 150-165 | Lucian | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0062.tlg007.perseus-grc2/ |
 | Apologia (Apul.Apol.) | AD 158-159 | Apuleius | Latin | Sabratha | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1212.phi001.perseus-lat1/ |
+| Karanis seed-loan receipts, Goodspeed (P.Kar.Goodsp.) | AD 158-159 |  | Greek | Karanis | https://papyri.info/search?COLLECTION=editions&SERIES=p.kar.goodsp |
 | Orationes 1-55 (Aristid.Or.) | AD 142-180 | Aelius Aristides | Greek |  | https://scaife.perseus.org/library/urn:cts:greekLit:tlg0284/ |
 | Description of Greece (Paus.) | AD 150-180 | Pausanias | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0525.tlg001.perseus-grc2/ |
 | Florida (Apul.Flor.) | AD 160-170 | Apuleius | Latin | Carthage | https://scaife.perseus.org/reader/urn:cts:latinLit:phi1212.phi003.perseus-lat2/ |
@@ -602,6 +606,7 @@
 | Michigan Michael papyri (P.Mich.Mchl.) | AD 51-400 |  | Greek | Egypt | https://papyri.info/search?COLLECTION=editions&SERIES=p.mich.mchl |
 | Life of Apollonius of Tyana (Philostr.VA) | AD 217-238 | Philostratus | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0638.tlg001.perseus-grc2/ |
 | Lives of the Sophists (Philostr.VS) | AD 231-238 | Philostratus | Greek |  | https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0638.tlg003.perseus-grc2/ |
+| Grenfell papyri 1-2 (P.Grenf.) | 240 BC-AD 719 |  | Greek |  | https://papyri.info/browse/editions/p.grenf |
 | Michigan papyri in Cairo 1-3 (P.Cair.Mich.) | AD 82-400 |  | Greek | Karanis | https://papyri.info/browse/editions/p.cair.mich |
 | Yale papyri published in AnalPap, 1 text (AnalPap) | AD 201-300 |  |  |  |  |
 | Yale papyri published in BASP, 34 texts (BASP) | 200 BC-AD 800 |  |  |  | https://papyri.info/browse/editions/basp |

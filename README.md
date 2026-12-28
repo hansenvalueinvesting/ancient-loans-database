@@ -17,6 +17,19 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-27 (expansion steps 1-6: Ptolemaic registers, Karanis seed receipts, four archives; 149 rows added)**
+- Hansen, on the proposed order of work: "Do them all". Read by helper agents against the working definition, every report checked against the text by a second agent, differences settled by Claude; original text copied by script from the edition; every link tested (opens, shows the text).
+- Added 149 rows (490 -> 639):
+  - P.Tebt. 3 815 (abstracts of contracts, Tebtunis, 223-222 BC): 8 rows; 3 passages to `need_review.md`.
+  - CPR 18 (register of contracts, Theogonis, 232-231 BC; all 36 texts read): 3 rows (7, 14, 16); 4 to `need_review.md`.
+  - P.Kar.Goodsp. (state seed-loan receipts, Karanis, AD 158-159; all 90 read): 56 rows (the receipts with the verb "I have received" preserved; the quantity of seed is usually not stated, so volume is empty); 35 to `need_review.md` (no receipt verb preserved).
+  - P.Dion. (archive of Dionysius son of Cephalas, Acoris, 116-104 BC; all 44 read): 18 rows; 5 to `need_review.md`. P.Dion. 30 and 31 are the repayments of the loans of P.Dion. 24 and 25 (not entered twice); P.Dion. 20 may be the same loan as P.Dion. 19 (to `need_review.md`).
+  - P.Grenf. 1-2 and P.Adl. (Greek) (Pathyris archives and other texts; all 150 read): 21 rows; 9 to `need_review.md`.
+  - P.Cair.Zen. (Zenon archive; 32 scout candidates read, not the whole series): 35 rows, many of them entries in accounts with one party or no place; 33 to `need_review.md` (incl. entries naming neither party).
+  - P.Cair.Masp. (Dioscorus archive; 22 scout candidates read): 8 rows; 12 to `need_review.md`.
+- `coverage_log.md`: CPR 18, P.Kar.Goodsp., P.Dion., P.Grenf. 1-2 and P.Adl. added (read whole). P.Tebt. 3, P.Cair.Zen. and P.Cair.Masp. are not listed (only candidates read).
+- New places have no map coordinates yet (Acoris, Pathyris, Hermopolis, Crocodilopolis (Pathyrite nome) and others): their loans count as missing location on the map.
+
 **2026-12-25 (papyrus source links repaired after the papyri.info redesign)**
 - Fix (Hansen: "once i click into source i cant actually see text"): papyri.info now sends the old links (`papyri.info/ddbdp/<series;volume;number>`) to "historical edition" pages, and 67 of the 325 linked documents showed no text there. Every papyrus link now goes to the current text, `https://papyri.info/current/<number>` (the document's file number in the papyri.info data): 311 links in `ald.csv`, 139 in `need_review.md`. Each of the 325 new pages was opened in a browser: all load and show the Greek text, under the expected citation. IDs and citations are unchanged.
 - `coverage_log.md`: the 14 series links (`/browse/ddbdp/<series>`, now empty pages) changed to `/browse/editions/<series>`, or the series search page for single-volume series (P.Dura, P.Mich.Mchl., P.Pintaudi).
