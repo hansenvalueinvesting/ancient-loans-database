@@ -1,4 +1,25 @@
 id,place,date,duration (years),borrower,lender,volume,currency,interest (%),notes
+ALD-AE.1951.162-1,Pompeii,,,,Faustilla,2,denarius,,"Source: AE 1951 162 (https://edh.ub.uni-heidelberg.de/edh/inschrift/HD021274)
+
+Original Text:
+1 Idibus Iulis
+2 inaures pos(i)tas ad Faustilla(m)
+3 pro |(denariis) II usura(e) deduxit aeris a(ssem)
+4 ex sum(ma) XXX
+
+English translation:
+1 On the Ides of July,
+2 earrings pledged with Faustilla
+3 for 2 denarii; as interest she deducted one as of bronze
+4 from a total of 30 (?).
+
+Pawn note: the whole text (ll. 1-4) records a loan on pledge.
+Interest: 'usura(e) deduxit aeris a(ssem)' (l. 3); one as, no period stated.
+Date: 'Idibus Iulis' (l. 1); no year.
+Place: not stated in the text; a graffito scratched on a wall at Pompeii, so the loan was made there.
+Security: earrings. The borrower is not named. The sense of 'ex sum(ma) XXX' (l. 4) is unclear.
+
+Text: Epigraphic Database Heidelberg (EDH), edh.ub.uni-heidelberg.de, record HD021274, licensed CC BY-SA 4.0."
 ALD-APF.59.139-1,Bacchias,AD 138-161,,Ammonius son of Sem[...],Isidorus son of Sarapi[...],,artaba (wheat),,"Source: APF 59 (2013) 139 (https://papyri.info/current/28629)
 
 Original Text:
@@ -85220,6 +85241,45 @@ Date: 3 days before the Ides of April, consuls M. Aquila Iulianus and P. Nonius 
 Place: done at Dicaearchia (Puteoli).
 
 Original text: Epigraphik-Datenbank Clauss / Slaby (EDCS), after G. Camodeca, Tabulae Pompeianae Sulpiciorum (Rome 1999); via LIST (Zenodo 10473706), licensed CC BY 4.0."
+ALD-Tab.Lond.Bloomberg.55-1,,AD 65-80,,Atticus,Narcissus,,,,"Source: Tab.Lond.Bloomberg 55 (https://romaninscriptionsofbritain.org/inscriptions/TabLondBloomberg55)
+
+Original Text:
+1 [et] sor[tem et eorum u]s{s}uras
+2 quạ[s] ḍẹḅuerit probos recte
+3 curari qua(n)ḍọcumque peti[eri]t
+4 traces [...]runt
+5 Nar[cisso] Rogati Lingonis
+6 [rec]ṭẹ [p]rọbẹ dari fide promis{ṣ}it
+7 Ạṭticus traces ?[I]ng[e]nuo ...illiṣ
+8 eiue ad quem ea res pertinebit
+9 eosque [m]anu q(ui) s(upra) s(cripti) s(unt) c̣ọram dix{s}it se
+10 debere et <h>abere eṭ accepisse
+11 ante hanc diem Aṭṭicus
+12 traces
+
+English translation:
+1 [and] the principal [and] the interest [on them]
+2 which he shall have owed, in good (coin), properly
+3 to be seen to, whenever he shall have requested (it)
+4 [...]
+5 to Nar[cissus], (slave) of Rogatus the Lingonian,
+6 [properly], [honestly] to be given, promised in good faith
+7 Atticus [...] to Ingenuus (?) [...]
+8 or to him to whom the matter shall pertain
+9 and in the presence of those who are written above in their own hand he said that he
+10 owes and holds and has received
+11 before this day, Atticus
+12 [...]
+
+Stipulation and acknowledgement of a loan at interest (ll. 1-11): principal and interest, money acknowledged as received.
+Term: whenever he shall have requested it, ""quandocumque petierit"" (l. 3).
+Interest: interest-bearing, ""sortem et eorum usuras"" (l. 1, partly restored); rate not preserved.
+Date: not stated; the archaeological date of the tablet (AD 65/70-80).
+Place: not stated; the tablet was found in London.
+Narcissus (partly restored, l. 5) is the slave of Rogatus the Lingonian; payment also to Ingenuus (?) (l. 7) or whom it may concern.
+The sum is lost.
+
+Text: Roman Inscriptions of Britain online (romaninscriptionsofbritain.org), Bloomberg tablet WT 55 (ed. R. S. O. Tomlin), licensed CC BY 4.0."
 ALD-Tac.Ann.6.17-1,Rome,AD 33,3.00,debtors (unnamed),Tiberius (emperor),100000000,sestertius,0,"Source: Tac. Ann. 6.17; Suet. Tib. 48.1 (https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0077:book=6:chapter=17)
 
 Original Text:

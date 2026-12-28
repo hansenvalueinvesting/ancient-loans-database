@@ -17,6 +17,14 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-28 (Roman tablets: 1,943 -> 1,945 rows)**
+- Hansen: "finish the tablets now". Sources with open texts: the Epigraphic Database Heidelberg (EDH, CC BY-SA 4.0; searched by loan vocabulary and by findspot, 152 documents read in full by helper agents) and Roman Inscriptions of Britain online (CC BY 4.0; the 183 Bloomberg stylus tablets of London, of which the 17 with money or debt wording were read).
+- The Sulpicii tablets of Puteoli and the Iucundus tablets of Pompeii were already in the database from the earlier pass (`TPSulp.` rows), so every loan the readers found there was a duplicate and none was entered twice.
+- New rows (2): `ALD-Tab.Lond.Bloomberg.55-1` (Atticus acknowledges money received from Narcissus, with interest, London, AD 65-80) and `ALD-AE.1951.162-1` (earrings pawned with Faustilla for 2 denarii, wall graffito at Pompeii).
+- `need_review.md`: 11 entries (London loan note of AD 158 naming no party; second Faustilla pawn note, mostly restored; Vindonissa stipulation for principal and interest; Carlisle debt note of AD 83; Munigua letter of Titus; six Bloomberg tablets).
+- Not available as open text: the Herculaneum tablets (EDH holds only a few, none a loan) and the Dacian tablets of Alburnus Maior (not in EDH). The EDCS site, which has them, did not answer.
+- Links: the seven Roman Inscriptions of Britain pages open with their text. The six EDH record pages sit behind the site's browser check, which an automated test cannot pass; the records themselves were read through EDH's data service.
+
 **2026-12-28 (terms: 29 more rows, due year not stated)**
 - Where the text names the due month but not its year, the term is counted to the next occurrence of that month after the loan (Hansen, 28 Dec 2026: "yes"), and each such row says so in its notes (`Duration: ...`). Not filled where loan and due date fall in the same month.
 
