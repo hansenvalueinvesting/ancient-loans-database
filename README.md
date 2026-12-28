@@ -17,6 +17,12 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-27 (expansion step 9: all other papyrus series; 873 rows added)**
+- Same method as steps 1-8. The remaining scout candidates in every other series on papyri.info (1,406 texts in about 230 series: PSI, SPP, P.Stras., P.Tebt., O.Claud., P.Ryl., P.Col., P.Köln, P.Flor., P.Hamb. and many smaller ones) read by helper agents, each report checked against the text by a second agent.
+- Added 873 rows (1,071 -> 1,944). 539 entries to `need_review.md` (loan-like cases; loans naming neither party; 5 the checker did not accept as loans; 4 loans found only by the checker).
+- Not entered twice (exact match of parties and sum): P.Mert. 2 91 and P.Col. 7 169 (= P.Cair.Isid. 74 and 76), P.Michael. 44 (= 43), P.Oslo 2 40 B (= 40 A), P.Vars. 10 cols. 2-3 (= col. 1).
+- Scout candidates only: none of these series is listed in `coverage_log.md`. The scout finds about nine loan documents in ten, so a full reading of each series would still add some.
+
 **2026-12-27 (expansion steps 7-8: BGU, SB, CPR, P.Lond.; 432 rows added)**
 - Same method as steps 1-6 (reader agent, second agent checking every field against the text, original text copied by script, every link tested). Scout candidates only, not the whole series, so none of these is listed in `coverage_log.md`.
 - Added 432 rows (639 -> 1,071): BGU 197 (282 candidates read), SB 177 (285), CPR 24 (66), P.Lond. 34 (85). 218 entries to `need_review.md` (loan-like cases, and loans where neither party is named).
