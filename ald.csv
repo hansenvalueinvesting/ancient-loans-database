@@ -131,7 +131,7 @@ The lender (keeper of the account) is not named.
 The preceding entry to Theon (deposit) is not a loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-AnalPap.30.41-1,Hermopolis,AD 103,,,[...] son of Hermaeus,8,artaba (wheat),,"Source: AnalPap 30 (2018) 41 (https://papyri.info/current/19310)
+ALD-AnalPap.30.41-1,Hermopolis,AD 103,0.45-0.53,,[...] son of Hermaeus,8,artaba (wheat),,"Source: AnalPap 30 (2018) 41 (https://papyri.info/current/19310)
 
 Original Text:
 (r)
@@ -1097,7 +1097,7 @@ Place: not stated; the place of the document.
 The quantity of barley is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BASP.59.86-1,Theadelphia,AD 105,,Heron son of Hermas,Heron son of Deius,100,drachma (silver),,"Source: BASP 59 (2022) 86 (https://papyri.info/current/397807)
+ALD-BASP.59.86-1,Theadelphia,AD 105,0.08,Heron son of Hermas,Heron son of Deius,100,drachma (silver),,"Source: BASP 59 (2022) 86 (https://papyri.info/current/397807)
 
 Original Text:
 1 ⟦ ἔτους ὀγδόου Αὐτο̣κράτορο̣ς Κ̣αίσ̣αρος
@@ -1366,7 +1366,7 @@ Place: not stated; the place of the document.
 A further 1000 drachmas already owed to the lender are reserved (ll. 15-17); their origin is not stated, so not entered.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.70-1,Dionysias,AD 131,,Tamystha daughter of Ptollis,Demetrus daughter of Stotoetis,120,drachma (silver),,"Source: BGU 1 70 (https://papyri.info/current/9115)
+ALD-BGU.1.70-1,Dionysias,AD 131,0.84-0.92,Tamystha daughter of Ptollis,Demetrus daughter of Stotoetis,120,drachma (silver),,"Source: BGU 1 70 (https://papyri.info/current/9115)
 
 Original Text:
 1 ἀπὸ τῆς Παλαμήδους
@@ -1715,7 +1715,7 @@ Date: not stated for the loan.
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.189-1,Arsinoite nome,AD 7,,Satabus son of Teos,Mares son of Mesueris,72,drachma (silver),18,"Source: BGU 1 189 (https://papyri.info/current/8949)
+ALD-BGU.1.189-1,Arsinoite nome,AD 7,0.44-0.52,Satabus son of Teos,Mares son of Mesueris,72,drachma (silver),18,"Source: BGU 1 189 (https://papyri.info/current/8949)
 
 Original Text:
 (r)
@@ -2206,7 +2206,7 @@ Date: year 21 of Antoninus, Phaophi 11 (ll. 19-21).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.314-1,Heracleopolis,AD 630,,Aurelius [...] son of P[...]carus,Menas,5; 7,solidus (gold); keration,,"Source: BGU 1 314 (https://papyri.info/current/20203)
+ALD-BGU.1.314-1,Heracleopolis,AD 630,0.03,Aurelius [...] son of P[...]carus,Menas,5; 7,solidus (gold); keration,,"Source: BGU 1 314 (https://papyri.info/current/20203)
 
 Original Text:
 1 [ ἐν ὀνόμ]ατι τοῦ κυρίου \/ καὶ δεσπότου Ἰησοῦ
@@ -2264,7 +2264,7 @@ Place: Heracleopolis (l. 8).
 The feminine pronoun refers to the lender's honorific title.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.339-1,Karanis,AD 128,,Hatres son of Papeis,Pasion son of Chaeremon,100,drachma (silver),,"Source: BGU 1 339 (https://papyri.info/current/9063)
+ALD-BGU.1.339-1,Karanis,AD 128,0.57-0.65,Hatres son of Papeis,Pasion son of Chaeremon,100,drachma (silver),,"Source: BGU 1 339 (https://papyri.info/current/9063)
 
 Original Text:
 ()
@@ -2345,7 +2345,7 @@ Date: year 13 of Hadrian, Neos Sebastos 3 (ll. 1-3).
 Place: Karanis (l. 3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.339-2,Karanis,AD 128,,Hatres son of Papeis,Pasion son of Chaeremon,15,artaba (wheat),,"Source: BGU 1 339 (https://papyri.info/current/9063)
+ALD-BGU.1.339-2,Karanis,AD 128,0.57-0.65,Hatres son of Papeis,Pasion son of Chaeremon,15,artaba (wheat),,"Source: BGU 1 339 (https://papyri.info/current/9063)
 
 Original Text:
 ()
@@ -3678,7 +3678,7 @@ Place: Soknopaiou Nesos (ll. 3-4).
 Seven Persians of the epigone, mutual sureties (ll. 35).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.725-1,Arsinoe,AD 618,,Aurelius Sambas son of Colluthus; Eupraxia daughter of Peter,Ol,3,solidus (gold),0,"Source: BGU 3 725 (https://papyri.info/current/41028)
+ALD-BGU.3.725-1,Arsinoe,AD 618,0.09,Aurelius Sambas son of Colluthus; Eupraxia daughter of Peter,Ol,3,solidus (gold),0,"Source: BGU 3 725 (https://papyri.info/current/41028)
 
 Original Text:
 (r)
@@ -4027,7 +4027,7 @@ Sum: 'okta[kosias]', the ending restored (ll. 6-7).
 Borrower's name is restored at l. 1 and partly preserved at l. 19; she acts through a guardian.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.800-1,Arsinoite nome,AD 158,,Sotas son of Papeis; Sotas alias Tryphon,Onnophris son of Pacysis,100,drachma (silver),,"Source: BGU 3 800 (https://papyri.info/current/9357)
+ALD-BGU.3.800-1,Arsinoite nome,AD 158,0.32-0.40,Sotas son of Papeis; Sotas alias Tryphon,Onnophris son of Pacysis,100,drachma (silver),,"Source: BGU 3 800 (https://papyri.info/current/9357)
 
 Original Text:
 1 Σωτᾶς Παπεῖτος καὶ Σωτᾶς ὁ καὶ
@@ -4093,7 +4093,7 @@ Place: not stated; the place of the document.
 Money part; wheat lent in the same contract.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.800-2,Arsinoite nome,AD 158,,Sotas son of Papeis; Sotas alias Tryphon,Onnophris son of Pacysis,5,artaba (wheat),,"Source: BGU 3 800 (https://papyri.info/current/9357)
+ALD-BGU.3.800-2,Arsinoite nome,AD 158,0.32-0.40,Sotas son of Papeis; Sotas alias Tryphon,Onnophris son of Pacysis,5,artaba (wheat),,"Source: BGU 3 800 (https://papyri.info/current/9357)
 
 Original Text:
 1 Σωτᾶς Παπεῖτος καὶ Σωτᾶς ὁ καὶ
@@ -4325,7 +4325,7 @@ State seed loan (eis danion spermata, ll. 18-19).
 Issued through Karanis.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.857-1,,AD 113,,Gaius Arruntius Posidonius,Stotoetis son of Apynchis,300,drachma (silver),,"Source: BGU 3 857 (https://papyri.info/current/20068)
+ALD-BGU.3.857-1,,AD 113,0.47-0.54,Gaius Arruntius Posidonius,Stotoetis son of Apynchis,300,drachma (silver),,"Source: BGU 3 857 (https://papyri.info/current/20068)
 
 Original Text:
 1 Γάιος Ἀ̣ρούντ[ιο]ς̣ Ποσιδώ̣νιος
@@ -4415,7 +4415,7 @@ Place: not stated.
 Owed under a security for loans (kat' asphalian danion).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.910-1,Soknopaiou Nesos,AD 70,,Tanephrommis daughter of Papeis; Onnophris son of Panephremmis,Pisais son of Stotoetis,100,drachma (silver),12,"Source: BGU 3 910 (https://papyri.info/current/9410)
+ALD-BGU.3.910-1,Soknopaiou Nesos,AD 70,0.84-0.92,Tanephrommis daughter of Papeis; Onnophris son of Panephremmis,Pisais son of Stotoetis,100,drachma (silver),12,"Source: BGU 3 910 (https://papyri.info/current/9410)
 
 Original Text:
 (2)
@@ -4528,7 +4528,7 @@ The husband is guardian and surety; the two are mutual sureties and both acknowl
 Penalty on default: the loan plus one half, with the interest.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.911-1,Soknopaiou Nesos,AD 18,,Panephrommis son of Herieus; Thermuthis daughter of Satabus,Horus son of Harpagathes,84,drachma (silver),12,"Source: BGU 3 911 (https://papyri.info/current/9411)
+ALD-BGU.3.911-1,Soknopaiou Nesos,AD 18,0.62-0.70,Panephrommis son of Herieus; Thermuthis daughter of Satabus,Horus son of Harpagathes,84,drachma (silver),12,"Source: BGU 3 911 (https://papyri.info/current/9411)
 
 Original Text:
 1 [ἔτου]ς τετάρτου Τιβερίου Καίσαρος Σεβαστοῦ μ[η]νὸς
@@ -4648,7 +4648,7 @@ Place: not stated.
 Borrower is the petitioner's husband Limnaeus (ll. 12, 14); Sisois is called his δανιστής (l. 19).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.3.989-1,Heracleopolis,AD 226,,Aurelius Ammonas son of Ammonas,Aurelius [...],200,drachma (silver),12,"Source: BGU 3 989 (https://papyri.info/current/20105)
+ALD-BGU.3.989-1,Heracleopolis,AD 226,0.43-0.51,Aurelius Ammonas son of Ammonas,Aurelius [...],200,drachma (silver),12,"Source: BGU 3 989 (https://papyri.info/current/20105)
 
 Original Text:
 1 Χοιὰκ κδ ἐν Ἡρακλέους πόλει τῇ ὑπὲρ Μέμ
@@ -4735,7 +4735,7 @@ The hundred is mostly restored (ἑ[κατὸν], ll. 2-3); the editor's total i
 Borrowers were more than one (ll. 1, 4); only part of one name, Pakob[...], is preserved. Lender not preserved.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.4.1014-1,Tebtunis,AD 138,,Harmais son of Harmais,Orsenuphis son of Mieus,180,drachma (silver),,"Source: BGU 4 1014 (https://papyri.info/current/9434)
+ALD-BGU.4.1014-1,Tebtunis,AD 138,0.85-0.93,Harmais son of Harmais,Orsenuphis son of Mieus,180,drachma (silver),,"Source: BGU 4 1014 (https://papyri.info/current/9434)
 
 Original Text:
 1 ἔ[τους δευτέρου Αὐτοκράτορος Καίσαρος]
@@ -6862,7 +6862,7 @@ Repaid to the lender's children Alexander and Athenion as heirs.
 'Whatever later loan securities' (ll. 25-28) is a general clause, not counted.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.4.1170.I-1,Alexandria,10 BC,,Sarapion son of Pete[...],Felix,48,drachma (silver),0,"Source: BGU 4 1170 I (https://papyri.info/current/18623a)
+ALD-BGU.4.1170.I-1,Alexandria,10 BC,0.35,Sarapion son of Pete[...],Felix,48,drachma (silver),0,"Source: BGU 4 1170 I (https://papyri.info/current/18623a)
 
 Original Text:
 1 κόλ(λημα)
@@ -7844,7 +7844,7 @@ Place: not stated.
 40 drachmas are said to be received (ll. 11); 70 drachmas is the sum to be repaid, apparently including expense on the tower (ll. 12-13).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.7.1649-1,Philadelphia,AD 264,,Aurelia Charis daughter of Diogenes,Aurelia Mesesis,10,artaba (lentils),,"Source: BGU 7 1649 (https://papyri.info/current/9530)
+ALD-BGU.7.1649-1,Philadelphia,AD 264,0.47-0.55,Aurelia Charis daughter of Diogenes,Aurelia Mesesis,10,artaba (lentils),,"Source: BGU 7 1649 (https://papyri.info/current/9530)
 
 Original Text:
 1 Αὐρηλ(ία) Χάρις Διογένους
@@ -8995,7 +8995,7 @@ Place: not stated; catalogue place (uncertain).
 The borrower's own name is lost; the preserved name in l. 1 appears to be the father's.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.11.2118-1,Oxyrhynchus,AD 223,,Aurelius Heraclides son of Achilles,Aurelius [...],1000,drachma (silver),12,"Source: BGU 11 2118 (https://papyri.info/current/16920)
+ALD-BGU.11.2118-1,Oxyrhynchus,AD 223,1.00,Aurelius Heraclides son of Achilles,Aurelius [...],1000,drachma (silver),12,"Source: BGU 11 2118 (https://papyri.info/current/16920)
 
 Original Text:
 1 Α[ὐρή]λιος Ἡ[ρ]ακλείδης Ἀχιλλέως [τοῦ (καὶ) ][...]
@@ -9540,7 +9540,7 @@ The word wheat (πυροῦ) is restored; the figure 8 is preserved.
 One joint loan; the element Pae[...] after the second name is incomplete.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.13.2330-1,Soknopaiou Nesos,AD 89,,Herieus son of Papeis,Panephremmis son of Pacysis,60,drachma (silver),,"Source: BGU 13 2330 (https://papyri.info/current/9721)
+ALD-BGU.13.2330-1,Soknopaiou Nesos,AD 89,0.08-0.16,Herieus son of Papeis,Panephremmis son of Pacysis,60,drachma (silver),,"Source: BGU 13 2330 (https://papyri.info/current/9721)
 
 Original Text:
 1 ἔ̣[το]υ̣ς ὀ̣γ̣δ̣όου Αὐ[το]κ̣ρ̣ά̣τορος Κ̣α̣ί̣σ̣[αρος]
@@ -9602,7 +9602,7 @@ Place: Soknopaiou Nesos (ll. 3-4).
 The wheat item (ll. 12-14, 'price' restored, quantity lost) looks like an advance on goods and is not counted.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.13.2331-1,Soknopaiou Nesos,AD 91,,Panephrimmis son of Panesneus,Pecysis son of Pecysis,100,drachma (silver),,"Source: BGU 13 2331 (https://papyri.info/current/9722)
+ALD-BGU.13.2331-1,Soknopaiou Nesos,AD 91,0.23-0.31,Panephrimmis son of Panesneus,Pecysis son of Pecysis,100,drachma (silver),,"Source: BGU 13 2331 (https://papyri.info/current/9722)
 
 Original Text:
 1 ἔτους δεκάτου Αὐτοκράτορος
@@ -10281,7 +10281,7 @@ Place: the loan contract was drawn up at the recorders' office in Alexandria (ll
 Heraclea, Theodorus' wife, is co-debtor (mutual surety, l. 16); her name is restored in l. 7 and preserved in l. 20.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.21.2891-1,Ptolemais Euergetis,AD 493,,Aurelius Acus son of Esur,Eirene alias Eulogia holy catholic church of the Holy Martyrs,3,artaba (wheat),,"Source: BGU 21 2891 (https://papyri.info/current/41303)
+ALD-BGU.21.2891-1,Ptolemais Euergetis,AD 493,1.25-1.33,Aurelius Acus son of Esur,Eirene alias Eulogia holy catholic church of the Holy Martyrs,3,artaba (wheat),,"Source: BGU 21 2891 (https://papyri.info/current/41303)
 
 Original Text:
 (r)
@@ -10617,7 +10617,7 @@ The 2000 drachmas are the repayment; the sum originally lent is not given.
 ψιλὸς δανειστής: a creditor without security.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-CPR.1.15-1,Ptolemais Euergetis,AD 149,,Stotoetis son of Stotoetis,Gaius Julius Serenus,240,drachma (silver),12,"Source: CPR 1 15 (https://papyri.info/current/9822)
+ALD-CPR.1.15-1,Ptolemais Euergetis,AD 149,0.77-0.85,Stotoetis son of Stotoetis,Gaius Julius Serenus,240,drachma (silver),12,"Source: CPR 1 15 (https://papyri.info/current/9822)
 
 Original Text:
 1 ⟦ [(ἔτους) δ]ωδεκάτου Αὐτοκράτορος
@@ -10669,7 +10669,7 @@ Place: bank at Phremei (l. 5), a quarter of Ptolemais Euergetis; the catalogue g
 Borrower's father is spelled Stotuetis in the text.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-CPR.1.16-1,Ptolemais Euergetis,AD 163,,Pabus son of Satabus,Didymus son of Didymus alias Demetrius,148,drachma (silver),12,"Source: CPR 1 16 (https://papyri.info/current/9825)
+ALD-CPR.1.16-1,Ptolemais Euergetis,AD 163,0.24-0.32,Pabus son of Satabus,Didymus son of Didymus alias Demetrius,148,drachma (silver),12,"Source: CPR 1 16 (https://papyri.info/current/9825)
 
 Original Text:
 1 ἔτους τρίτου Αὐτοκράτορ(ος)
@@ -10816,7 +10816,7 @@ Made in trust in the name of the testator's brother Theon, the nominal creditor.
 Borrower: 'a loan of my mother' is read as her debt to the testator; the genitive could also mean money of hers lent to someone else.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-CPR.6.3-1,Stratonos Epoikion (Arsinoite nome),AD 159,,Soeris daughter of Stotoetis,Taphiomis daughter of Pacysis,200,drachma (silver),,"Source: CPR 6 3 (https://papyri.info/current/9874)
+ALD-CPR.6.3-1,Stratonos Epoikion (Arsinoite nome),AD 159,0.33-0.41,Soeris daughter of Stotoetis,Taphiomis daughter of Pacysis,200,drachma (silver),,"Source: CPR 6 3 (https://papyri.info/current/9874)
 
 Original Text:
 1 ⟦ἔτους δευτέρου καὶ εἰκοστοῦ Αὐτοκράτορος Καίσαρος Τίτου
@@ -10868,7 +10868,7 @@ Place: hamlet of Straton, Heraclides division (ll. 3-4).
 The numeral 200 (sigma) is read with a doubtful letter.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-CPR.6.3-2,Stratonos Epoikion (Arsinoite nome),AD 159,,Soeris daughter of Stotoetis,Taphiomis daughter of Pacysis,4,artaba (wheat),,"Source: CPR 6 3 (https://papyri.info/current/9874)
+ALD-CPR.6.3-2,Stratonos Epoikion (Arsinoite nome),AD 159,0.33-0.41,Soeris daughter of Stotoetis,Taphiomis daughter of Pacysis,4,artaba (wheat),,"Source: CPR 6 3 (https://papyri.info/current/9874)
 
 Original Text:
 1 ⟦ἔτους δευτέρου καὶ εἰκοστοῦ Αὐτοκράτορος Καίσαρος Τίτου
@@ -11881,7 +11881,7 @@ Date: indiction 15, reign of Justin II (HGV: AD 566-567, year uncertain).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-CdE.86.242.3-1,Kellis,AD 138,,Tithoes son of Psenamunis; Talaeis daughter of Horus,Tithoes son of Bekis,140,drachma (silver),,"Source: CdE 86 (2011) 242 no. 3 (https://papyri.info/current/140731)
+ALD-CdE.86.242.3-1,Kellis,AD 138,1.00,Tithoes son of Psenamunis; Talaeis daughter of Horus,Tithoes son of Bekis,140,drachma (silver),,"Source: CdE 86 (2011) 242 no. 3 (https://papyri.info/current/140731)
 
 Original Text:
 1 ἔτους κβ̣ Αὐτοκράτορος Καίσαρος Τίτ̣[ου Α]ἰλίου
@@ -13874,7 +13874,7 @@ Place: at Theadelphia (ll. 3-4).
 The word 'drachmas' is restored (l. 13).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-JJP.44.104.1-1,Euhemeria,74 BC,,Achilleus alias Inarus son of Aphrodisius alias Pnepheros,,3,artaba (radish seed),,"Source: JJP 44 (2014) 104 no. 1 (https://papyri.info/current/43045)
+ALD-JJP.44.104.1-1,Euhemeria,74 BC,0.77-0.85,Achilleus alias Inarus son of Aphrodisius alias Pnepheros,,3,artaba (radish seed),,"Source: JJP 44 (2014) 104 no. 1 (https://papyri.info/current/43045)
 
 Original Text:
 1 ἐδά(νεισεν) Ἀχιλλεῖ τῶι καὶ
@@ -13920,7 +13920,7 @@ Place: Euhemeria (ll. 4, 10).
 Lender not named; Ptolemaeus is only the keeper of the contract.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-JJP.44.108.2-1,Theadelphia,71 BC,,Zosimus alias Arebros son of Pasion; Apollonia alias Senyris,,75,drachma (silver),24,"Source: JJP 44 (2014) 108 no. 2 (https://papyri.info/current/700717)
+ALD-JJP.44.108.2-1,Theadelphia,71 BC,0.46-0.54,Zosimus alias Arebros son of Pasion; Apollonia alias Senyris,,75,drachma (silver),24,"Source: JJP 44 (2014) 108 no. 2 (https://papyri.info/current/700717)
 
 Original Text:
 1 (ἔτους) ια \Χοιὰχ/⟦αοιαχ⟧ ι̣δ ἐ̣δ̣ά(νεισεν)
@@ -14491,7 +14491,7 @@ Date: not stated.
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-O.Claud.3.432-1,Mons Claudianus,AD 137,,Philetes son of Ammonius,Canopas,12,drachma (silver),,"Source: O.Claud. 3 432 (https://papyri.info/current/73615)
+ALD-O.Claud.3.432-1,Mons Claudianus,AD 137,0.14-0.22,Philetes son of Ammonius,Canopas,12,drachma (silver),,"Source: O.Claud. 3 432 (https://papyri.info/current/73615)
 
 Original Text:
 1 [Φίλητ]ες Ἀμμωνίου Κανωπᾶτι χαίριν.
@@ -15358,7 +15358,7 @@ Date: not stated for the loan; the receipt is of year 6, Epeiph 20 (AD 227).
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Adl.G.6-1,Pathyris,106 BC,,Horus son of Lamenthis,Horus son of Nechutes,1 1/12,artaba (croton),0,"Source: P.Adl. G 6 (https://papyri.info/current/5)
+ALD-P.Adl.G.6-1,Pathyris,106 BC,0.50-0.65,Horus son of Lamenthis,Horus son of Nechutes,1 1/12,artaba (croton),0,"Source: P.Adl. G 6 (https://papyri.info/current/5)
 
 Original Text:
 (r)
@@ -15688,7 +15688,7 @@ Place: restored in l. 1; the place of the document.
 The figure 2640 is partly restored in l. 7 and confirmed by χμ in l. 15; both parties' patronymics are restored.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Alex.7-1,Dionysias,AD 113,,Dionysius son of Phaesis; Demetrus daughter of Anchorimphis,Dioscorus,124,drachma (silver),,"Source: P.Alex. 7 (https://papyri.info/current/10072)
+ALD-P.Alex.7-1,Dionysias,AD 113,0.44-0.51,Dionysius son of Phaesis; Demetrus daughter of Anchorimphis,Dioscorus,124,drachma (silver),,"Source: P.Alex. 7 (https://papyri.info/current/10072)
 
 Original Text:
 1 [ἔτους ἑκκαιδεκάτ]ου Αὐτοκ̣ράτορο̣ς Καίσαρος Νέρουα Τραιανοῦ Σεβαστοῦ
@@ -15827,7 +15827,7 @@ Place: addressed to the sitologoi of Karanis.
 State seed loan; the quantity of seed is not stated, only the area (1 1/4 1/32 arouras). Borrower's name lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Amh.2.32.Vo-1,,114 BC,,Phanias son of Protarchus,Pasicrates son of Apollonius,3,artaba (wheat),,"Source: P.Amh. 2 32 Vo (https://papyri.info/current/44082)
+ALD-P.Amh.2.32.Vo-1,,114 BC,0.36-0.44,Phanias son of Protarchus,Pasicrates son of Apollonius,3,artaba (wheat),,"Source: P.Amh. 2 32 Vo (https://papyri.info/current/44082)
 
 Original Text:
 1 Φανίας Πρωτάρχου
@@ -16089,7 +16089,7 @@ The hundreds of the quantity are lost; only 45 survives. Borrower's name lost.
 A closing clause (ll. 12-13, 35-37) mentions another document made to Pyrrhus, too broken to be read as a loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Amh.2.46-1,Pathyris,113 BC,,Thaesis daughter of Harsiesis,Naomsesis daughter of Spemminis,10,artaba (wheat),0,"Source: P.Amh. 2 46 (https://papyri.info/current/121)
+ALD-P.Amh.2.46-1,Pathyris,113 BC,0.57-0.65,Thaesis daughter of Harsiesis,Naomsesis daughter of Spemminis,10,artaba (wheat),0,"Source: P.Amh. 2 46 (https://papyri.info/current/121)
 
 Original Text:
 (r)
@@ -16136,7 +16136,7 @@ Date: year 5, Phaophi 3 (l. 1).
 Place: at Pathyris (l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Amh.2.47-1,Pathyris,113 BC,,Patseus son of Sales,Namesesis daughter of Spemminis,12,artaba (wheat),0,"Source: P.Amh. 2 47 (https://papyri.info/current/122)
+ALD-P.Amh.2.47-1,Pathyris,113 BC,0.41-0.49,Patseus son of Sales,Namesesis daughter of Spemminis,12,artaba (wheat),0,"Source: P.Amh. 2 47 (https://papyri.info/current/122)
 
 Original Text:
 (r)
@@ -16664,7 +16664,7 @@ Date: consulship of the same emperor, year 2, epagomenal day 3, indiction 14 (ll
 Place: not stated; the place of the document (both parties in Oxyrhynchus).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Athen.21-1,Karanis,AD 131,,Thasos daughter of Petheus,Petheus son of Pnepheros,100,drachma (silver),12,"Source: P.Athen. 21 (https://papyri.info/current/10127)
+ALD-P.Athen.21-1,Karanis,AD 131,0.72-0.80,Thasos daughter of Petheus,Petheus son of Pnepheros,100,drachma (silver),12,"Source: P.Athen. 21 (https://papyri.info/current/10127)
 
 Original Text:
 1 ἔτους ἑκκαιδεκάτου Α[ὐ]το[κρ]άτορος Κ[αίσ]αρος Τραϊανοῦ
@@ -16746,7 +16746,7 @@ Place: at Karanis (l. 2).
 Security: a fifth share of a house and courtyard may not be alienated until repayment (ll. 17-22). Penalty: half as much again plus interest.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Athen.21-2,Karanis,AD 131,,Thasos daughter of Petheus,Petheus son of Pnepheros,12 1/6,artaba (wheat),,"Source: P.Athen. 21 (https://papyri.info/current/10127)
+ALD-P.Athen.21-2,Karanis,AD 131,0.72-0.80,Thasos daughter of Petheus,Petheus son of Pnepheros,12 1/6,artaba (wheat),,"Source: P.Athen. 21 (https://papyri.info/current/10127)
 
 Original Text:
 1 ἔτους ἑκκαιδεκάτου Α[ὐ]το[κρ]άτορος Κ[αίσ]αρος Τραϊανοῦ
@@ -16987,7 +16987,7 @@ Interest: nothing said.
 The heirs Ptolemaeus and Didymarion receive 120 drachmas, their half of the 240. The loan deed is declared mislaid (l. 26).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Bas.1.7-1,Arsinoite nome,AD 117-138,,Tapiamis daughter of Apynchis,Pacysis son of Satabus,2100,drachma (silver),12,"Source: P.Bas. 1 7 (https://papyri.info/current/10147)
+ALD-P.Bas.1.7-1,Arsinoite nome,AD 117-138,0.92-1.00,Tapiamis daughter of Apynchis,Pacysis son of Satabus,2100,drachma (silver),12,"Source: P.Bas. 1 7 (https://papyri.info/current/10147)
 
 Original Text:
 1 [ἔτους ][...][ Αὐτοκράτορος Καίσαρος Τραιανοῦ Ἁ]δριανοῦ Σεβαστοῦ μηνὸς Ἀρτεμισίου α Φαμενὼθ α ἐν
@@ -17449,7 +17449,7 @@ The borrowers are eleven village elders.
 State seed loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Berl.Möller.4-1,Philadelphia,AD 3,,Sambathion son of Dionysius,Heracles son of Heracles,6,artaba (barley),,"Source: P.Berl.Möller 4 (https://papyri.info/current/10235)
+ALD-P.Berl.Möller.4-1,Philadelphia,AD 3,0.53-0.61,Sambathion son of Dionysius,Heracles son of Heracles,6,artaba (barley),,"Source: P.Berl.Möller 4 (https://papyri.info/current/10235)
 
 Original Text:
 (r)
@@ -17893,7 +17893,7 @@ Place: Ptolemais Euergetis (l. 3).
 Borrower's patronymic is not securely preserved.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Bon.25-1,Phys (Heracleopolite nome),AD 185,,Panedbeuis son of Pecysis; Apollon son of Heraclius,Nemesianus son of Nemesianus,100,drachma (silver),12,"Source: P.Bon. 25 (https://papyri.info/current/17181)
+ALD-P.Bon.25-1,Phys (Heracleopolite nome),AD 185,0.19-0.27,Panedbeuis son of Pecysis; Apollon son of Heraclius,Nemesianus son of Nemesianus,100,drachma (silver),12,"Source: P.Bon. 25 (https://papyri.info/current/17181)
 
 Original Text:
 (r)
@@ -19297,7 +19297,7 @@ Each solidus is reckoned less 5 carats (restored), 10 carats less in all (l. 17)
 Security: the borrower's property and wages by way of pledge and mortgage (ll. 27-29).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Cair.Masp.2.67163-1,Antinoopolis,AD 569,,Aurelius Petrus son of Besas,Aurelius Georgius son of Apollos,7,keration (gold),,"Source: P.Cair.Masp. 2 67163 (https://papyri.info/current/18919)
+ALD-P.Cair.Masp.2.67163-1,Antinoopolis,AD 569,0.10,Aurelius Petrus son of Besas,Aurelius Georgius son of Apollos,7,keration (gold),,"Source: P.Cair.Masp. 2 67163 (https://papyri.info/current/18919)
 
 Original Text:
 1 βασ̣ι̣λείας καὶ ὑπατείας το(ῦ) θειοτάτου
@@ -21002,7 +21002,7 @@ Place: not stated.
 Principal 70; the written contract for 115 includes interest. The husband Antipater was surety.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Col.7.176-1,Karanis,AD 325,,Aurelia Tamaleis daughter of Hatres,Eutropius,38 1/2,artaba (wheat),,"Source: P.Col. 7 176 (https://papyri.info/current/10529)
+ALD-P.Col.7.176-1,Karanis,AD 325,0.71-0.79,Aurelia Tamaleis daughter of Hatres,Eutropius,38 1/2,artaba (wheat),,"Source: P.Col. 7 176 (https://papyri.info/current/10529)
 
 Original Text:
 (r)
@@ -21301,7 +21301,7 @@ The money (3000 talents) is the price of barley to be delivered and is not count
 Lender's name written Αὐρηλίᾳ Κουτίνου (l. 3), read here as Aurelia daughter of Cutinus.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Col.10.259-1,Ptolemais Euergetis,AD 146,,Hermas son of Heron,Isidorus son of Marion,120,drachma (silver),,"Source: P.Col. 10 259 (https://papyri.info/current/10559)
+ALD-P.Col.10.259-1,Ptolemais Euergetis,AD 146,0.13-0.21,Hermas son of Heron,Isidorus son of Marion,120,drachma (silver),,"Source: P.Col. 10 259 (https://papyri.info/current/10559)
 
 Original Text:
 1 ἔτ̣ους̣ ἐνάτου Αὐτοκρ̣ά̣τ̣ορος
@@ -21435,7 +21435,7 @@ Place: not preserved; the place of the document.
 The borrower's village is lost (Oxyrhynchite nome).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Coll.Youtie.1.25-1,Tebtunis,AD 147,,Subacetis daughter of Patosis,Heron son of Heron; Heron son of Heron,120,drachma (silver),12,"Source: P.Coll.Youtie 1 25 (https://papyri.info/current/10569)
+ALD-P.Coll.Youtie.1.25-1,Tebtunis,AD 147,1.08-1.16,Subacetis daughter of Patosis,Heron son of Heron; Heron son of Heron,120,drachma (silver),12,"Source: P.Coll.Youtie 1 25 (https://papyri.info/current/10569)
 
 Original Text:
 1 ἔτους ἑνδεκάτου Αὐτοκράτορος
@@ -21650,7 +21650,7 @@ Place: not stated.
 Security: the borrower's daughter Procla; Martha had repaid half (ll. 19-21).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Corn.6-1,Oxyrhyncha,AD 17,,Dionysius son of Maron; Thasos daughter of Psoiphis,Heraclius son of Heraclius,480,drachma (silver),18,"Source: P.Corn. 6 (https://papyri.info/current/10607)
+ALD-P.Corn.6-1,Oxyrhyncha,AD 17,0.89-0.97,Dionysius son of Maron; Thasos daughter of Psoiphis,Heraclius son of Heraclius,480,drachma (silver),18,"Source: P.Corn. 6 (https://papyri.info/current/10607)
 
 Original Text:
 (r)
@@ -21778,7 +21778,7 @@ Place: Karanis (l. 2).
 The earlier document of year 7 (ll. 12-15) is not said to be a loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.David.4-1,,167 BC,,Hermias son of Hermias,Leon son of Orsenuphis,3,metretes (wine),,"Source: P.David 4 (https://papyri.info/current/5045)
+ALD-P.David.4-1,,167 BC,0.14-0.22,Hermias son of Hermias,Leon son of Orsenuphis,3,metretes (wine),,"Source: P.David 4 (https://papyri.info/current/5045)
 
 Original Text:
 (r)
@@ -21833,7 +21833,7 @@ Date: year 3, Pachon 9 (l. 18); year BC from the catalogue (uncertain).
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dime.3.22-1,Nilopolis,AD 45,,Herieus Ptolmais,Apynchis son of Ne[...]etus,100,drachma,12,"Source: P.Dime 3 22 (https://papyri.info/current/9726)
+ALD-P.Dime.3.22-1,Nilopolis,AD 45,0.70-0.78,Herieus Ptolmais,Apynchis son of Ne[...]etus,100,drachma,12,"Source: P.Dime 3 22 (https://papyri.info/current/9726)
 
 Original Text:
 (1)
@@ -22195,7 +22195,7 @@ Date: reign of Severus Alexander, regnal year lost (ll. 1-3).
 Place: not stated as place of drawing up; the parties' village is Philadelphia (l. 8).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.13-1,Acoris,112 BC,,Dionysius son of Cephalas,Dionysius son of Apollonius,55,artaba (wheat),,"Source: P.Dion. 13 (https://papyri.info/current/3096)
+ALD-P.Dion.13-1,Acoris,112 BC,0.53-0.61,Dionysius son of Cephalas,Dionysius son of Apollonius,55,artaba (wheat),,"Source: P.Dion. 13 (https://papyri.info/current/3096)
 
 Original Text:
 (rext)
@@ -22313,7 +22313,7 @@ Place: Tenis also called Akoris, Hermopolite nome (l. 12).
 Penalty: 3,000 bronze drachmas per unrepaid artaba.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.14-1,Acoris,110 BC,,Dionysius son of Cephalas,Dionysius son of Asclepiades,,artaba (wheat),,"Source: P.Dion. 14 (https://papyri.info/current/3097)
+ALD-P.Dion.14-1,Acoris,110 BC,0.67-0.75,Dionysius son of Cephalas,Dionysius son of Asclepiades,,artaba (wheat),,"Source: P.Dion. 14 (https://papyri.info/current/3097)
 
 Original Text:
 (rext)
@@ -22526,7 +22526,7 @@ Date: year 8, Dystros/Tybi 16 (ll. 2, 12).
 Place: Tenis also called Akoris (l. 12).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.16-1,Acoris,109 BC,,Dionysius son of Cephalas; Sarapias alias Senabellis daughter of Heliodorus alias Herieus,Dionysius son of Apollonius,166 2/3,artaba (wheat),,"Source: P.Dion. 16 (https://papyri.info/current/3099)
+ALD-P.Dion.16-1,Acoris,109 BC,0.33-0.41,Dionysius son of Cephalas; Sarapias alias Senabellis daughter of Heliodorus alias Herieus,Dionysius son of Apollonius,166 2/3,artaba (wheat),,"Source: P.Dion. 16 (https://papyri.info/current/3099)
 
 Original Text:
 (rext)
@@ -22770,7 +22770,7 @@ Date: year 10, Hathyr 29 (ll. 2, 14).
 Place: l. 14 is restored as Crocodilopolis also called Akoris; the closing line (l. 41) has Tenis also called Akoris.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.18-1,Acoris,107 BC,,Dionysius son of Cephalas,Dionysius son of Asclepiades,66 2/3,artaba (wheat),,"Source: P.Dion. 18 (https://papyri.info/current/3101)
+ALD-P.Dion.18-1,Acoris,107 BC,0.63-0.71,Dionysius son of Cephalas,Dionysius son of Asclepiades,66 2/3,artaba (wheat),,"Source: P.Dion. 18 (https://papyri.info/current/3101)
 
 Original Text:
 (rext)
@@ -22996,7 +22996,7 @@ Date: year 12 = 9, Choiak 23 (ll. 3, 9, 35).
 Place: Tenis also called Akoris (ll. 9-10, 35).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.21-1,Acoris,113 BC,,Dionysius son of Cephalas,Ammonius son of Ammonius,20,artaba (wheat),0,"Source: P.Dion. 21 (https://papyri.info/current/3105)
+ALD-P.Dion.21-1,Acoris,113 BC,0.26-0.34,Dionysius son of Cephalas,Ammonius son of Ammonius,20,artaba (wheat),0,"Source: P.Dion. 21 (https://papyri.info/current/3105)
 
 Original Text:
 (rext)
@@ -23362,7 +23362,7 @@ Borrowers are sureties for one another (ll. 27-29).
 The repayment of this loan with its interest (60 artabas) is acknowledged in P.Dion. 30.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.25-1,Hermopolis,104 BC,,Dionysius alias Plenis son of Cephalas; Isidora alias Tasis daughter of Hermophilus alias Pachois; Sarapias alias Senabellis daughter of Heliodorus alias Herieus,Pasion alias Pasis son of Petenephotes,54,artaba (wheat),,"Source: P.Dion. 25 (https://papyri.info/current/3109)
+ALD-P.Dion.25-1,Hermopolis,104 BC,0.48-0.56,Dionysius alias Plenis son of Cephalas; Isidora alias Tasis daughter of Hermophilus alias Pachois; Sarapias alias Senabellis daughter of Heliodorus alias Herieus,Pasion alias Pasis son of Petenephotes,54,artaba (wheat),,"Source: P.Dion. 25 (https://papyri.info/current/3109)
 
 Original Text:
 (r)
@@ -23871,7 +23871,7 @@ Place: not stated.
 The original double document is declared lost (ll. 10-12).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dryton.16-1,Pathyris,131 BC,,Apollonius son of Apollodotus alias Psennesis son of Harsiesis; Herais daughter of Ptolemaeus alias Tisris daughter of Paus,Apollonia daughter of Ptolemaeus,35,artaba (wheat),0,"Source: P.Dryton 16 (https://papyri.info/current/254)
+ALD-P.Dryton.16-1,Pathyris,131 BC,0.38-0.46,Apollonius son of Apollodotus alias Psennesis son of Harsiesis; Herais daughter of Ptolemaeus alias Tisris daughter of Paus,Apollonia daughter of Ptolemaeus,35,artaba (wheat),0,"Source: P.Dryton 16 (https://papyri.info/current/254)
 
 Original Text:
 (r)
@@ -24089,7 +24089,7 @@ Date: year 44 (l. 9), Phaophi 15 (l. 1).
 Place: Pathyris (l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dryton.25-1,Pathyris,117 BC,,Harpaesis son of Portis,Caies son of Pates,25,artaba (wheat),,"Source: P.Dryton 25 (https://papyri.info/current/215)
+ALD-P.Dryton.25-1,Pathyris,117 BC,0.37-0.45,Harpaesis son of Portis,Caies son of Pates,25,artaba (wheat),,"Source: P.Dryton 25 (https://papyri.info/current/215)
 
 Original Text:
 (v)
@@ -24158,7 +24158,7 @@ Date: year 53, Choiak 15 (l. 1).
 Place: Pathyris (l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dryton.29-1,Pathyris,105 BC,,Phagonis son of Panobchunis,Sennesis daughter of Patseus,6,artaba (salt),0,"Source: P.Dryton 29 (https://papyri.info/current/66)
+ALD-P.Dryton.29-1,Pathyris,105 BC,0.26-0.34,Phagonis son of Panobchunis,Sennesis daughter of Patseus,6,artaba (salt),0,"Source: P.Dryton 29 (https://papyri.info/current/66)
 
 Original Text:
 (v)
@@ -25050,7 +25050,7 @@ Place: not stated.
 The borrower's name and the sum are lost; Pemnas is taken as lender from the dative after 'the one who has borrowed'.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Erl.67-1,Heracleopolis,AD 591,,Aurelius Antonius son of Turbon; Aurelius Petrus son of Antonius,Flavius Philoxenus son of Petronius,6,solidus (gold),0,"Source: P.Erl. 67 (https://papyri.info/current/20950)
+ALD-P.Erl.67-1,Heracleopolis,AD 591,0.53-0.61,Aurelius Antonius son of Turbon; Aurelius Petrus son of Antonius,Flavius Philoxenus son of Petronius,6,solidus (gold),0,"Source: P.Erl. 67 (https://papyri.info/current/20950)
 
 Original Text:
 (r)
@@ -25248,7 +25248,7 @@ Place: not stated for the loan.
 Lender taken as Sigillius because the claim was left by him to his heirs; the debtor is not expressly named (the addressee, Salman..., may be debtor).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fam.Tebt.4-1,Tebtunis,AD 94,,Chaeremon son of Acusilaus; Cronion son of Acusilaus,Lysimachus son of Didymus,9 2/3,artaba (wheat),,"Source: P.Fam.Tebt. 4 (https://papyri.info/current/10751)
+ALD-P.Fam.Tebt.4-1,Tebtunis,AD 94,0.39-0.47,Chaeremon son of Acusilaus; Cronion son of Acusilaus,Lysimachus son of Didymus,9 2/3,artaba (wheat),,"Source: P.Fam.Tebt. 4 (https://papyri.info/current/10751)
 
 Original Text:
 1,msup αὐθ̣(εντικόν).
@@ -25603,7 +25603,7 @@ Place: not stated.
 Made by a handwritten document (l. 8).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fam.Tebt.22-1,Tebtunis,AD 122,,Heracleides alias Valerius son of Heracleides,Tamystha daughter of Didymus alias Mystharion,212,drachma (silver),,"Source: P.Fam.Tebt. 22 (https://papyri.info/current/10740)
+ALD-P.Fam.Tebt.22-1,Tebtunis,AD 122,0.33,Heracleides alias Valerius son of Heracleides,Tamystha daughter of Didymus alias Mystharion,212,drachma (silver),,"Source: P.Fam.Tebt. 22 (https://papyri.info/current/10740)
 
 Original Text:
 1 ⟦ ἔτους ἑβδόμου Αὐτοκράτορος Καίσαρος Τραιανοῦ Ἁ̣δ̣ριανοῦ Σεβαστοῦ
@@ -26003,7 +26003,7 @@ Date: Phaophi of year 51 (l. 11).
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fay.90-1,Ptolemais Euergetis,AD 234,,Aurelius Polion son of Paemes,Aurelius Agathinus son of Agathus,3,artaba (vegetable seed),,"Source: P.Fay. 90 (https://papyri.info/current/10933)
+ALD-P.Fay.90-1,Ptolemais Euergetis,AD 234,0.06-0.14,Aurelius Polion son of Paemes,Aurelius Agathinus son of Agathus,3,artaba (vegetable seed),,"Source: P.Fay. 90 (https://papyri.info/current/10933)
 
 Original Text:
 (r)
@@ -26653,7 +26653,7 @@ Place: not stated; the place of the document (catalogue). Selilais is the delive
 Borrower's own name is lost; '-orus' is taken as the end of the patronymic.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Flor.1.86-1,,AD 82,,Didyme daughter of Ammonius,Eudaemon,1628,drachma (silver),,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
+ALD-P.Flor.1.86-1,,AD 82,1.84-2.00,Didyme daughter of Ammonius,Eudaemon,1628,drachma (silver),,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
 
 Original Text:
 1 [...] Εὐδαίμονος [πρεσβυτ]έρου [ἀ]μφ̣[οτέρ]ων ἀπὸ Ἑρμοῦ π̣ό̣λ̣[ε]ως τῆς ὑπὲρ Μέμ̣φ̣ι̣ν. ὀφειλομ[ένων τ]ῷ̣ μετ̣ηλλαχό̣[τ]ι̣ ἀ̣τε
@@ -26681,7 +26681,7 @@ Security: mortgage of 16 1/4 catoecic arouras (l. 4).
 Interest: rate not stated; interest for the overdue period is claimed (ll. 21-22).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Flor.1.86-2,,AD 82,,Didyme daughter of Ammonius,Eudaemon,1600,drachma (silver),,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
+ALD-P.Flor.1.86-2,,AD 82,2.92-3.00,Didyme daughter of Ammonius,Eudaemon,1600,drachma (silver),,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
 
 Original Text:
 1 [...] Εὐδαίμονος [πρεσβυτ]έρου [ἀ]μφ̣[οτέρ]ων ἀπὸ Ἑρμοῦ π̣ό̣λ̣[ε]ως τῆς ὑπὲρ Μέμ̣φ̣ι̣ν. ὀφειλομ[ένων τ]ῷ̣ μετ̣ηλλαχό̣[τ]ι̣ ἀ̣τε
@@ -26710,7 +26710,7 @@ Security: mortgage of 16 1/4 catoecic arouras (l. 4).
 Interest: rate not stated; interest for the overdue period is claimed (ll. 21-22).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Flor.1.86-3,,AD 85,,Didyme daughter of Ammonius,Eudaemon,540,drachma,,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
+ALD-P.Flor.1.86-3,,AD 85,0.58-0.66,Didyme daughter of Ammonius,Eudaemon,540,drachma,,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
 
 Original Text:
 1 [...] Εὐδαίμονος [πρεσβυτ]έρου [ἀ]μφ̣[οτέρ]ων ἀπὸ Ἑρμοῦ π̣ό̣λ̣[ε]ως τῆς ὑπὲρ Μέμ̣φ̣ι̣ν. ὀφειλομ[ένων τ]ῷ̣ μετ̣ηλλαχό̣[τ]ι̣ ἀ̣τε
@@ -26737,7 +26737,7 @@ Security: mortgage of 16 1/4 catoecic arouras (l. 4).
 Interest: rate not stated; interest for the overdue period is claimed (ll. 21-22).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Flor.1.86-4,,AD 85,,Didyme daughter of Ammonius,Eudaemon,950,drachma,,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
+ALD-P.Flor.1.86-4,,AD 85,0.58-0.74,Didyme daughter of Ammonius,Eudaemon,950,drachma,,"Source: P.Flor. 1 86 (https://papyri.info/current/23585)
 
 Original Text:
 2 [κνῷ] καὶ ἀδιαθέτῳ [υἱῷ μου] Εὐδ[αί]μονι [ο]ὗ εἶμι κληρονόμος ὑπὸ Διδύμης Ἀμμω̣ν̣ίου ἀπ̣ὸ̣ [τῆς αὐ]τῆς πόλεως κ[αθʼ ἃ]ς
@@ -27131,7 +27131,7 @@ Place: not stated as place of drawing up; the parties and house are of Oxyrhynch
 Sum preserved as the numeral υ (l. 21); the house share also serves as security (ll. 24-28).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fouad.1.47-1,Arsinoite nome,AD 47,,Cronion son of Hareotes,Patron son of Soterichus,240,drachma (silver),12,"Source: P.Fouad 1 47 (https://papyri.info/current/11191)
+ALD-P.Fouad.1.47-1,Arsinoite nome,AD 47,0.88-0.96,Cronion son of Hareotes,Patron son of Soterichus,240,drachma (silver),12,"Source: P.Fouad 1 47 (https://papyri.info/current/11191)
 
 Original Text:
 1 ἔτους ἑβδόμου Τιβερίου Κλαυδίου Καίσαρο[ς Σεβαστοῦ]
@@ -27192,7 +27192,7 @@ Date: year 7 of Claudius, 16 Daisios = Pharmouthi (ll. 1-2).
 Place: a village ending -siris in the division of Polemon (ll. 2-3), name partly lost; the nome is given.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fouad.1.48-1,Oxyrhynchus,AD 90,,Heraclides; Thaisus,Gaius son of Gaius,200,drachma (silver),,"Source: P.Fouad 1 48 (https://papyri.info/current/20993)
+ALD-P.Fouad.1.48-1,Oxyrhynchus,AD 90,0.33-0.49,Heraclides; Thaisus,Gaius son of Gaius,200,drachma (silver),,"Source: P.Fouad 1 48 (https://papyri.info/current/20993)
 
 Original Text:
 1 [ἔτους ἐ]νάτου Αὐτοκράτορος Καίσαρος Δομιτιανοῦ Σεβαστο[ῦ]
@@ -27250,7 +27250,7 @@ Date: year 9 of Domitian, Phamenoth (ll. 1-2).
 Place: in the city of the Oxyrhynchi (l. 2).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fouad.1.48-2,Oxyrhynchus,AD 90,,Heraclides; Thaisus,Gaius son of Gaius,110,artaba (wheat),,"Source: P.Fouad 1 48 (https://papyri.info/current/20993)
+ALD-P.Fouad.1.48-2,Oxyrhynchus,AD 90,0.33-0.49,Heraclides; Thaisus,Gaius son of Gaius,110,artaba (wheat),,"Source: P.Fouad 1 48 (https://papyri.info/current/20993)
 
 Original Text:
 1 [ἔτους ἐ]νάτου Αὐτοκράτορος Καίσαρος Δομιτιανοῦ Σεβαστο[ῦ]
@@ -27308,7 +27308,7 @@ Date: year 9 of Domitian, Phamenoth (ll. 1-2).
 Place: in the city of the Oxyrhynchi (l. 2).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fouad.1.49-1,Tebtunis,AD 100,,Petosiris son of Psoiphis,Harpocration son of Cronion,248,drachma (silver),,"Source: P.Fouad 1 49 (https://papyri.info/current/11192)
+ALD-P.Fouad.1.49-1,Tebtunis,AD 100,0.30-0.38,Petosiris son of Psoiphis,Harpocration son of Cronion,248,drachma (silver),,"Source: P.Fouad 1 49 (https://papyri.info/current/11192)
 
 Original Text:
 1 ⟦ ἔτους τρίτου Αὐτοκρά[τορος Καίσαρ]ος Νέρουα Τραιανοῦ Σεβαστ[οῦ] Γερμανικ[οῦ]
@@ -27395,7 +27395,7 @@ Date: emperor's name lost; catalogue gives end of the 1st century.
 Place: not stated; catalogue gives Tebtynis with a query.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Fouad.1.51-1,Tebtunis,AD 126,,Deius son of Zeuxis; Tyrannus alias Isidorus son of Zeuxis,Hippalus son of Sarapas,496,drachma (silver),,"Source: P.Fouad 1 51 (https://papyri.info/current/11193)
+ALD-P.Fouad.1.51-1,Tebtunis,AD 126,0.91-0.99,Deius son of Zeuxis; Tyrannus alias Isidorus son of Zeuxis,Hippalus son of Sarapas,496,drachma (silver),,"Source: P.Fouad 1 51 (https://papyri.info/current/11193)
 
 Original Text:
 1 ἀντίγραφον [ὁμ]ολογίας.
@@ -27833,7 +27833,7 @@ Date: the loan is of year 18 of Hadrian, Epeiph (ll. 6-7).
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Gen.1.2e.éd.9.bis-1,Phebichis,AD 252,,Aurelius Anubas,,60,drachma (silver),12,"Source: P.Gen. 1 (2e éd.) 9 bis (https://papyri.info/current/23600a)
+ALD-P.Gen.1.2e.éd.9.bis-1,Phebichis,AD 252,0.14-0.22,Aurelius Anubas,,60,drachma (silver),12,"Source: P.Gen. 1 (2e éd.) 9 bis (https://papyri.info/current/23600a)
 
 Original Text:
 (1)
@@ -27908,7 +27908,7 @@ Lender is a woman whose name is lost.
 Interest: a drachma per mina per month (ll. 6-7).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Gen.1.2e.éd.9.bis-2,Phebichis,AD 252,,Aurelius Anubas,,10,artaba (vegetable seed),,"Source: P.Gen. 1 (2e éd.) 9 bis (https://papyri.info/current/23600a)
+ALD-P.Gen.1.2e.éd.9.bis-2,Phebichis,AD 252,0.14-0.22,Aurelius Anubas,,10,artaba (vegetable seed),,"Source: P.Gen. 1 (2e éd.) 9 bis (https://papyri.info/current/23600a)
 
 Original Text:
 (1)
@@ -28220,7 +28220,7 @@ Place: at Apias, division of Themistes (ll. 3-4).
 The borrowers are mutual sureties.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Gen.1.2e.éd.43-1,Ptolemais Euergetis,AD 227,,Aurelius Plution son of Heron; Aurelius Apianus son of Heron; Aurelius Aphrodisius son of Sarapion,Aurelius Demetrius son of Nilus,240,drachma (silver),,"Source: P.Gen. 1 (2e éd.) 43 (https://papyri.info/current/11237)
+ALD-P.Gen.1.2e.éd.43-1,Ptolemais Euergetis,AD 227,0.41-0.57,Aurelius Plution son of Heron; Aurelius Apianus son of Heron; Aurelius Aphrodisius son of Sarapion,Aurelius Demetrius son of Nilus,240,drachma (silver),,"Source: P.Gen. 1 (2e éd.) 43 (https://papyri.info/current/11237)
 
 Original Text:
 1 [ἔτους ἑ]β̣δόμου Αὐτοκράτορος Καίσ̣α̣ρος Μά̣[ρκου Αὐρηλίου Σεουήρου Ἀ]λ̣ε̣ξ̣ά̣ν̣δ̣[ρ]ο̣υ̣ Ε̣ὐ̣σ̣ε̣[βοῦς]
@@ -28279,7 +28279,7 @@ Date: year 7 of Severus Alexander, Choiak (ll. 1-2).
 Place: Ptolemais Euergetis, restored in l. 2; the catalogue place.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Gen.1.2e.éd.43-2,Ptolemais Euergetis,AD 227,,Aurelius Plution son of Heron; Aurelius Apianus son of Heron; Aurelius Aphrodisius son of Sarapion,Aurelius Demetrius son of Nilus,4,artaba (barley),,"Source: P.Gen. 1 (2e éd.) 43 (https://papyri.info/current/11237)
+ALD-P.Gen.1.2e.éd.43-2,Ptolemais Euergetis,AD 227,0.41-0.57,Aurelius Plution son of Heron; Aurelius Apianus son of Heron; Aurelius Aphrodisius son of Sarapion,Aurelius Demetrius son of Nilus,4,artaba (barley),,"Source: P.Gen. 1 (2e éd.) 43 (https://papyri.info/current/11237)
 
 Original Text:
 1 [ἔτους ἑ]β̣δόμου Αὐτοκράτορος Καίσ̣α̣ρος Μά̣[ρκου Αὐρηλίου Σεουήρου Ἀ]λ̣ε̣ξ̣ά̣ν̣δ̣[ρ]ο̣υ̣ Ε̣ὐ̣σ̣ε̣[βοῦς]
@@ -28485,7 +28485,7 @@ Place: not stated.
 Patronymics only partly read.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Gen.4.194-1,Arsinoe,AD 556,,Aurelius Menas son of Pisep,Aurelius Menas son of Thomas,5,solidus (gold),,"Source: P.Gen. 4 194 (https://papyri.info/current/40986)
+ALD-P.Gen.4.194-1,Arsinoe,AD 556,0.30-0.38,Aurelius Menas son of Pisep,Aurelius Menas son of Thomas,5,solidus (gold),,"Source: P.Gen. 4 194 (https://papyri.info/current/40986)
 
 Original Text:
 (r)
@@ -28565,7 +28565,7 @@ Place: at Arsinoe (l. 2).
 Surety: Aurelius Paulus son of Elias.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Gen.4.194-2,Arsinoe,AD 556,,Aurelius Menas son of Pisep,Aurelius Menas son of Thomas,13; 7 1/2,load (tow); small bundle (tow),,"Source: P.Gen. 4 194 (https://papyri.info/current/40986)
+ALD-P.Gen.4.194-2,Arsinoe,AD 556,0.30-0.38,Aurelius Menas son of Pisep,Aurelius Menas son of Thomas,13; 7 1/2,load (tow); small bundle (tow),,"Source: P.Gen. 4 194 (https://papyri.info/current/40986)
 
 Original Text:
 (r)
@@ -29041,7 +29041,7 @@ Date: loan contract of year 50, Choiak (l. 13); repayment year 52, Pauni 1.
 Place: contract drawn up at the same registry, that of Pathyris (ll. 1, 12-13).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Grenf.2.21-1,Pathyris,113 BC,,Psenenuphis son of Portis; Panobchunis son of Portis,Psenimuthis,2; 2000 [...],talent; drachma,0,"Source: P.Grenf. 2 21 (https://papyri.info/current/218)
+ALD-P.Grenf.2.21-1,Pathyris,113 BC,0.30-0.38,Psenenuphis son of Portis; Panobchunis son of Portis,Psenimuthis,2; 2000 [...],talent; drachma,0,"Source: P.Grenf. 2 21 (https://papyri.info/current/218)
 
 Original Text:
 (r)
@@ -29157,7 +29157,7 @@ Place: not stated for the loan.
 The volume is the whole loan; only a quarter share is settled here. Pelaias is taken as creditor because he receives that share; the original lender is not otherwise named.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Grenf.2.24-1,Crocodilopolis (Pathyrite nome),105 BC,,Psemmenches son of Nechuthes,Petearsemtheus son of Panebchunis,6,keramion (wine),0,"Source: P.Grenf. 2 24 (https://papyri.info/current/68)
+ALD-P.Grenf.2.24-1,Crocodilopolis (Pathyrite nome),105 BC,0.53-0.61,Psemmenches son of Nechuthes,Petearsemtheus son of Panebchunis,6,keramion (wine),0,"Source: P.Grenf. 2 24 (https://papyri.info/current/68)
 
 Original Text:
 (r)
@@ -29235,7 +29235,7 @@ Place: ἐν Κροκοδίλων πόλει (l. 2).
 Wine is to be warranted good until Hathyr 30 of the next year (ll. 13-15).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Grenf.2.27-1,Pathyris,103 BC,,Petearsemtheus son of Panobchunis; Petesuchus son of Panobchunis,Petearsemtheus son of Nechutes,5100,drachma (copper),0,"Source: P.Grenf. 2 27 (https://papyri.info/current/71)
+ALD-P.Grenf.2.27-1,Pathyris,103 BC,0.35-0.43,Petearsemtheus son of Panobchunis; Petesuchus son of Panobchunis,Petearsemtheus son of Nechutes,5100,drachma (copper),0,"Source: P.Grenf. 2 27 (https://papyri.info/current/71)
 
 Original Text:
 (r)
@@ -29340,7 +29340,7 @@ The wording 'ἀπὸ 1 talent 5200 drachmas' (l. 19) is taken as the total of t
 Interest: nothing stated for this loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Grenf.2.29-1,Pathyris,102 BC,,Petearsemtheus son of Panobchunis; Petesuchus son of Panobchunis; Phagonis son of Panobchunis; Psennesis son of Panobchunis,Paeris son of Pasemis,10,artaba (wheat),0,"Source: P.Grenf. 2 29 (https://papyri.info/current/73)
+ALD-P.Grenf.2.29-1,Pathyris,102 BC,0.54,Petearsemtheus son of Panobchunis; Petesuchus son of Panobchunis; Phagonis son of Panobchunis; Psennesis son of Panobchunis,Paeris son of Pasemis,10,artaba (wheat),0,"Source: P.Grenf. 2 29 (https://papyri.info/current/73)
 
 Original Text:
 (r)
@@ -29431,7 +29431,7 @@ Date: year 16 = 13, Hathyr 12 (l. 1).
 Place: ἐν Παθύρει (l. 2).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Grenf.2.29-2,Pathyris,102 BC,,Petearsemtheus son of Panobchunis; Petesuchus son of Panobchunis; Phagonis son of Panobchunis; Psennesis son of Panobchunis,Paeris son of Pasemis,13,artaba (barley),0,"Source: P.Grenf. 2 29 (https://papyri.info/current/73)
+ALD-P.Grenf.2.29-2,Pathyris,102 BC,0.54,Petearsemtheus son of Panobchunis; Petesuchus son of Panobchunis; Phagonis son of Panobchunis; Psennesis son of Panobchunis,Paeris son of Pasemis,13,artaba (barley),0,"Source: P.Grenf. 2 29 (https://papyri.info/current/73)
 
 Original Text:
 (r)
@@ -30043,7 +30043,7 @@ Date: year 5 of Gordian, Hathyr 11 (ll. 1-4).
 Place: at Ptolemais Euergetis (l. 4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Hamb.1.58-1,,83 BC,,Heliodorus son of Zenon,Heliodorus,4 2/3,artaba (wheat),,"Source: P.Hamb. 1 58 (https://papyri.info/current/5131)
+ALD-P.Hamb.1.58-1,,83 BC,0.49-0.57,Heliodorus son of Zenon,Heliodorus,4 2/3,artaba (wheat),,"Source: P.Hamb. 1 58 (https://papyri.info/current/5131)
 
 Original Text:
 (r)
@@ -30122,7 +30122,7 @@ Date: year 5, Hathyr (l. 12).
 Place: sitologoi of Karanis (l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Hamb.2.183-1,Tacona (Oxyrhynchite nome),251 BC,,Polemon,Zenodorus,1 [...] 650,bundle (hay),,"Source: P.Hamb. 2 183 (https://papyri.info/current/4337)
+ALD-P.Hamb.2.183-1,Tacona (Oxyrhynchite nome),251 BC,1.67-1.75,Polemon,Zenodorus,1 [...] 650,bundle (hay),,"Source: P.Hamb. 2 183 (https://papyri.info/current/4337)
 
 Original Text:
 1 [β]ασιλεύοντος Πτολεμ̣[αί]ου το̣[ῦ Πτολεμαίου]
@@ -30297,7 +30297,7 @@ The numeral is printed Γ, read as 3000; the figure 67 for the remaining princip
 The lender's name is partly restored here but preserved at l. 13.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Harr.1.85-1,Oxyrhynchus,AD 117,,,Hermaeus alias Hermaeon son of Dionysius,84,drachma (silver),12,"Source: P.Harr. 1 85 (https://papyri.info/current/21070)
+ALD-P.Harr.1.85-1,Oxyrhynchus,AD 117,0.66-0.74,,Hermaeus alias Hermaeon son of Dionysius,84,drachma (silver),12,"Source: P.Harr. 1 85 (https://papyri.info/current/21070)
 
 Original Text:
 1 [ἀπʼ Ὀξυρύγχων πόλεως μετὰ κυρίου τοῦ]
@@ -30599,7 +30599,7 @@ Place: not stated.
 The borrower's name is taken from the subscription with ἔσχον (ll. 20-22); the lender's name is not securely identified.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Heid.3.239-1,Ptolemais Euergetis,AD 163,,Dius son of Herophilus,Paulinus son of [...]on,112,drachma (silver),12,"Source: P.Heid. 3 239 (https://papyri.info/current/11468)
+ALD-P.Heid.3.239-1,Ptolemais Euergetis,AD 163,0.37-0.45,Dius son of Herophilus,Paulinus son of [...]on,112,drachma (silver),12,"Source: P.Heid. 3 239 (https://papyri.info/current/11468)
 
 Original Text:
 (2)
@@ -31264,7 +31264,7 @@ Date: not stated; the year of the document.
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Heid.Kopt.18.Vo-1,Hermopolite nome,AD 675-800,,Abraham son of Mena,Shenute son of Severus,3,solidus (gold),,"Source: P.Heid.Kopt. 18 Vo (https://papyri.info/current/832311)
+ALD-P.Heid.Kopt.18.Vo-1,Hermopolite nome,AD 675-800,0.10,Abraham son of Mena,Shenute son of Severus,3,solidus (gold),,"Source: P.Heid.Kopt. 18 Vo (https://papyri.info/current/832311)
 
 Original Text:
 1 ⲁ[ⲛⲟⲕ ⲉ]ⲃ[ⲣⲁϩ]ⲏ̣ⲙ̣ ⲡϣⲉⲛ ⲁⲡⲁ ⲙⲏⲛⲁ ⲡⲣ̣ⲱⲙ [...] ⲛ̣ⲡⲉⲙ̣ϩⲓⲧ ⲛ̣ϣⲙⲟⲩⲛ ⲉⲓⲥϩⲁⲓ ⲛⲁⲡⲁ ϣⲉⲛⲟⲩⲧⲉ
@@ -34389,7 +34389,7 @@ Place: not stated; catalogue Arsinoiton Polis (?).
 The sum is 3 solidi less 5 1/4 carats (ll. 3-4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Kron.7-1,Tebtunis,AD 106,,Cronion son of Teos,Sabinus son of Acusilaus,100,drachma (silver),,"Source: P.Kron. 7 (https://papyri.info/current/11592)
+ALD-P.Kron.7-1,Tebtunis,AD 106,0.07,Cronion son of Teos,Sabinus son of Acusilaus,100,drachma (silver),,"Source: P.Kron. 7 (https://papyri.info/current/11592)
 
 Original Text:
 (r)
@@ -34483,7 +34483,7 @@ Place: 'at Tebtunis' (l. 2).
 The sum (236 drachmas) is wholly restored (l. 14), so volume is left empty.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Kron.9-1,Tebtunis,AD 111,,Orsenuphis son of Patynis; Cronion son of Cheos,Didymus son of Didymus,20,artaba (wheat),,"Source: P.Kron. 9 (https://papyri.info/current/11594)
+ALD-P.Kron.9-1,Tebtunis,AD 111,0.51-0.59,Orsenuphis son of Patynis; Cronion son of Cheos,Didymus son of Didymus,20,artaba (wheat),,"Source: P.Kron. 9 (https://papyri.info/current/11594)
 
 Original Text:
 1 ἔτους πεντεκαιδεκ̣ά̣του Αὐτοκράτορος Καίσαρος Ν̣έρουα Τραιανοῦ
@@ -34560,7 +34560,7 @@ Date: year 15 of Trajan, Neos Sebastos 25 (ll. 1-3).
 Place: 'at Tebtunis' (l. 3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Kron.9-2,Tebtunis,AD 111,,Orsenuphis son of Patynis; Cronion son of Cheos,Didymus son of Didymus,20,artaba (barley),,"Source: P.Kron. 9 (https://papyri.info/current/11594)
+ALD-P.Kron.9-2,Tebtunis,AD 111,0.51-0.59,Orsenuphis son of Patynis; Cronion son of Cheos,Didymus son of Didymus,20,artaba (barley),,"Source: P.Kron. 9 (https://papyri.info/current/11594)
 
 Original Text:
 1 ἔτους πεντεκαιδεκ̣ά̣του Αὐτοκράτορος Καίσαρος Ν̣έρουα Τραιανοῦ
@@ -34822,7 +34822,7 @@ Place: not stated; the place of the document.
 Wheat and artabas are restored (only a doubtful pi survives, l. 10); quantity lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Kron.17-1,Tebtunis,AD 140,,Taorsenuphis daughter of Cronion; Tephorsais daughter of Cronion,Didyme daughter of Heron,382,drachma,,"Source: P.Kron. 17 (https://papyri.info/current/11538)
+ALD-P.Kron.17-1,Tebtunis,AD 140,0.93-1.00,Taorsenuphis daughter of Cronion; Tephorsais daughter of Cronion,Didyme daughter of Heron,382,drachma,,"Source: P.Kron. 17 (https://papyri.info/current/11538)
 
 Original Text:
 1 ἔτους τετάρτου Αὐτοκράτορος Καίσαρος Τίτου Αἰλίου Ἁδριανοῦ
@@ -35100,7 +35100,7 @@ Place: not stated.
 Borrowers: the sisters Taorsenuphis and Tephorsais, to whom the receipt agreement is made (edition ll. 13-16 and verso); the lender's name is not securely preserved (Tephorsais daughter of Sokeus is named, role unclear).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Kron.46-1,Tebtunis,AD 153,,Harphaesis son of Cronion,Anubion son of Isidorus,96,drachma (silver),0,"Source: P.Kron. 46 (https://papyri.info/current/11568)
+ALD-P.Kron.46-1,Tebtunis,AD 153,0.55-0.63,Harphaesis son of Cronion,Anubion son of Isidorus,96,drachma (silver),0,"Source: P.Kron. 46 (https://papyri.info/current/11568)
 
 Original Text:
 1 Ἀνουβίωνι Ἰσιδώ[ρου ][...]...[...]α
@@ -35409,7 +35409,7 @@ Place: not stated; the notary and a witness are from Antinoopolis (ll. 16-18).
 Security: mortgage (hypotheke); the lender's name is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Köln.3.158-1,Heracleopolis,AD 599,,Aurelius Paulus; Aurelius Victor,Aurelius Dioscorus son of Sarmates,2,solidus (gold),,"Source: P.Köln 3 158 (https://papyri.info/current/21228)
+ALD-P.Köln.3.158-1,Heracleopolis,AD 599,0.87-0.94,Aurelius Paulus; Aurelius Victor,Aurelius Dioscorus son of Sarmates,2,solidus (gold),,"Source: P.Köln 3 158 (https://papyri.info/current/21228)
 
 Original Text:
 (r)
@@ -35601,7 +35601,7 @@ Date: not preserved; catalogue date 7th-8th century.
 Place: Heracleopolis (l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Köln.8.350-1,Crocodilopolis,143 BC,,Philemon son of Antisthenes,Cephalon son of Sara[...],100,artaba (wheat),,"Source: P.Köln 8 350 (https://papyri.info/current/41541)
+ALD-P.Köln.8.350-1,Crocodilopolis,143 BC,0.82-0.90,Philemon son of Antisthenes,Cephalon son of Sara[...],100,artaba (wheat),,"Source: P.Köln 8 350 (https://papyri.info/current/41541)
 
 Original Text:
 (r)
@@ -36215,7 +36215,7 @@ Date: reign of Commodus, Phamenoth (ll. 24-29); catalogue AD 183.
 Place: parties and bank at Oxyrhynchus (ll. 2-8).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Köln.17.653-1,Heracleopolite nome,253 BC,,Teos son of Paus,Pasis,,drachma,,"Source: P.Köln 17 653 (https://papyri.info/current/703400)
+ALD-P.Köln.17.653-1,Heracleopolite nome,253 BC,2.00,Teos son of Paus,Pasis,,drachma,,"Source: P.Köln 17 653 (https://papyri.info/current/703400)
 
 Original Text:
 1 Τεῶς Παοῦτο̣ς ...τ...[...]
@@ -36674,7 +36674,7 @@ Place: not stated.
 Security: 3 arouras near Moirai (ll. 8-9). The same debt appears to recur in Chrest.Mitt. 211.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lips.1.9-1,Hermopolis,AD 219,,Aurelia Collauchis daughter of Thaesis,Aurelius Tithoetion alias Sarapammon son of Hermias alias Achilleus,840,drachma (silver),12,"Source: P.Lips. 1 9 (https://papyri.info/current/22329)
+ALD-P.Lips.1.9-1,Hermopolis,AD 219,1.69-1.77,Aurelia Collauchis daughter of Thaesis,Aurelius Tithoetion alias Sarapammon son of Hermias alias Achilleus,840,drachma (silver),12,"Source: P.Lips. 1 9 (https://papyri.info/current/22329)
 
 Original Text:
 1 βιβλ(ιοφύλαξιν) ἐγ(κτήσεων) Ἑρμ(ο)[π(ο)]λ(είτου)
@@ -36856,7 +36856,7 @@ Place: not stated.
 Security: hypothec of a half share of 41 1/4 arouras and a quarter share of an orchard.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lips.1.11-1,Hermopolis,AD 247,,Aurelius [...] son of Saras,,1200,drachma (silver),12,"Source: P.Lips. 1 11 (https://papyri.info/current/22331)
+ALD-P.Lips.1.11-1,Hermopolis,AD 247,0.74-0.82,Aurelius [...] son of Saras,,1200,drachma (silver),12,"Source: P.Lips. 1 11 (https://papyri.info/current/22331)
 
 Original Text:
 1 [χαίρειν. ὁμολογῶ ἐσχηκέναι παρά σου] δ̣ι̣ὰ̣ [χει]ρ̣ὸ̣ς̣ ἐ̣ξ̣ ο̣[ἴκο]υ χ̣ρ̣ῆ̣[σι]ν ἔν
@@ -37112,7 +37112,7 @@ Place: Tebtunis, from the nomographos (l. 19).
 Lender's name is lost; Ptolemaeus is the keeper of the contract. The number and full names of the borrowers are uncertain.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lips.2.130-1,Tebtunis,AD 16,,Marsisuchus son of Marepsemis; Tamarres daughter of Maron,Colleutis daughter of Psoiphis,24,drachma (silver),,"Source: P.Lips. 2 130 (https://papyri.info/current/44413)
+ALD-P.Lips.2.130-1,Tebtunis,AD 16,0.07,Marsisuchus son of Marepsemis; Tamarres daughter of Maron,Colleutis daughter of Psoiphis,24,drachma (silver),,"Source: P.Lips. 2 130 (https://papyri.info/current/44413)
 
 Original Text:
 (r)
@@ -37492,7 +37492,7 @@ Date: not stated.
 Place: bank at Chenoboskia (l. 38).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.2.218-1,Pathyris,111 BC,,Phatres son of Chensthotes,Nechutes son of Petearsemtheus,13 1/3,artaba (wheat),,"Source: P.Lond. 2 218 (https://papyri.info/current/213)
+ALD-P.Lond.2.218-1,Pathyris,111 BC,0.56-0.64,Phatres son of Chensthotes,Nechutes son of Petearsemtheus,13 1/3,artaba (wheat),,"Source: P.Lond. 2 218 (https://papyri.info/current/213)
 
 Original Text:
 (r)
@@ -37608,7 +37608,7 @@ Place: not stated.
 The quantity is lost; the borrowers' names are mostly lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.2.277-1,Soknopaiou Nesos,AD 23,,Panephrymmis son of Herieus,Stotoetis son of Tesenuphis,64; 4,drachma (silver); obol,12,"Source: P.Lond. 2 277 (https://papyri.info/current/11664)
+ALD-P.Lond.2.277-1,Soknopaiou Nesos,AD 23,0.90-0.97,Panephrymmis son of Herieus,Stotoetis son of Tesenuphis,64; 4,drachma (silver); obol,12,"Source: P.Lond. 2 277 (https://papyri.info/current/11664)
 
 Original Text:
 1 ἀντίγραφον δανηον ὑποθήκει ἑβδόμο̣υ̣
@@ -37669,7 +37669,7 @@ Security: a seventh share of a house and court (ll. 1-3).
 Thases daughter of Nestnephis, the borrower's wife, consents (ll. 13-17).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.2.308-1,Heraclea (Arsinoite nome),AD 145,,Apollonius son of Castor,Stotoetis son of Horus,200,drachma (silver),,"Source: P.Lond. 2 308 (https://papyri.info/current/11687)
+ALD-P.Lond.2.308-1,Heraclea (Arsinoite nome),AD 145,0.70-0.78,Apollonius son of Castor,Stotoetis son of Horus,200,drachma (silver),,"Source: P.Lond. 2 308 (https://papyri.info/current/11687)
 
 Original Text:
 1 ἔτους ἐνάτου Αὐτοκράτορος Καίσαρος Τίτου Αἰλίου
@@ -37735,7 +37735,7 @@ Place: Heraclea, Themistos division (ll. 3-4).
 The money loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.2.308-2,Heraclea (Arsinoite nome),AD 145,,Apollonius son of Castor,Stotoetis son of Horus,15,artaba (wheat),,"Source: P.Lond. 2 308 (https://papyri.info/current/11687)
+ALD-P.Lond.2.308-2,Heraclea (Arsinoite nome),AD 145,0.70-0.78,Apollonius son of Castor,Stotoetis son of Horus,15,artaba (wheat),,"Source: P.Lond. 2 308 (https://papyri.info/current/11687)
 
 Original Text:
 1 ἔτους ἐνάτου Αὐτοκράτορος Καίσαρος Τίτου Αἰλίου
@@ -37801,7 +37801,7 @@ Place: Heraclea, Themistos division (ll. 3-4).
 The wheat loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.2.311-1,Heraclea (Arsinoite nome),AD 149,,Thaesis daughter of Panephremmis,Heraclea daughter of Dioscorus,1200,drachma (silver),12,"Source: P.Lond. 2 311 (https://papyri.info/current/11690)
+ALD-P.Lond.2.311-1,Heraclea (Arsinoite nome),AD 149,0.89-0.97,Thaesis daughter of Panephremmis,Heraclea daughter of Dioscorus,1200,drachma (silver),12,"Source: P.Lond. 2 311 (https://papyri.info/current/11690)
 
 Original Text:
 1 [(ἔτους) δω]δεκάτου Αὐτοκρά[τορος] Καίσαρος Τίτου Αἰλίου Ἁδριανοῦ Ἀντωνίνου Σεβαστοῦ Εὐσεβοῦς μηνὸς Ξαντικοῦ ιβ
@@ -37865,7 +37865,7 @@ Place: at Heraclea, Themistes division (l. 2).
 Security: land and two slaves (ll. 10-13); her three sons are sureties.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.2.336-1,Ptolemais Euergetis,AD 167,,Stotoetis son of Stotoetis; Alpaeis son of Herieus; Pecysis son of Stotoetis; Harpagathes son of Satabus; Satabus son of Satabus,Pharion son of Didas,400,drachma (silver),12,"Source: P.Lond. 2 336 (https://papyri.info/current/11716)
+ALD-P.Lond.2.336-1,Ptolemais Euergetis,AD 167,0.35-0.43,Stotoetis son of Stotoetis; Alpaeis son of Herieus; Pecysis son of Stotoetis; Harpagathes son of Satabus; Satabus son of Satabus,Pharion son of Didas,400,drachma (silver),12,"Source: P.Lond. 2 336 (https://papyri.info/current/11716)
 
 Original Text:
 1 ⟦ ἔτους ἑβδόμου Αὐτοκράτορος Καίσαρος
@@ -38057,7 +38057,7 @@ Date: agreement completed in year 16 of Antoninus Pius (ll. 21-22).
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.3.939-1,Hermopolis,AD 225,,Aurelius Kopreas son of Eudaemon,Aurelius Theognostus alias Morus son of Hermaeus,64,drachma (silver),12,"Source: P.Lond. 3 939 (https://papyri.info/current/22723)
+ALD-P.Lond.3.939-1,Hermopolis,AD 225,0.24-0.31,Aurelius Kopreas son of Eudaemon,Aurelius Theognostus alias Morus son of Hermaeus,64,drachma (silver),12,"Source: P.Lond. 3 939 (https://papyri.info/current/22723)
 
 Original Text:
 1 [Αὐρήλιος] Κοπρέας Εὐδαίμονος μη
@@ -39539,7 +39539,7 @@ Place: not stated as place of drawing up; the place of the document.
 Joint loan with mutual surety.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Louvre.1.19-1,Ptolemais Euergetis,AD 216,,Aurelius Sotas son of Apynchis,Gaius Julius Saturnilus son of Gaius Julius Saturnilus,72,drachma (silver),,"Source: P.Louvre 1 19 (https://papyri.info/current/11831)
+ALD-P.Louvre.1.19-1,Ptolemais Euergetis,AD 216,0.48-0.56,Aurelius Sotas son of Apynchis,Gaius Julius Saturnilus son of Gaius Julius Saturnilus,72,drachma (silver),,"Source: P.Louvre 1 19 (https://papyri.info/current/11831)
 
 Original Text:
 (r)
@@ -39593,7 +39593,7 @@ Place: in Ptolemais Euergetis (l. 5).
 The vegetable seed lent in the same contract is a separate row.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Louvre.1.19-2,Ptolemais Euergetis,AD 216,,Aurelius Sotas son of Apynchis,Gaius Julius Saturnilus son of Gaius Julius Saturnilus,7 1/2,metron (vegetable seed),,"Source: P.Louvre 1 19 (https://papyri.info/current/11831)
+ALD-P.Louvre.1.19-2,Ptolemais Euergetis,AD 216,0.48-0.56,Aurelius Sotas son of Apynchis,Gaius Julius Saturnilus son of Gaius Julius Saturnilus,7 1/2,metron (vegetable seed),,"Source: P.Louvre 1 19 (https://papyri.info/current/11831)
 
 Original Text:
 (r)
@@ -40109,7 +40109,7 @@ Date: not stated; the year of the document.
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mert.1.6-1,Nestou epoikion (Arsinoite nome),77 BC,,Ptolemaeus alias Petesuchus son of Horus; Apollonia alias Tasutis daughter of Harchypsis,Castor son of Mithrodates; Hilara,1 1/4,artaba (wheat),,"Source: P.Mert. 1 6 (https://papyri.info/current/5239)
+ALD-P.Mert.1.6-1,Nestou epoikion (Arsinoite nome),77 BC,0.31-0.39,Ptolemaeus alias Petesuchus son of Horus; Apollonia alias Tasutis daughter of Harchypsis,Castor son of Mithrodates; Hilara,1 1/4,artaba (wheat),,"Source: P.Mert. 1 6 (https://papyri.info/current/5239)
 
 Original Text:
 (ext)
@@ -40200,7 +40200,7 @@ Hilara is named with Castor as lender (l. 10), but repayment is to Castor alone.
 The docket names a different-looking recipient (Iriniu(?) child of Sentheus) from the borrowers inside.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mert.1.14-1,Oxyrhynchus,AD 103,,Diogenes alias Sarapion son of Sarapion,Ammonius son of Sarapion,170,artaba (wheat),,"Source: P.Mert. 1 14 (https://papyri.info/current/21294)
+ALD-P.Mert.1.14-1,Oxyrhynchus,AD 103,0.50-0.58,Diogenes alias Sarapion son of Sarapion,Ammonius son of Sarapion,170,artaba (wheat),,"Source: P.Mert. 1 14 (https://papyri.info/current/21294)
 
 Original Text:
 (r)
@@ -40267,7 +40267,7 @@ Equivalent wheat is returned to a third destination (the granary) for the lender
 The earlier debt to Pausanias (ll. 16-17) is of unstated origin and not counted.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mert.1.25-1,Oxyrhynchite nome,AD 214,,Pamunis son of Deius,Marcus Aurelius Valens son of Apollonius,100,drachma (silver),,"Source: P.Mert. 1 25 (https://papyri.info/current/21299)
+ALD-P.Mert.1.25-1,Oxyrhynchite nome,AD 214,0.28,Pamunis son of Deius,Marcus Aurelius Valens son of Apollonius,100,drachma (silver),,"Source: P.Mert. 1 25 (https://papyri.info/current/21299)
 
 Original Text:
 1 Παμοῦνις Δ̣ε̣ί̣ου μητρὸς Θατρῆ
@@ -40525,7 +40525,7 @@ The sum in l. 2 is taken as the principal; only '-hundred eight' survives.
 Security: three arouras. Borrower's name is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mert.3.110-1,Tebtunis,AD 154,,Pachnubis son of Orseus,Thaubarion daughter of Cronion,40,drachma (silver),,"Source: P.Mert. 3 110 (https://papyri.info/current/11946)
+ALD-P.Mert.3.110-1,Tebtunis,AD 154,0.38-0.46,Pachnubis son of Orseus,Thaubarion daughter of Cronion,40,drachma (silver),,"Source: P.Mert. 3 110 (https://papyri.info/current/11946)
 
 Original Text:
 (r)
@@ -40605,7 +40605,7 @@ Place: Tebtunis (l. 5).
 The money loan; barley is a second row.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mert.3.110-2,Tebtunis,AD 154,,Pachnubis son of Orseus,Thaubarion daughter of Cronion,2,artaba (barley),,"Source: P.Mert. 3 110 (https://papyri.info/current/11946)
+ALD-P.Mert.3.110-2,Tebtunis,AD 154,0.38-0.46,Pachnubis son of Orseus,Thaubarion daughter of Cronion,2,artaba (barley),,"Source: P.Mert. 3 110 (https://papyri.info/current/11946)
 
 Original Text:
 (r)
@@ -45118,7 +45118,7 @@ Date: 11th year of Hadrian, Pauni 14 (ll. 39-41).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Mil.Vogl.2.108-1,Tebtunis,AD 102,,Didymus son of Apollonius,Soterichus son of Soterichus,60,drachma (silver),,"Source: P.Mil.Vogl. 2 108 (https://papyri.info/current/12354)
+ALD-P.Mil.Vogl.2.108-1,Tebtunis,AD 102,0.97-1.05,Didymus son of Apollonius,Soterichus son of Soterichus,60,drachma (silver),,"Source: P.Mil.Vogl. 2 108 (https://papyri.info/current/12354)
 
 Original Text:
 1 Δίδυμος Ἀπολλωνίου
@@ -45412,7 +45412,7 @@ Place: not stated.
 The borrower's name and the sum are lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Münch.3.94-1,Ptolemais Euergetis,AD 98-102,,Panephremmis son of Paus,Achilleus son of Acusilaus,560,drachma (silver),,"Source: P.Münch. 3 94 (https://papyri.info/current/12477)
+ALD-P.Münch.3.94-1,Ptolemais Euergetis,AD 98-102,0.37-0.45,Panephremmis son of Paus,Achilleus son of Acusilaus,560,drachma (silver),,"Source: P.Münch. 3 94 (https://papyri.info/current/12477)
 
 Original Text:
 1 ⟦ [ἔτους ][...][ Αὐτοκράτορ]ος Καίσαρος [Ν]έρουα Τραια̣ν̣οῦ̣ Σεβαστοῦ ⟧
@@ -45449,7 +45449,7 @@ Date: a year of Trajan, lost; range from the catalogue.
 Place: Ptolemais Euergetis (ll. 2-3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Münch.3.96-1,Ptolemais Euergetis,AD 158,,Sarapion son of Demetrius; Ischyrion son of Herodes,Aphrodisius son of Dioscorus,108,drachma (silver),,"Source: P.Münch. 3 96 (https://papyri.info/current/12479)
+ALD-P.Münch.3.96-1,Ptolemais Euergetis,AD 158,0.61-0.69,Sarapion son of Demetrius; Ischyrion son of Herodes,Aphrodisius son of Dioscorus,108,drachma (silver),,"Source: P.Münch. 3 96 (https://papyri.info/current/12479)
 
 Original Text:
 (r)
@@ -46489,7 +46489,7 @@ Date: consulship of 308, a.d. XII Kal. Mart. (ll. 11-14).
 Place: not stated as place of drawing up; catalogue place of writing.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Nepheros.32-1,Heracleopolite nome,AD 344,,Aurelius Onnophris son of Psaius,Aurelius Papnuthius son of Sarapion,80,talent (silver),,"Source: P.Nepheros 32 (https://papyri.info/current/21454)
+ALD-P.Nepheros.32-1,Heracleopolite nome,AD 344,0.27-0.35,Aurelius Onnophris son of Psaius,Aurelius Papnuthius son of Sarapion,80,talent (silver),,"Source: P.Nepheros 32 (https://papyri.info/current/21454)
 
 Original Text:
 1 ὑ̣π̣[ατ]ί̣α̣[ς] Φ̣λ̣(αυίου) Λεοντίου τοῦ λαμπροτάτου
@@ -46906,7 +46906,7 @@ Date: year 12/11/4, Phaophi 20 (ll. 24-28).
 Place: measured out in the village of Philadelphia (l. 7).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oslo.2.39-1,Theadelphia,AD 146,,Hermas son of Heron,Isidorus son of Marion,176,drachma (silver),,"Source: P.Oslo 2 39 (https://papyri.info/current/12565)
+ALD-P.Oslo.2.39-1,Theadelphia,AD 146,0.44-0.52,Hermas son of Heron,Isidorus son of Marion,176,drachma (silver),,"Source: P.Oslo 2 39 (https://papyri.info/current/12565)
 
 Original Text:
 1 ⟦ ἔτους ἐνάτου Αὐτοκράτο[ρο]ς̣
@@ -47040,7 +47040,7 @@ Place: Oxyrhynchus (ll. 1-3, restored; catalogue).
 Security: slave Isarous and her offspring. The same loan is mentioned in P.Oslo 2 40 B.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oslo.2.40.B-1,Oxyrhynchus,AD 150,,Ptolemaeus son of Apion,Apion alias Petosorapis son of Petosorapis,1400,drachma (silver),12,"Source: P.Oslo 2 40 B (https://papyri.info/current/21518)
+ALD-P.Oslo.2.40.B-1,Oxyrhynchus,AD 150,0.50,Ptolemaeus son of Apion,Apion alias Petosorapis son of Petosorapis,1400,drachma (silver),12,"Source: P.Oslo 2 40 B (https://papyri.info/current/21518)
 
 Original Text:
 (1B)
@@ -47276,7 +47276,7 @@ Place: not stated; the house is at Euhemeria (l. 6).
 Security: a one-storeyed small house.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oslo.3.131-1,Theadelphia,AD 118,,Dioscorus son of Heraclides; Sarapias daughter of Theon,Leonides son of Herodes,28,drachma (silver),,"Source: P.Oslo 3 131 (https://papyri.info/current/12570)
+ALD-P.Oslo.3.131-1,Theadelphia,AD 118,0.35-0.43,Dioscorus son of Heraclides; Sarapias daughter of Theon,Leonides son of Herodes,28,drachma (silver),,"Source: P.Oslo 3 131 (https://papyri.info/current/12570)
 
 Original Text:
 (r)
@@ -47357,7 +47357,7 @@ Date: year 2 of Hadrian, Tybi 22 (ll. 1-4).
 Place: Theadelphia (ll. 4-5).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oslo.3.131-2,Theadelphia,AD 118,,Dioscorus son of Heraclides; Sarapias daughter of Theon,Leonides son of Herodes,1 7/12,artaba (wheat),,"Source: P.Oslo 3 131 (https://papyri.info/current/12570)
+ALD-P.Oslo.3.131-2,Theadelphia,AD 118,0.35-0.43,Dioscorus son of Heraclides; Sarapias daughter of Theon,Leonides son of Herodes,1 7/12,artaba (wheat),,"Source: P.Oslo 3 131 (https://papyri.info/current/12570)
 
 Original Text:
 (r)
@@ -56894,7 +56894,7 @@ Date: the date is not preserved; the date of the document (HGV: early 5th centur
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oxy.Hels.31-1,Oxyrhynchus,AD 86,,Taos daughter of Horus,Petosiris alias Pl[...],500,drachma (silver),,"Source: P.Oxy.Hels. 31 (https://papyri.info/current/15813)
+ALD-P.Oxy.Hels.31-1,Oxyrhynchus,AD 86,1.84-2.00,Taos daughter of Horus,Petosiris alias Pl[...],500,drachma (silver),,"Source: P.Oxy.Hels. 31 (https://papyri.info/current/15813)
 
 Original Text:
 (r)
@@ -56994,7 +56994,7 @@ Place: Oxyrhynchus (l. 3, partly restored).
 Hundreds of the sum lost; lender's own name lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oxy.Hels.36-1,Oxyrhynchus,AD 167,,Dionysia daughter of Diogenes,Demetrius son of Sarapas,800,drachma (silver),12,"Source: P.Oxy.Hels. 36 (https://papyri.info/current/15819)
+ALD-P.Oxy.Hels.36-1,Oxyrhynchus,AD 167,1.91,Dionysia daughter of Diogenes,Demetrius son of Sarapas,800,drachma (silver),12,"Source: P.Oxy.Hels. 36 (https://papyri.info/current/15819)
 
 Original Text:
 01 [Διονυσία Διογένους Πέρσης τῆς]
@@ -57799,7 +57799,7 @@ Security: mortgage of a vineyard of 1 1/2 arouras near Palosis (ll. 16-18).
 Later settlement: 6 talents due in years 36 and 37 each; only 3 metretae of wine and 1 talent 4700 drachmas paid (ll. 25-31).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Prag.1.32-1,Heraclea (Arsinoite nome),AD 157,,Panephremis son of Anchophis,Harpagathes son of Harpagathes,420,drachma (silver),,"Source: P.Prag. 1 32 (https://papyri.info/current/12766)
+ALD-P.Prag.1.32-1,Heraclea (Arsinoite nome),AD 157,0.54-0.62,Panephremis son of Anchophis,Harpagathes son of Harpagathes,420,drachma (silver),,"Source: P.Prag. 1 32 (https://papyri.info/current/12766)
 
 Original Text:
 1 ⟦ ἔτους πρώτου καὶ εἰκοστοῦ Αὐτοκράτορο̣ς̣
@@ -57902,7 +57902,7 @@ Date: year 21 of Antoninus Pius, Hathyr 15 (ll. 1-4).
 Place: Heracleia of the Themistos division (ll. 4-5).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Prag.1.32-2,Heraclea (Arsinoite nome),AD 157,,Panephremis son of Anchophis,Harpagathes son of Harpagathes,16,artaba (wheat),,"Source: P.Prag. 1 32 (https://papyri.info/current/12766)
+ALD-P.Prag.1.32-2,Heraclea (Arsinoite nome),AD 157,0.54-0.62,Panephremis son of Anchophis,Harpagathes son of Harpagathes,16,artaba (wheat),,"Source: P.Prag. 1 32 (https://papyri.info/current/12766)
 
 Original Text:
 1 ⟦ ἔτους πρώτου καὶ εἰκοστοῦ Αὐτοκράτορο̣ς̣
@@ -58996,7 +58996,7 @@ Security: mortgage of 83 1/4 arouras, whose produce the lender has been taking.
 The petitioners call Musaeus 'our lender'; the text does not say who originally contracted the loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ryl.2.160.D-1,Soknopaiou Nesos,AD 42,,Stotoetis son of Panephrymmis,Apynchis son of Panephrymmis,34,drachma (silver),12,"Source: P.Ryl. 2 160 D (https://papyri.info/current/45838)
+ALD-P.Ryl.2.160.D-1,Soknopaiou Nesos,AD 42,0.96-1.04,Stotoetis son of Panephrymmis,Apynchis son of Panephrymmis,34,drachma (silver),12,"Source: P.Ryl. 2 160 D (https://papyri.info/current/45838)
 
 Original Text:
 (2)
@@ -59093,7 +59093,7 @@ Date: year 2 of Claudius, Epeiph 16 (ll. 1-3); registered Caesareius 26.
 Place: Soknopaiou Nesos (ll. 3-4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ryl.2.160.c.col.2-1,Soknopaiou Nesos,AD 32,,Thaesis daughter of Panephrymmis,Tanephrymmis daughter of Onnophris,100,drachma (silver),12,"Source: P.Ryl. 2 160 c col. 2 (https://papyri.info/current/12946)
+ALD-P.Ryl.2.160.c.col.2-1,Soknopaiou Nesos,AD 32,0.85-0.93,Thaesis daughter of Panephrymmis,Tanephrymmis daughter of Onnophris,100,drachma (silver),12,"Source: P.Ryl. 2 160 c col. 2 (https://papyri.info/current/12946)
 
 Original Text:
 (2)
@@ -59197,7 +59197,7 @@ Place: Soknopaiou Nesos (ll. 4-5).
 Part 1 is a sale of a house by the borrower to the lender on the same day, apparently security for this loan; the loan text does not itself mention it.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ryl.2.173-1,,AD 34,,Antiphilus son of Ptolemaeus,Hermias son of Apollonius,20,drachma (silver),,"Source: P.Ryl. 2 173 (https://papyri.info/current/19519)
+ALD-P.Ryl.2.173-1,,AD 34,0.11,Antiphilus son of Ptolemaeus,Hermias son of Apollonius,20,drachma (silver),,"Source: P.Ryl. 2 173 (https://papyri.info/current/19519)
 
 Original Text:
 1 ἀντίγραφον διαγραφῆς διὰ τῆς Πτολ(εμαίου) ἰδιωτικ(ῆς) τρα(πέζης).
@@ -59242,7 +59242,7 @@ Date: year 20 of Tiberius, Mesore 24 (l. 2).
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ryl.2.173.a-1,Tebtunis,AD 99,,Petesuchus son of Orsenuphis; Peteeus son of Orsenuphis,Hermes alias Lysimachus son of Didymus,88,drachma (silver),,"Source: P.Ryl. 2 173 a (https://papyri.info/current/12955)
+ALD-P.Ryl.2.173.a-1,Tebtunis,AD 99,0.07-0.15,Petesuchus son of Orsenuphis; Peteeus son of Orsenuphis,Hermes alias Lysimachus son of Didymus,88,drachma (silver),,"Source: P.Ryl. 2 173 a (https://papyri.info/current/12955)
 
 Original Text:
 1 ἔτους δευτέρου Αὐτοκράτορος Καίσαρος Νέρουα
@@ -59409,7 +59409,7 @@ Place: not stated for the loan.
 Made through a record office and a bank payment order of Sarapion; repayment was through Harpocration's bank.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ryl.2.175-1,Theadelphia,AD 168,,Melanas son of Acusilaus; Pasion son of Melanas,Sarapion son of Epiodorus,48,drachma (silver),,"Source: P.Ryl. 2 175 (https://papyri.info/current/12958)
+ALD-P.Ryl.2.175-1,Theadelphia,AD 168,0.36-0.44,Melanas son of Acusilaus; Pasion son of Melanas,Sarapion son of Epiodorus,48,drachma (silver),,"Source: P.Ryl. 2 175 (https://papyri.info/current/12958)
 
 Original Text:
 (r)
@@ -59906,7 +59906,7 @@ The borrowers were mutual sureties (l. 17).
 500 drachmas (l. 31) is the penalty of the release.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ryl.4.602-1,Karanis,25 BC,,[...]eles son of Acusilaus,,8,drachma (silver),,"Source: P.Ryl. 4 602 (https://papyri.info/current/13021)
+ALD-P.Ryl.4.602-1,Karanis,25 BC,0.11-0.19,[...]eles son of Acusilaus,,8,drachma (silver),,"Source: P.Ryl. 4 602 (https://papyri.info/current/13021)
 
 Original Text:
 1 (ἔτους) ε̣ Κ̣[αίσαρος Φα]μ̣ενὼθ κ̣. ἐν Καρανί(δι) Σισηρι̣[...]
@@ -60732,7 +60732,7 @@ Date: Epeiph 21, regnal years 19, 18 and 11 (ll. 23-25).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Sarap.13-1,Magdola Mire (Hermopolite nome),AD 102,,Panechotes son of Menches,Eutychides son of Sarapion,100,drachma (silver),,"Source: P.Sarap. 13 (https://papyri.info/current/17027)
+ALD-P.Sarap.13-1,Magdola Mire (Hermopolite nome),AD 102,0.26-0.42,Panechotes son of Menches,Eutychides son of Sarapion,100,drachma (silver),,"Source: P.Sarap. 13 (https://papyri.info/current/17027)
 
 Original Text:
 1 [...]...[...]...π...δ̣ο̣[...]
@@ -60775,7 +60775,7 @@ Date: year 5 of Trajan, Mesore (ll. 12-14).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Sarap.14-1,Magdola Mire (Hermopolite nome),AD 103,,Panechotes son of Menches,Eutychides son of Sarapion,107,drachma (silver),,"Source: P.Sarap. 14 (https://papyri.info/current/17028)
+ALD-P.Sarap.14-1,Magdola Mire (Hermopolite nome),AD 103,0.37-0.45,Panechotes son of Menches,Eutychides son of Sarapion,107,drachma (silver),,"Source: P.Sarap. 14 (https://papyri.info/current/17028)
 
 Original Text:
 1 [Πανεχώτης Μενχήους ][...]
@@ -60823,7 +60823,7 @@ Place: not stated; the place of the document.
 The borrower's name is wholly restored in ll. 1-2.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Sarap.16-1,Hermopolite nome,AD 105,,Achilleus son of Anubion,Sarapion son of Eutychides,20,artaba (wheat),,"Source: P.Sarap. 16 (https://papyri.info/current/17030)
+ALD-P.Sarap.16-1,Hermopolite nome,AD 105,0.73-0.80,Achilleus son of Anubion,Sarapion son of Eutychides,20,artaba (wheat),,"Source: P.Sarap. 16 (https://papyri.info/current/17030)
 
 Original Text:
 1 Ἀχιλ̣λ̣ε̣ὺς Ἀ̣[νο]υβ̣ίωνο(ς) Σαραπ̣ίω̣[ν]ι̣ Εὐτυχίδου χαίρειν. [ὁ]μ̣[ο]λογῶ
@@ -60852,7 +60852,7 @@ Date: year 9 of Trajan, Phaophi 6 (ll. 6-8).
 Place: not stated; the place of the document (delivery at Hermopolis).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Sarap.17-1,Magdola Mire (Hermopolite nome),AD 114,,Onnophris,Eutychides son of Sarapion,124; 4,drachma (silver); obol (silver),,"Source: P.Sarap. 17 (https://papyri.info/current/17033)
+ALD-P.Sarap.17-1,Magdola Mire (Hermopolite nome),AD 114,0.40-0.48,Onnophris,Eutychides son of Sarapion,124; 4,drachma (silver); obol (silver),,"Source: P.Sarap. 17 (https://papyri.info/current/17033)
 
 Original Text:
 1 Ὀννῶφρι[ς ][...][ τῶν ἀπὸ κ]ώμης Μαγδώλ(ων)
@@ -60885,7 +60885,7 @@ Date: year 17 of Trajan, Mecheir 6 (ll. 8-9).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Sarap.19-1,Magdola Mire (Hermopolite nome),AD 118,,[...]s son of Ammonius,Eutychides son of Sarapion,200,drachma (silver),,"Source: P.Sarap. 19 (https://papyri.info/current/17035)
+ALD-P.Sarap.19-1,Magdola Mire (Hermopolite nome),AD 118,0.60-0.68,[...]s son of Ammonius,Eutychides son of Sarapion,200,drachma (silver),,"Source: P.Sarap. 19 (https://papyri.info/current/17035)
 
 Original Text:
 1 [...]ς Ἀμμωνίου τοῦ Σύρου μητ(ρὸς)
@@ -62408,7 +62408,7 @@ Place: not stated; catalogue Arsinoite nome.
 The word before Anchaphis (l. 8) is unclear and left out of the name.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Stras.4.209-1,Dionysias,AD 152,,Soterichus son of Onnophris; Tithoes son of [...],Didyme alias Diogenis daughter of [...],100 [...],drachma (silver),,"Source: P.Stras. 4 209 (https://papyri.info/current/13198)
+ALD-P.Stras.4.209-1,Dionysias,AD 152,0.40-0.48,Soterichus son of Onnophris; Tithoes son of [...],Didyme alias Diogenis daughter of [...],100 [...],drachma (silver),,"Source: P.Stras. 4 209 (https://papyri.info/current/13198)
 
 Original Text:
 1 ἔτους ἑκκαιδεκάτου Αὐτ[οκράτορος]
@@ -62692,7 +62692,7 @@ Place: not stated; catalogue Hermopolite nome with query.
 The lender's name may be preceded by another element ending in -re (l. 3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Stras.4.256-1,Selilais (Hermopolite nome),AD 132,,Hermaeus son of Hermaeus,[...] alias Acce[...] son of Artemon,53; 2,drachma (silver); obol (silver),,"Source: P.Stras. 4 256 (https://papyri.info/current/16985)
+ALD-P.Stras.4.256-1,Selilais (Hermopolite nome),AD 132,0.03,Hermaeus son of Hermaeus,[...] alias Acce[...] son of Artemon,53; 2,drachma (silver); obol (silver),,"Source: P.Stras. 4 256 (https://papyri.info/current/16985)
 
 Original Text:
 (r)
@@ -63025,7 +63025,7 @@ Date: not securely dated; catalogue date.
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Stras.5.382-1,Hermopolite nome,AD 94,,[...] son of Aphrodisius; [...]ysaeus son of Aphrodisius,[...]rus son of Apollonius,[...] 16,drachma (silver),,"Source: P.Stras. 5 382 (https://papyri.info/current/18792)
+ALD-P.Stras.5.382-1,Hermopolite nome,AD 94,0.06,[...] son of Aphrodisius; [...]ysaeus son of Aphrodisius,[...]rus son of Apollonius,[...] 16,drachma (silver),,"Source: P.Stras. 5 382 (https://papyri.info/current/18792)
 
 Original Text:
 1 [...]υ̣σαῖος ἀμφότεροι Ἀφροδισίου τῶν ἀπὸ Θαλλ(οῦ)
@@ -64145,7 +64145,7 @@ Place: not stated.
 Lender inferred from the state arrears list; the figure is what is listed as owed for the seed loan.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.1.110-1,Tebtunis,92 BC,,Petesuchus alias Peteurius son of Selebus,Hermias alias Ergeus son of Petesuchus,24 1/2,artaba (wheat),,"Source: P.Tebt. 1 110 (https://papyri.info/current/3746)
+ALD-P.Tebt.1.110-1,Tebtunis,92 BC,0.27-0.35,Petesuchus alias Peteurius son of Selebus,Hermias alias Ergeus son of Petesuchus,24 1/2,artaba (wheat),,"Source: P.Tebt. 1 110 (https://papyri.info/current/3746)
 
 Original Text:
 (r)
@@ -64483,7 +64483,7 @@ Security: the borrower's 2/3 share in land near Tebtunis.
 Lender is the declarant, a woman whose name is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.2.388-1,Tebtunis,AD 98,,Petesuchus son of Onnophris,Zoilus son of Harmiysis,1 1/6,artaba (wheat),,"Source: P.Tebt. 2 388 (https://papyri.info/current/13544)
+ALD-P.Tebt.2.388-1,Tebtunis,AD 98,0.47-0.54,Petesuchus son of Onnophris,Zoilus son of Harmiysis,1 1/6,artaba (wheat),,"Source: P.Tebt. 2 388 (https://papyri.info/current/13544)
 
 Original Text:
 1 Χοί(ακ) ια̣, ὀφιλ(ή).
@@ -64572,7 +64572,7 @@ Date: year 2 of Trajan, Choiak 11 (ll. 2-4).
 Place: Tebtunis (l. 4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.2.388-2,Tebtunis,AD 98,,Petesuchus son of Onnophris,Zoilus son of Harmiysis,8,drachma (silver),,"Source: P.Tebt. 2 388 (https://papyri.info/current/13544)
+ALD-P.Tebt.2.388-2,Tebtunis,AD 98,0.47-0.54,Petesuchus son of Onnophris,Zoilus son of Harmiysis,8,drachma (silver),,"Source: P.Tebt. 2 388 (https://papyri.info/current/13544)
 
 Original Text:
 1 Χοί(ακ) ια̣, ὀφιλ(ή).
@@ -64661,7 +64661,7 @@ Date: year 2 of Trajan, Choiak 11 (ll. 2-4).
 Place: Tebtunis (l. 4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.2.388-3,Tebtunis,AD 98,,Petesuchus son of Onnophris,Zoilus son of Harmiysis,1/3,artaba (lentils),,"Source: P.Tebt. 2 388 (https://papyri.info/current/13544)
+ALD-P.Tebt.2.388-3,Tebtunis,AD 98,0.47-0.54,Petesuchus son of Onnophris,Zoilus son of Harmiysis,1/3,artaba (lentils),,"Source: P.Tebt. 2 388 (https://papyri.info/current/13544)
 
 Original Text:
 1 Χοί(ακ) ια̣, ὀφιλ(ή).
@@ -64800,7 +64800,7 @@ Place: not stated (bank of Sabinus at the Tamieia, ll. 3-4); the place of the do
 Security: hypallage registered through the property record office (ll. 17-18).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.2.390-1,Tebtunis,AD 167,,Pakebkis son of Onnophris; Onnophris son of Onnophris; Sarapammon son of Onnophris,Helene daughter of Zoilus,124,drachma (silver),12,"Source: P.Tebt. 2 390 (https://papyri.info/current/13546)
+ALD-P.Tebt.2.390-1,Tebtunis,AD 167,0.92-1.08,Pakebkis son of Onnophris; Onnophris son of Onnophris; Sarapammon son of Onnophris,Helene daughter of Zoilus,124,drachma (silver),12,"Source: P.Tebt. 2 390 (https://papyri.info/current/13546)
 
 Original Text:
 (r)
@@ -67088,7 +67088,7 @@ Place: Ptolemais Euergetis (Fr. 1, ll. 4-5).
 The deletion presumably cancels the contract; no receipt is preserved here.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.Wall.1-1,Tebtunis,AD 98-138,,Pacebcis; another (unnamed),Cronion son of Heraclides,240,drachma (silver),,"Source: P.Tebt.Wall 1 (https://papyri.info/current/13644)
+ALD-P.Tebt.Wall.1-1,Tebtunis,AD 98-138,0.89-0.97,Pacebcis; another (unnamed),Cronion son of Heraclides,240,drachma (silver),,"Source: P.Tebt.Wall 1 (https://papyri.info/current/13644)
 
 Original Text:
 1 [ἔτους ][...][ Αὐ]τοκράτορος Καίσαρος Τ[ραιανοῦ]
@@ -67963,7 +67963,7 @@ Sum restored at l. 10 but preserved in the subscription (l. 26).
 Other debts of Harthoonis under other securities (ll. 20-22) have no stated origin.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Ups.Frid.3-1,Oxyrhynchus,AD 122,,Thonis son of Harthonis,Dionysius son of Pasion,2000,drachma (silver),12,"Source: P.Ups.Frid 3 (https://papyri.info/current/15678)
+ALD-P.Ups.Frid.3-1,Oxyrhynchus,AD 122,0.87,Thonis son of Harthonis,Dionysius son of Pasion,2000,drachma (silver),12,"Source: P.Ups.Frid 3 (https://papyri.info/current/15678)
 
 Original Text:
 1 ⟦ Θῶνις Ἁρθώνιος τοῦ Πετοσείριος μητρὸς Ταυσοράπιος ἀπʼ Ὀξυρύγχων ⟧
@@ -68036,7 +68036,7 @@ Date: year 7 of Hadrian, 14 Phaophi (ll. 15-16).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Vars.10.col.1-1,Ptolemais Drymu,AD 155,,Protus daughter of Heraclas,Lamprotyche,1360,drachma (silver),12,"Source: P.Vars. 10 col. 1 (https://papyri.info/current/13665a)
+ALD-P.Vars.10.col.1-1,Ptolemais Drymu,AD 155,0.64-0.71,Protus daughter of Heraclas,Lamprotyche,1360,drachma (silver),12,"Source: P.Vars. 10 col. 1 (https://papyri.info/current/13665a)
 
 Original Text:
 1 ἔ[το]υς ἐν[νεα]καιδεκάτου Αὐτ[ο]κράτορος Καί[σ]αρος Τίτου Αἰλίου Ἁδρι[α]ν[οῦ Ἀντωνείνου]
@@ -68425,7 +68425,7 @@ Place: not stated in the body; parties from Hermopolis.
 The lender's further name after Dius is damaged.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Vindob.Sal.6-1,Heracleopolis,AD 190,,Aspheus son of Horus,Nemesianus son of Nemesion,500,drachma (silver),12,"Source: P.Vindob.Sal. 6 (https://papyri.info/current/17289)
+ALD-P.Vindob.Sal.6-1,Heracleopolis,AD 190,0.04-0.11,Aspheus son of Horus,Nemesianus son of Nemesion,500,drachma (silver),12,"Source: P.Vindob.Sal. 6 (https://papyri.info/current/17289)
 
 Original Text:
 1 Ἐπ[εὶφ] ιη ἐν̣ Ἡρ(ακλέους) πόλ(ει) τῇ ὑπὲρ Μ(έμφιν) ἑξα̣μ(άρτυρον).
@@ -68712,7 +68712,7 @@ Place: not stated; the place of the document.
 State seed loan; its character as a loan rests on the dossier (line 14, a later year) and the doubtful 'repay' in line 3.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Vindob.Tandem.22-1,Nilopolis,AD 64,,Horus son of Tesenuphis,Harpalus son of Satyrus,208,drachma (silver),,"Source: P.Vindob.Tandem 22 (https://papyri.info/current/13683)
+ALD-P.Vindob.Tandem.22-1,Nilopolis,AD 64,0.05,Horus son of Tesenuphis,Harpalus son of Satyrus,208,drachma (silver),,"Source: P.Vindob.Tandem 22 (https://papyri.info/current/13683)
 
 Original Text:
 1 ἔ̣τ̣[ο]υς δεκάτου̣ Νέρωνος Κ̣λαυδίου Καίσαρος Σεβαστοῦ
@@ -69276,7 +69276,7 @@ Place: not stated; catalogue place.
 The borrower Sollumis is read in the dative (l. 22); other names are too doubtful; the figure is only a doubtful beta followed by loss.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Wisc.1.10-1,Oxyrhynchus,AD 468,,Aurelius Colluthus son of Anuthius,Aurelius Papnuthius son of Mat[...]ius,1,solidus (gold),,"Source: P.Wisc. 1 10 (https://papyri.info/current/16818)
+ALD-P.Wisc.1.10-1,Oxyrhynchus,AD 468,0.44,Aurelius Colluthus son of Anuthius,Aurelius Papnuthius son of Mat[...]ius,1,solidus (gold),,"Source: P.Wisc. 1 10 (https://papyri.info/current/16818)
 
 Original Text:
 (r)
@@ -70430,7 +70430,7 @@ Date: Mecheir 29, year 25 of Augustus (= 23 February 5 BC).
 Place: Oxyrhynchus.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Zauzich.39-1,Nilopolis,AD 54,,Herieus son of Satabus; Thenapynchis daughter of Panephremmis,Psenamunis son of Paus,260,drachma (silver),12,"Source: P.Zauzich 39 (https://papyri.info/current/48588)
+ALD-P.Zauzich.39-1,Nilopolis,AD 54,0.86-0.94,Herieus son of Satabus; Thenapynchis daughter of Panephremmis,Psenamunis son of Paus,260,drachma (silver),12,"Source: P.Zauzich 39 (https://papyri.info/current/48588)
 
 Original Text:
 (2)
@@ -70623,7 +70623,7 @@ Date: only the 10th indiction is given; the year of the document.
 Place: not stated in the preserved opening; repayment in the village of Theoxenis.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.1.63-1,Oxyrhynchus,AD 624,,Iustus son of Serenus,Apius son of Phoibammon; Abraamius son of Allas,1; 17,solidus (gold); keration,,"Source: PSI 1 63 (https://papyri.info/current/37096)
+ALD-PSI.1.63-1,Oxyrhynchus,AD 624,0.01-0.08,Iustus son of Serenus,Apius son of Phoibammon; Abraamius son of Allas,1; 17,solidus (gold); keration,,"Source: PSI 1 63 (https://papyri.info/current/37096)
 
 Original Text:
 1 ἐν ὀνόματι τοῦ κυρίου
@@ -71475,7 +71475,7 @@ Place: not stated; the place of the document.
 Βῆσις after the patronymic is not included in the borrower's name.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.8.929-1,Arsinoite nome,AD 111,,Neon son of Petheus,Petheus son of Chaeremon,,,,"Source: PSI 8 929 (https://papyri.info/current/13820)
+ALD-PSI.8.929-1,Arsinoite nome,AD 111,0.43-0.51,Neon son of Petheus,Petheus son of Chaeremon,,,,"Source: PSI 8 929 (https://papyri.info/current/13820)
 
 Original Text:
 1 ἔτους πεντεκ(αι)δεκ[άτ]ου [Αὐ]τοκρ[άτορος]
@@ -71739,7 +71739,7 @@ Place: not stated.
 2 talents 800 drachmas repaid; 1 talent 5200 drachmas outstanding (ll. 5-16).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.9.1028-1,Tebtunis,AD 15,,Paopis son of Phomnasis; Orseus son of Phomnasis; Thaubastis daughter of Peeus; Tamysta daughter of Peeus,Acusilaus son of Cleanor,29,artaba (wheat),,"Source: PSI 9 1028 (https://papyri.info/current/13758)
+ALD-PSI.9.1028-1,Tebtunis,AD 15,0.50-0.58,Paopis son of Phomnasis; Orseus son of Phomnasis; Thaubastis daughter of Peeus; Tamysta daughter of Peeus,Acusilaus son of Cleanor,29,artaba (wheat),,"Source: PSI 9 1028 (https://papyri.info/current/13758)
 
 Original Text:
 1 (ἔτους) β Τιβερίου Καίσαρος Σεβαστοῦ, μηνὸς Νείου Σεβαστοῦ κη.
@@ -71794,7 +71794,7 @@ Date: year 2 of Tiberius, Neos Sebastos 28 (ll. 1-2).
 Place: ἐν Τεβτύνει (l. 3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.9.1051-1,Soknopaiou Nesos,AD 26,,Lau[...]eus; Thenapynchis daughter of Satabus,Apynchis son of Stotoetis,544,drachma (silver),12,"Source: PSI 9 1051 (https://papyri.info/current/13768)
+ALD-PSI.9.1051-1,Soknopaiou Nesos,AD 26,0.91-0.99,Lau[...]eus; Thenapynchis daughter of Satabus,Apynchis son of Stotoetis,544,drachma (silver),12,"Source: PSI 9 1051 (https://papyri.info/current/13768)
 
 Original Text:
 1 ἀντίγ[ρα(φον)][σ]υν[γ]ραφη δανήου.
@@ -71854,7 +71854,7 @@ Place: ἐν τῇ Σοκνοπαίου νήσου (ll. 3-4).
 The husband's name is only partly read (Lau[...]eus, l. 7).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.9.1068-1,Oxyrhynchus,AD 246,,[...]us,Aurelius [...] son of Antiochus,2552,drachma (silver),12,"Source: PSI 9 1068 (https://papyri.info/current/17476)
+ALD-PSI.9.1068-1,Oxyrhynchus,AD 246,1.22-1.30,[...]us,Aurelius [...] son of Antiochus,2552,drachma (silver),12,"Source: PSI 9 1068 (https://papyri.info/current/17476)
 
 Original Text:
 2 [...]ος ἀπʼ Ὀξυρύγχων πόλεως Αὐ
@@ -72092,7 +72092,7 @@ Place: not stated; the place of the document.
 The 2 solidi paid for wine are a sale in advance and are not counted.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.10.1131-1,Ptolemais Euergetis,AD 41,,Marepcaemis son of Psoiphis; Psencebis son of Petosiris; Tetosiris daughter of Psencebis; Tamarres daughter of Marepsemis,Butaras son of Nicolaus,90,drachma (silver),12,"Source: PSI 10 1131 (https://papyri.info/current/13839)
+ALD-PSI.10.1131-1,Ptolemais Euergetis,AD 41,1.27-1.35,Marepcaemis son of Psoiphis; Psencebis son of Petosiris; Tetosiris daughter of Psencebis; Tamarres daughter of Marepsemis,Butaras son of Nicolaus,90,drachma (silver),12,"Source: PSI 10 1131 (https://papyri.info/current/13839)
 
 Original Text:
 1 ⟦ [...][ Φαῶφ]ι κα ἐν Πτολ[εμαίδι] [Εὐ]
@@ -72281,7 +72281,7 @@ Date: year number lost, 'of the deified Hadrian, Pauni 2' (ll. 19-20); range is 
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.10.1142-1,Tebtunis,AD 154,,Zosimus son of Heron; Protas son of Heron; Sarapion son of Heron,Sarapias daughter of Hero[...],132,drachma (silver),12,"Source: PSI 10 1142 (https://papyri.info/current/13854)
+ALD-PSI.10.1142-1,Tebtunis,AD 154,0.86-0.94,Zosimus son of Heron; Protas son of Heron; Sarapion son of Heron,Sarapias daughter of Hero[...],132,drachma (silver),12,"Source: PSI 10 1142 (https://papyri.info/current/13854)
 
 Original Text:
 1 ἔτους ἑπτακαιδεκάτου Αὐτοκράτορο(ς)
@@ -72491,7 +72491,7 @@ Security: mortgage of the borrower's property (l. 9).
 Thousands figure of the capital is lost or restored (l. 10).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.12.1253-1,Oxyrhynchus,AD 186,,Spartas son of Pausanias,Marcus Aurelius Ctesidemus alias Dionysius,12000,drachma (silver),8,"Source: PSI 12 1253 (https://papyri.info/current/17415)
+ALD-PSI.12.1253-1,Oxyrhynchus,AD 186,0.96,Spartas son of Pausanias,Marcus Aurelius Ctesidemus alias Dionysius,12000,drachma (silver),8,"Source: PSI 12 1253 (https://papyri.info/current/17415)
 
 Original Text:
 1 [Σπαρ]τᾶς Παυσανίου τοῦ Σαραπίωνος μητρὸς Διδύμης
@@ -72560,7 +72560,7 @@ The 12,000 drachmas are also given as 2 talents (l. 7).
 Lender's name is written in the genitive form Ctesidemou (l. 3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PSI.13.1319-1,Soknopaiou Nesos,AD 76,,Thaesis daughter of Pisais,Pisais son of Calatytus,220,drachma (silver),12,"Source: PSI 13 1319 (https://papyri.info/current/13871)
+ALD-PSI.13.1319-1,Soknopaiou Nesos,AD 76,0.86-0.94,Thaesis daughter of Pisais,Pisais son of Calatytus,220,drachma (silver),12,"Source: PSI 13 1319 (https://papyri.info/current/13871)
 
 Original Text:
 (2)
@@ -73054,7 +73054,7 @@ Place: not stated.
 Amount and terms are lost; the contract was an Egyptian (demotic) loan contract.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-PUG.2.62-1,Oxyrhynchus,AD 98,,Epaphroditus,Theon son of Harpaesis,356,drachma (silver),12,"Source: PUG 2 62 (https://papyri.info/current/15534)
+ALD-PUG.2.62-1,Oxyrhynchus,AD 98,0.57,Epaphroditus,Theon son of Harpaesis,356,drachma (silver),12,"Source: PUG 2 62 (https://papyri.info/current/15534)
 
 Original Text:
 (r)
@@ -73539,7 +73539,7 @@ Sum lost after the first letter of the numeral (l. 6).
 Repayment from the writer's pay and donative (ll. 3-4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.1.4370-1,Heracleopolite nome,AD 229,,Aurelia Thaesis daughter of Panetbeuis,Aurelius Sarapion,900,drachma (silver),12,"Source: SB 1 4370 (https://papyri.info/current/23124)
+ALD-SB.1.4370-1,Heracleopolite nome,AD 229,1.00-1.08,Aurelia Thaesis daughter of Panetbeuis,Aurelius Sarapion,900,drachma (silver),12,"Source: SB 1 4370 (https://papyri.info/current/23124)
 
 Original Text:
 1 [ἔτους ὀγδό]ου Αὐτοκράτορος Καίσαρος Μάρκου Αὐρηλίου Σεουήρου
@@ -74341,7 +74341,7 @@ Date: year 4 of Marcus Aurelius Antoninus, Mesore 25 (ll. 22-26).
 Place: not stated as place of drawing; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.5.7532-1,Nilopolis,74 BC,,Eirenaeus alias Hergeus son of Eirenaeus alias Hergeus; Apollonia alias Thaues daughter of Ptolemaeus alias Petesuchus,,1; 490,talent (copper); drachma (copper),24,"Source: SB 5 7532 (https://papyri.info/current/5697)
+ALD-SB.5.7532-1,Nilopolis,74 BC,0.17-0.25,Eirenaeus alias Hergeus son of Eirenaeus alias Hergeus; Apollonia alias Thaues daughter of Ptolemaeus alias Petesuchus,,1; 490,talent (copper); drachma (copper),24,"Source: SB 5 7532 (https://papyri.info/current/5697)
 
 Original Text:
 (interior)
@@ -74640,7 +74640,7 @@ Date: contract of Pauni, year 8 of Claudius (ll. 17-18).
 Place: contract completed through the record office in Oxyrhynchus (ll. 16-17).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.6.9155-1,Arsinoite nome,AD 223,,Aurelius Horion son of Pennuphis,Mystes son of Sarapion,,artaba (vegetable seed),,"Source: SB 6 9155 (https://papyri.info/current/14118)
+ALD-SB.6.9155-1,Arsinoite nome,AD 223,0.41-0.48,Aurelius Horion son of Pennuphis,Mystes son of Sarapion,,artaba (vegetable seed),,"Source: SB 6 9155 (https://papyri.info/current/14118)
 
 Original Text:
 1 προσεφών[ησε]ν Αὐρήλιο[ς Ὡρείων]
@@ -75073,7 +75073,7 @@ Place: not stated as place of drawing up; the borrower is from Karanis.
 Lender's patronym is restored by the editor.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.6.9366-1,Pathyris,124 BC,,Pates son of Calius,Heraclides son of Theodorus,36,artaba (wheat),0,"Source: SB 6 9366 (https://papyri.info/current/5738)
+ALD-SB.6.9366-1,Pathyris,124 BC,0.29-0.37,Pates son of Calius,Heraclides son of Theodorus,36,artaba (wheat),0,"Source: SB 6 9366 (https://papyri.info/current/5738)
 
 Original Text:
 1 ἔτους μϛ Χοιὰχ ιδ ἐν Παθύρει ἐφʼ Ἡλιοδώρου
@@ -75122,7 +75122,7 @@ Date: year 46, Choiak 14 (l. 1).
 Place: at Pathyris (l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.6.9366-2,Pathyris,124 BC,,Pates son of Calius,Heraclides son of Theodorus,1,talent (copper),0,"Source: SB 6 9366 (https://papyri.info/current/5738)
+ALD-SB.6.9366-2,Pathyris,124 BC,0.29-0.37,Pates son of Calius,Heraclides son of Theodorus,1,talent (copper),0,"Source: SB 6 9366 (https://papyri.info/current/5738)
 
 Original Text:
 1 ἔτους μϛ Χοιὰχ ιδ ἐν Παθύρει ἐφʼ Ἡλιοδώρου
@@ -75562,7 +75562,7 @@ Amount is 4 solidi less 11 carats (ll. 10-12).
 Elias's patronym is missing in the text.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.8.9771-1,Arsinoe,AD 601-800,,[...] daughter of Cameilei,Thomas Timotheus son of Joannes,1,solidus (gold),,"Source: SB 8 9771 (https://papyri.info/current/41309)
+ALD-SB.8.9771-1,Arsinoe,AD 601-800,0.17-0.25,[...] daughter of Cameilei,Thomas Timotheus son of Joannes,1,solidus (gold),,"Source: SB 8 9771 (https://papyri.info/current/41309)
 
 Original Text:
 (r)
@@ -76121,7 +76121,7 @@ Place: not stated; the place of the document.
 Borrower's name is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.10.10538-1,Tebtunis,AD 130,,Isidora daughter of Athenion,Heraclides son of Didymus,6200,drachma (silver),12,"Source: SB 10 10538 (https://papyri.info/current/14315)
+ALD-SB.10.10538-1,Tebtunis,AD 130,0.08-0.24,Isidora daughter of Athenion,Heraclides son of Didymus,6200,drachma (silver),12,"Source: SB 10 10538 (https://papyri.info/current/14315)
 
 Original Text:
 1 [ἔτ]ους τεσσαρεσκαιδεκάτου Αὐ[τοκρ]άτορο[ς] Καίσαρος Τραιανοῦ
@@ -76563,7 +76563,7 @@ Place: Tebtunis (l. 1).
 Security: hypallagma of land and vacant sites (ll. 17-21).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.12.10804-1,Soknopaiou Nesos,AD 47,,Sueris daughter of Satabus; Aunes son of Onnophris,Stotoetis son of Horus,84,drachma (silver),12,"Source: SB 12 10804 (https://papyri.info/current/14341)
+ALD-SB.12.10804-1,Soknopaiou Nesos,AD 47,1.91-1.99,Sueris daughter of Satabus; Aunes son of Onnophris,Stotoetis son of Horus,84,drachma (silver),12,"Source: SB 12 10804 (https://papyri.info/current/14341)
 
 Original Text:
 1 ἔτους ἑβδόμου Τιβερίου
@@ -76642,7 +76642,7 @@ Date: year 7 of Claudius, Phamenoth (ll. 1-4).
 Place: Soknopaiou Nesos (ll. 4-5).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.12.10810-1,,AD 551-600,,Aurelius Pcylis,Apphutes,7,solidus (gold),,"Source: SB 12 10810 (https://papyri.info/current/35944)
+ALD-SB.12.10810-1,,AD 551-600,1.24-1.32,Aurelius Pcylis,Apphutes,7,solidus (gold),,"Source: SB 12 10810 (https://papyri.info/current/35944)
 
 Original Text:
 1 τῷ θαυ̣μ[ασ]ιωτάτῳ Ἀ̣[π]φ̣οῦτη ζυγοστάτῃ π(αρὰ) Πκυλ̣ίο(υ) βοηθ(οῦ) κώμ(ης) Πώεως. ἔχω καὶ χρεω̣[στῶ]
@@ -77534,7 +77534,7 @@ Date: contract of year 3 of Hadrian, month Kaisareios (ll. 15-16).
 Place: executed through the same grapheion (ll. 14-15), at Tebtunis.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.14.12017-1,Tebtunis,AD 156,,Tabus daughter of Pappion,Aretiaena daughter of Areius,176,drachma (silver),12,"Source: SB 14 12017 (https://papyri.info/current/14539)
+ALD-SB.14.12017-1,Tebtunis,AD 156,0.84-1.00,Tabus daughter of Pappion,Aretiaena daughter of Areius,176,drachma (silver),12,"Source: SB 14 12017 (https://papyri.info/current/14539)
 
 Original Text:
 1 ἔτους εἰκοστοῦ Αὐτοκράτορος Καίσαρος
@@ -77661,7 +77661,7 @@ Date: not stated in the preserved text; the year of the document.
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.14.12088-1,Oxyrhynchus,AD 346,,Aurelius Ammonius son of Ammonius,Flavius Nilus,50,talent (silver),,"Source: SB 14 12088 (https://papyri.info/current/18184)
+ALD-SB.14.12088-1,Oxyrhynchus,AD 346,0.22-0.30,Aurelius Ammonius son of Ammonius,Flavius Nilus,50,talent (silver),,"Source: SB 14 12088 (https://papyri.info/current/18184)
 
 Original Text:
 1 μετὰ τὴν ὑπατείαν Φλαουίων Ἀμαντίου
@@ -79865,7 +79865,7 @@ Place: not stated; catalogue place (marked doubtful there).
 Grain is σῖτος. The account holder, presumably the lender, is not clearly named.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.20.14301-1,,AD 326,,Aurelius Stephanus son of Euporus,Flavius Dionysius,90,artaba (wheat),,"Source: SB 20 14301 (https://papyri.info/current/22278)
+ALD-SB.20.14301-1,,AD 326,0.76-0.84,Aurelius Stephanus son of Euporus,Flavius Dionysius,90,artaba (wheat),,"Source: SB 20 14301 (https://papyri.info/current/22278)
 
 Original Text:
 (1)
@@ -80042,7 +80042,7 @@ Place: not stated; the place of the document.
 Penalty: the sum with one half, damages and a further 200 drachmas (ll. 25-26); the borrowers are mutual sureties (l. 27).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.20.14394-1,Hermopolis,AD 23,,Artemidorus son of Dioscorus; Erasistratus son of Erasistratus,,336,drachma (silver),,"Source: SB 20 14394 (https://papyri.info/current/23730)
+ALD-SB.20.14394-1,Hermopolis,AD 23,0.31,Artemidorus son of Dioscorus; Erasistratus son of Erasistratus,,336,drachma (silver),,"Source: SB 20 14394 (https://papyri.info/current/23730)
 
 Original Text:
 1 ⟦ [ἀν]τ̣ί̣γ̣ρ̣αφον δ̣[ιαγρα]φ̣ῆ̣ς̣ δι[ὰ τῆς ][...]
@@ -80428,7 +80428,7 @@ Interest: not stated.
 The petitioner (a woman, the lender) has lost her name; the pledge was apparently hoes (ll. 6-7).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.22.15240-1,Ammonias (Arsinoite nome),156 BC,,Agasias,Lysimachus son of Timarchus,200,artaba (wheat),,"Source: SB 22 15240 (https://papyri.info/current/8348)
+ALD-SB.22.15240-1,Ammonias (Arsinoite nome),156 BC,0.70-0.77,Agasias,Lysimachus son of Timarchus,200,artaba (wheat),,"Source: SB 22 15240 (https://papyri.info/current/8348)
 
 Original Text:
 1 ιζ
@@ -81266,7 +81266,7 @@ Volume: [δεκαπ]έντε, the 'fif-' of fifteen is restored.
 Lender is the addressee (the other party to the lease); name lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.24.16172-1,Oxyrhynchus,AD 224,,Aurelius Serenus alias Alexander,,,artaba (wheat),,"Source: SB 24 16172 (https://papyri.info/current/20396)
+ALD-SB.24.16172-1,Oxyrhynchus,AD 224,0.50-0.57,Aurelius Serenus alias Alexander,,,artaba (wheat),,"Source: SB 24 16172 (https://papyri.info/current/20396)
 
 Original Text:
 (r1)
@@ -81383,7 +81383,7 @@ Place: not stated; the place of the document. Repayment at the threshing floor o
 Lender's name is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.24.16172-2,Oxyrhynchus,AD 224,,Aurelius Serenus alias Alexander,,3,artaba (barley),,"Source: SB 24 16172 (https://papyri.info/current/20396)
+ALD-SB.24.16172-2,Oxyrhynchus,AD 224,0.50-0.57,Aurelius Serenus alias Alexander,,3,artaba (barley),,"Source: SB 24 16172 (https://papyri.info/current/20396)
 
 Original Text:
 (r1)
@@ -81572,7 +81572,7 @@ Agent: the lender acts through David son of Isaac.
 Advance called προχρεία for the farming; repayment in the money itself (l. 11).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.24.16295-1,,200 BC,,Heliodorus son of Bromius,Theambesis daughter of Onnophris,1264,drachma (copper),,"Source: SB 24 16295 (https://papyri.info/current/8810)
+ALD-SB.24.16295-1,,200 BC,0.16-0.24,Heliodorus son of Bromius,Theambesis daughter of Onnophris,1264,drachma (copper),,"Source: SB 24 16295 (https://papyri.info/current/8810)
 
 Original Text:
 (r)
@@ -81634,7 +81634,7 @@ Place: not stated; the parties live in Oxyrhyncha.
 Security: a cloak (γαυνάκης) given after default (ll. 19-24).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.24.16295-2,,200 BC,,Heliodorus son of Bromius,Theambesis daughter of Onnophris,1 1/2,artaba (wheat),,"Source: SB 24 16295 (https://papyri.info/current/8810)
+ALD-SB.24.16295-2,,200 BC,0.16-0.24,Heliodorus son of Bromius,Theambesis daughter of Onnophris,1 1/2,artaba (wheat),,"Source: SB 24 16295 (https://papyri.info/current/8810)
 
 Original Text:
 (r)
@@ -82110,7 +82110,7 @@ Place: not stated in the preserved text; catalogue place.
 Lender's name not preserved.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.28.16858-1,Hermopolis,AD 507,,Aurelius Pkylius son of Banus; Paulus son of Pollon; another (unnamed); Serenus son of Ioannes,,83 1/2,xestes (radish oil),,"Source: SB 28 16858 (https://papyri.info/current/47023b)
+ALD-SB.28.16858-1,Hermopolis,AD 507,1.58-1.66,Aurelius Pkylius son of Banus; Paulus son of Pollon; another (unnamed); Serenus son of Ioannes,,83 1/2,xestes (radish oil),,"Source: SB 28 16858 (https://papyri.info/current/47023b)
 
 Original Text:
 (FrA)
@@ -82398,7 +82398,7 @@ Place: city of the Arsinoites (l. 4).
 Justus acts as steward of the church of St Theodorus (ll. 6-7). The iron adze is a tool lent for use, not counted.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.30.17394-1,Bacchias,AD 136,,,Harpocration son of Dionysius,48,drachma (silver),,"Source: SB 30 17394 (https://papyri.info/current/10791)
+ALD-SB.30.17394-1,Bacchias,AD 136,0.26-0.42,,Harpocration son of Dionysius,48,drachma (silver),,"Source: SB 30 17394 (https://papyri.info/current/10791)
 
 Original Text:
 1 ἔτους [ε]ἰκοστοῦ Αὐτ̣οκρά[τ]ο̣ρος Καίσαρος
@@ -82498,7 +82498,7 @@ Date: Thoth, year 2 of Claudius II (= August/September AD 269).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.30.17667-1,Leucogium (Heracleopolite nome),AD 603,,Aurelius Apollo son of Menas,Aurelius Naaraus alias Papas son of Apa Pnas,1/2,litra (gold),0,"Source: SB 30 17667 (https://papyri.info/current/140512)
+ALD-SB.30.17667-1,Leucogium (Heracleopolite nome),AD 603,0.51-0.59,Aurelius Apollo son of Menas,Aurelius Naaraus alias Papas son of Apa Pnas,1/2,litra (gold),0,"Source: SB 30 17667 (https://papyri.info/current/140512)
 
 Original Text:
 (r)
@@ -82834,7 +82834,7 @@ Place: not stated.
 Principal not stated. The creditor's name is unclear (only the genitive 'of John', l. 1).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.3.2.1.115-1,Arsinoe,AD 601-800,,Menas alias Phansemenne son of Ioannacius; Paulus son of Menas,Iulius son of Georgius,2 1/2,solidus (gold),,"Source: SPP 3 2.1 115 (https://papyri.info/current/41367)
+ALD-SPP.3.2.1.115-1,Arsinoe,AD 601-800,0.26,Menas alias Phansemenne son of Ioannacius; Paulus son of Menas,Iulius son of Georgius,2 1/2,solidus (gold),,"Source: SPP 3 2.1 115 (https://papyri.info/current/41367)
 
 Original Text:
 1 [ ἔχομεν] ἡμεῖς ἐξ ἀλληλεγγύης Μηνᾶς ὁ καὶ Φανσ̣ε̣μ̣ηννη υἱὸς Ἰωαννακίου καὶ ὁ τούτου υἱὸς Παύλου κάπηλο̣ι̣
@@ -83255,7 +83255,7 @@ Place: not stated.
 The old due dates have passed and a new term is requested (ll. 8-9).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.20.16-1,Heracleopolis,AD 193,,Horus son of Onnophris,Ammonius son of Hippodromus,342,drachma (silver),12,"Source: SPP 20 16 (https://papyri.info/current/18688)
+ALD-SPP.20.16-1,Heracleopolis,AD 193,0.12-0.20,Horus son of Onnophris,Ammonius son of Hippodromus,342,drachma (silver),12,"Source: SPP 20 16 (https://papyri.info/current/18688)
 
 Original Text:
 1 Τῦβι ιϛ ἐν Ἡρ(α)κλ(έους) τῇ ὑ̣[πὲρ]
@@ -83396,7 +83396,7 @@ Place: not stated; the place of the document.
 Sum lost. The whole text is deleted, probably cancelled.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.20.51-1,Arsinoite nome,AD 238,,Aurelius Ischyras son of Theogiton,Aurelius Dioscorus,24 1/2,artaba (wheat),,"Source: SPP 20 51 (https://papyri.info/current/15023)
+ALD-SPP.20.51-1,Arsinoite nome,AD 238,0.05-0.13,Aurelius Ischyras son of Theogiton,Aurelius Dioscorus,24 1/2,artaba (wheat),,"Source: SPP 20 51 (https://papyri.info/current/15023)
 
 Original Text:
 1 ὁμολογεῖ Αὐ[ρή]λιος Ἰσχυρᾶς Θεογ[εί]τονος μητρὸς
@@ -83484,7 +83484,7 @@ Date: not stated.
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.20.90-1,Heracleopolite nome,AD 415,,Aurelius Aie son of Concis,Aurelius Heracleius son of Aphus,1,solidus (gold),,"Source: SPP 20 90 (https://papyri.info/current/18730)
+ALD-SPP.20.90-1,Heracleopolite nome,AD 415,0.03-0.11,Aurelius Aie son of Concis,Aurelius Heracleius son of Aphus,1,solidus (gold),,"Source: SPP 20 90 (https://papyri.info/current/18730)
 
 Original Text:
 1 μετὰ τὴν ὑπατείας Φλ(αυίου) Κωνσταντίνου
@@ -83535,7 +83535,7 @@ Date: after the consulship of Constantinus (so written, for Constantius) and Con
 Place: not stated in the preserved text; catalogue place used.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.20.112-1,Arsinoite nome,AD 575,,Sergius,Philoxenus,1,solidus (gold),,"Source: SPP 20 112 (https://papyri.info/current/36577)
+ALD-SPP.20.112-1,Arsinoite nome,AD 575,0.19-0.27,Sergius,Philoxenus,1,solidus (gold),,"Source: SPP 20 112 (https://papyri.info/current/36577)
 
 Original Text:
 1 ἔχω ἐγὼ Σέργιος σιτωμέτρης κώμης (εἰκοσιπενταρούρων) ἐνάτης ἰν(δικτίωνος) τῷ κυρ(ίῳ) Φιλοξένῳ
@@ -84217,7 +84217,7 @@ Amount: only the final 'twenty' of the drachma figure survives.
 Term: not preserved.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.22.83-1,Soknopaiou Nesos,AD 146-156,,Stotoetis,,,drachma (silver),,"Source: SPP 22 83 (https://papyri.info/current/15136)
+ALD-SPP.22.83-1,Soknopaiou Nesos,AD 146-156,0.91-0.99,Stotoetis,,,drachma (silver),,"Source: SPP 22 83 (https://papyri.info/current/15136)
 
 Original Text:
 1 [ἔτους ][...]ατου Αὐτοκρά[τορος ][...]
@@ -85676,7 +85676,7 @@ Place: in Hermonthis (l. 7).
 Penalty: loan plus one half, interest single.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-VBP.2.27-1,Hermopolite nome,AD 316,,Ammonius son of Onnophris,,3; 400,talent (silver); drachma (silver),,"Source: VBP 2 27 (https://papyri.info/current/19327)
+ALD-VBP.2.27-1,Hermopolite nome,AD 316,1.57-1.65,Ammonius son of Onnophris,,3; 400,talent (silver); drachma (silver),,"Source: VBP 2 27 (https://papyri.info/current/19327)
 
 Original Text:
 (r)
@@ -85859,7 +85859,7 @@ The Eleans said that the Thebans had borrowed ten talents from them for the expe
 Date: the Theban expedition into Arcadia and Laconia (winter 370/369 BC).
 
 Original text: Xenophon, Opera omnia, ed. E. C. Marchant (Oxford); Perseus Digital Library (canonical-greekLit), licensed CC BY-SA 4.0."
-ALD-ZPE.195.168-1,Oxyrhynchus,AD 408,,Aurelius Posis son of Aphynchius,Aurelius Arion son of Pagas,3,artaba (wheat),,"Source: ZPE 195 (2015) 168 (https://papyri.info/current/400190)
+ALD-ZPE.195.168-1,Oxyrhynchus,AD 408,0.65-0.73,Aurelius Posis son of Aphynchius,Aurelius Arion son of Pagas,3,artaba (wheat),,"Source: ZPE 195 (2015) 168 (https://papyri.info/current/400190)
 
 Original Text:
 1 [ὑπατείας] Φλαουίω̣ν Βάσσου καὶ Φιλίππου τῶν
@@ -86249,7 +86249,7 @@ Place: not stated.
 Security: mortgage of a house and vacant plot; the verb of lending is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-ZPE.208.182.4-1,Soknopaiou Nesos,AD 215,,Pabus son of Pabus; Paemis son of Caneis; Petesuchus,Acas; Abus son of Aeoneus; Stotoetis son of Herieus; Sinas son of Paueites,6,artaba (vegetable seed),,"Source: ZPE 208 (2018) 182 no. 4 (https://papyri.info/current/765549)
+ALD-ZPE.208.182.4-1,Soknopaiou Nesos,AD 215,0.67-0.75,Pabus son of Pabus; Paemis son of Caneis; Petesuchus,Acas; Abus son of Aeoneus; Stotoetis son of Herieus; Sinas son of Paueites,6,artaba (vegetable seed),,"Source: ZPE 208 (2018) 182 no. 4 (https://papyri.info/current/765549)
 
 Original Text:
 1 συ̣ν̣φώνησ̣ι̣ς̣ κώμης̣ Σ̣ο̣κ̣νο̣

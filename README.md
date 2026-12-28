@@ -17,6 +17,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-28 (terms filled in: `duration (years)` for 187 rows)**
+- The December expansion had left the term empty wherever the due date is given only to the month. 479 such rows were re-read by helper agents, which took the loan date and the due date from the text; the term was then calculated by one script for all rows, as the codebook says (days / 365.25; a range when a date is known only to the month).
+- 187 rows now have a term. Left empty: rows where the text does not say which year the due month belongs to (46), where a month is lost or restored, where repayment is "at the harvest" or on demand, and a few where the two dates did not fit together.
+- 14 of the new values chosen at random and checked against the text: all correct.
+
 **2026-12-28 (second audit: dates against the catalogue; 150 rows re-read by agents)**
 - Dates of 1,505 rows compared by script with the HGV catalogue. 124 lie outside the catalogue's range; all 124 looked at and all stand (loans recounted in a later receipt, petition or register, dated to the loan; or the text gives the date itself).
 - 150 rows of the December expansion chosen at random and re-read against the text by six helper agents; every reported error checked. Three rows corrected: `ALD-BASP.61.171.3-1` (a borrower who stands only in a restoration removed), `ALD-P.Lond.6.1916-1` (borrower's name is only restored: field emptied), `ALD-P.Flor.1.28-1` (date AD 177 -> AD 177-179: the regnal year is restored).
