@@ -1160,7 +1160,7 @@ Date: year 8 of Trajan, Phamenoth 15 (ll. 1-3); the catalogue date is that of th
 Place: at Theadelphia (l. 4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BASP.61.171.3-1,Theadelphia,AD 133-134,,Petsiris son of Teos; Teos son of Petsiris; Taorseus daughter of Harsytmis,Aphrodisius alias Castor,104,drachma,,"Source: BASP 61 (2024) 171 no. 3 (https://papyri.info/current/12990)
+ALD-BASP.61.171.3-1,Theadelphia,AD 133-134,,Petsiris son of Teos; Taorseus daughter of Harsytmis,Aphrodisius alias Castor,104,drachma,,"Source: BASP 61 (2024) 171 no. 3 (https://papyri.info/current/12990)
 
 Original Text:
 1 ἔτους̣ ὀκτωκαιδεκάτου Αὐ[τοκράτορος] [Καίσαρος Τραιανοῦ]
@@ -1229,6 +1229,7 @@ Term: in Kaisareios of a year of Hadrian (ll. 17-18).
 Interest: none stated for the term; half again and interest on default (ll. 20-21).
 Date: year 18 of Hadrian (l. 1).
 Place: at Theadelphia (l. 3).
+A third borrower, the son Teos, stands only in a restoration (l. 6) and is not entered.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
 ALD-BGU.1.68-1,,,,Melanus daughter of Ptollion,Nilus son of Nilus,400,drachma (silver),,"Source: BGU 1 68 (https://papyri.info/current/9112)
@@ -26100,7 +26101,7 @@ Place: Hermopolis (l. 1).
 Security: 1 1/4 bikos with disused oil-press at Tekerkethothis.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Flor.1.28-1,Hermopolis,AD 177,,Herminus son of Apollonius,Eudaemon son of Agathus Daemon,683,drachma (silver),12,"Source: P.Flor. 1 28 (https://papyri.info/current/23547)
+ALD-P.Flor.1.28-1,Hermopolis,AD 177-179,,Herminus son of Apollonius,Eudaemon son of Agathus Daemon,683,drachma (silver),12,"Source: P.Flor. 1 28 (https://papyri.info/current/23547)
 
 Original Text:
 (a)
@@ -26163,7 +26164,7 @@ to Eudaemon son of Agathos Daemon son of Achilleus, of the East City,
 Secured loan by bank order (ll. 1-23).
 Term: repayment in year 21 (month lost; ll. 4, 12, largely restored); the 12-month term is restored.
 Interest: τόκου δραχμιαίου ἑκάστης μνᾶς κατὰ μῆνα (l. 10); the 1 drachma per mina at l. 3.
-Date: Tybi 4; regnal year restored, catalogue date used (year uncertain).
+Date: Tybi 4 under Marcus Aurelius and Commodus as joint emperors (l. 1), so December of AD 177, 178 or 179; the regnal year is restored. Repayment in year 21, if rightly read (l. 4), points to AD 179.
 Place: Hermopolis (l. 9, partly restored).
 Security: 5 1/6 arouras.
 
@@ -39239,7 +39240,7 @@ About half was repaid from the sale of his goods (ll. 25-26).
 Probably the same debt as in P.Lond. 6 1916.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.6.1916-1,,,,Pamonthius,creditors (unnamed),500,talent,,"Source: P.Lond. 6 1916 (https://papyri.info/current/16854)
+ALD-P.Lond.6.1916-1,,,,,creditors (unnamed),500,talent,,"Source: P.Lond. 6 1916 (https://papyri.info/current/16854)
 
 Original Text:
 (rctr)
@@ -39281,7 +39282,7 @@ English translation:
 27 may be assured, since very large sums of money
 28 he owes. See that you do not neglect it, beloved, since
 
-Loan mentioned in a letter (ll. 17-28, 42-43); name restored in l. 10.
+Loan mentioned in a letter (ll. 17-28, 42-43); the borrower's name (Pamonthius) is only restored in l. 10, so the field is empty.
 Interest: interest is charged, rate not stated; the figure 800 talents follows 'and interest' (l. 43).
 Date: not stated.
 Place: not stated.
