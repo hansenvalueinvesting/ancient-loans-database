@@ -17,6 +17,9 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-28 (terms: 29 more rows, due year not stated)**
+- Where the text names the due month but not its year, the term is counted to the next occurrence of that month after the loan (Hansen, 28 Dec 2026: "yes"), and each such row says so in its notes (`Duration: ...`). Not filled where loan and due date fall in the same month.
+
 **2026-12-28 (terms filled in: `duration (years)` for 187 rows)**
 - The December expansion had left the term empty wherever the due date is given only to the month. 479 such rows were re-read by helper agents, which took the loan date and the due date from the text; the term was then calculated by one script for all rows, as the codebook says (days / 365.25; a range when a date is known only to the month).
 - 187 rows now have a term. Left empty: rows where the text does not say which year the due month belongs to (46), where a month is lost or restored, where repayment is "at the harvest" or on demand, and a few where the two dates did not fit together.

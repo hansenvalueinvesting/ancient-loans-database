@@ -2039,7 +2039,7 @@ Date: 22nd year of Antoninus (l. 2).
 Place: addressed to the sitologoi of Karanis; catalogue place used.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.290-1,Heraclea (Arsinoite nome),AD 150,,Horus son of Stotoetis,Stotoetis son of Tesenuphis,84,drachma (silver),,"Source: BGU 1 290 (https://papyri.info/current/9036)
+ALD-BGU.1.290-1,Heraclea (Arsinoite nome),AD 150,0.41-0.48,Horus son of Stotoetis,Stotoetis son of Tesenuphis,84,drachma (silver),,"Source: BGU 1 290 (https://papyri.info/current/9036)
 
 Original Text:
 1 ἔτους τεσσαρεσκαιδεκάτου Αὐτοκράτορος
@@ -2079,12 +2079,13 @@ English translation:
 
 Loan contract (ll. 1-16), money part.
 Term: in the month Pauni (l. 16).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: interest-bearing (ἔντοκον), rate not preserved.
 Date: year 14 of Antoninus, Tybi 3 (ll. 1-4).
 Place: Heraclia (l. 4).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.1.290-2,Heraclea (Arsinoite nome),AD 150,,Horus son of Stotoetis,Stotoetis son of Tesenuphis,1 1/2 1/5,artaba (wheat),,"Source: BGU 1 290 (https://papyri.info/current/9036)
+ALD-BGU.1.290-2,Heraclea (Arsinoite nome),AD 150,0.41-0.48,Horus son of Stotoetis,Stotoetis son of Tesenuphis,1 1/2 1/5,artaba (wheat),,"Source: BGU 1 290 (https://papyri.info/current/9036)
 
 Original Text:
 1 ἔτους τεσσαρεσκαιδεκάτου Αὐτοκράτορος
@@ -2124,6 +2125,7 @@ English translation:
 
 Loan contract (ll. 1-16), wheat part.
 Term: in the month Pauni (l. 16).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: the loan is called interest-bearing (ἔντοκον), rate not preserved.
 Date: year 14 of Antoninus, Tybi 3 (ll. 1-4).
 Place: Heraclia (l. 4).
@@ -8558,7 +8560,7 @@ Place: not stated; catalogue place (uncertain).
 The kind of grain is lost.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-BGU.11.2043-1,Soknopaiou Nesos,AD 150,,Segathis daughter of Satabus,Stotoetis son of Stotoetis,840,drachma,12,"Source: BGU 11 2043 (https://papyri.info/current/9577)
+ALD-BGU.11.2043-1,Soknopaiou Nesos,AD 150,0.33-0.49,Segathis daughter of Satabus,Stotoetis son of Stotoetis,840,drachma,12,"Source: BGU 11 2043 (https://papyri.info/current/9577)
 
 Original Text:
 1 [ἔτους τεσσαρεσκαιδε]κά̣τ̣ο̣υ̣ Α̣ὐτοκράτορος Καίσαρος Τίτου Αἰλίου
@@ -8612,6 +8614,7 @@ English translation:
 
 Interest-bearing loan contract with a slave as security (ll. 1-21).
 Term: Pharmouthi of the fourteenth year (ll. 14-15).
+Duration: the text does not say which year the due month belongs to; the next Pharmouthi after the loan is assumed.
 Interest: one drachma per mina per month (l. 12).
 Date: year 14 of Antoninus, Neos Sebastos (ll. 1-3, partly restored).
 Place: Soknopaiou Nesos (l. 3).
@@ -14344,7 +14347,7 @@ Interest: at interest; rate not stated.
 Date: not stated; lent before Diodotus' death (409 BC).
 
 Original text: Lysias, Orationes, ed. W. R. M. Lamb (London and Cambridge, Mass.); Perseus Digital Library (canonical-greekLit), licensed CC BY-SA 4.0."
-ALD-Myos.Hormos.Quseir.al-Qadim.Roman.and.Islamic.ports.on.the.Red.Sea.336-1,Myos Hormos,AD 93,,Ammonius son of Eudaemon,Lucius Longinus,200,drachma (silver),48,"Source: Myos Hormos - Quseir al-Qadim Roman and Islamic ports on the Red Sea 336 (https://papyri.info/current/749339)
+ALD-Myos.Hormos.Quseir.al-Qadim.Roman.and.Islamic.ports.on.the.Red.Sea.336-1,Myos Hormos,AD 93,0.33-0.41,Ammonius son of Eudaemon,Lucius Longinus,200,drachma (silver),48,"Source: Myos Hormos - Quseir al-Qadim Roman and Islamic ports on the Red Sea 336 (https://papyri.info/current/749339)
 
 Original Text:
 1 ἐν Μυὸς Ὅρμωι [τῶι] πρὸς τῇ ἐρυθρᾷ θαλάσσῃ ἔτους
@@ -14372,6 +14375,7 @@ English translation:
 
 Loan contract (ll. 1-10).
 Term: by the month Mesore (l. 10).
+Duration: the text does not say which year the due month belongs to; the next Mesore after the loan is assumed.
 Interest: τόκων στατηριαίων per mina per month (ll. 8-9), 4 drachmas.
 Date: year 12 of Domitian, Phamenoth 29 (ll. 1-3).
 Place: at Myos Hormos (ll. 1, 6-7).
@@ -14765,7 +14769,7 @@ Place: not stated; the place of the document.
 The form of repayment is only ἀποδώσω (l. 11).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-O.Claud.3.496-1,Mons Claudianus,AD 142,,Heliodorus son of Heliodorus,Florus,1/2,artaba (wheat),,"Source: O.Claud. 3 496 (https://papyri.info/current/73679)
+ALD-O.Claud.3.496-1,Mons Claudianus,AD 142,0.03-0.11,Heliodorus son of Heliodorus,Florus,1/2,artaba (wheat),,"Source: O.Claud. 3 496 (https://papyri.info/current/73679)
 
 Original Text:
 1 Ἡλιόδωρος Ἡλιοδώρου
@@ -14793,6 +14797,7 @@ English translation:
 
 Loan acknowledgement (ll. 1-10).
 Term: when the grain of Epeiph comes up (ll. 6-7).
+Duration: the text does not say which year the due month belongs to; the next Epeiph after the loan is assumed.
 Interest: not stated.
 Date: year 5 of Antoninus, Pauni 20 (ll. 8-10).
 Place: not stated; the place of the document.
@@ -14900,7 +14905,7 @@ Place: not stated; the place of the document.
 The numeral 5 is read with dotted letter; first lender's name incomplete.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-O.Claud.3.540-1,Mons Claudianus,AD 140,,Epithymetus,Flavius Isidorus,5,drachma,,"Source: O.Claud. 3 540 (https://papyri.info/current/73723)
+ALD-O.Claud.3.540-1,Mons Claudianus,AD 140,0.07-0.15,Epithymetus,Flavius Isidorus,5,drachma,,"Source: O.Claud. 3 540 (https://papyri.info/current/73723)
 
 Original Text:
 1 Ἐπιθύμητος νουμέρου Φορφυρίτου, ἀρυθμοῦ Κλαυ
@@ -14928,6 +14933,7 @@ English translation:
 
 Loan acknowledgement (ll. 1-10).
 Term: when the grain for Thoth comes up, in Phaophi (ll. 5-6).
+Duration: the text does not say which year the due month belongs to; the next Phaophi after the loan is assumed.
 Interest: not stated.
 Date: year 4 of Antoninus, Thoth 6 (l. 7).
 Place: not stated; the place of the document.
@@ -15630,7 +15636,7 @@ Place: Pathyris (l. 1).
 Parties follow the verso docket.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Adl.G.19-1,Pathyris,98 BC,,Galates son of Pelaeus,Horus son of Nechutes,2640,mina (iron),0,"Source: P.Adl. G 19 (https://papyri.info/current/19)
+ALD-P.Adl.G.19-1,Pathyris,98 BC,0.41-0.49,Galates son of Pelaeus,Horus son of Nechutes,2640,mina (iron),0,"Source: P.Adl. G 19 (https://papyri.info/current/19)
 
 Original Text:
 1 ἔτους ιϛ̣ Φαμεν̣[ὼθ ][...][ ἐν Παθύρει]
@@ -15682,6 +15688,7 @@ English translation:
 
 Loan contract in the form of an acknowledgement of debt (ll. 1-22).
 Term: repayment by Mesore 30 of the same year (l. 10).
+Duration: the text does not say which year the due month belongs to; the next Mesore after the loan is assumed.
 Interest: ἄτοκα, interest-free (l. 8); 200 drachmas a day is the penalty.
 Date: year 16, Phamenoth (l. 1).
 Place: restored in l. 1; the place of the document.
@@ -15947,7 +15954,7 @@ Place: not stated.
 ἐνενηκοσίας taken as a form of ἐνακοσίας (900).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Amh.2.43-1,Soknopaiou Nesos,173 BC,,Menelaus son of Parigetes,Marres son of Pacysis,10,artaba (wheat),,"Source: P.Amh. 2 43 (https://papyri.info/current/2650)
+ALD-P.Amh.2.43-1,Soknopaiou Nesos,173 BC,0.38-0.46,Menelaus son of Parigetes,Marres son of Pacysis,10,artaba (wheat),,"Source: P.Amh. 2 43 (https://papyri.info/current/2650)
 
 Original Text:
 1 βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους ὀ̣γ̣δ̣ό̣ο̣υ
@@ -15991,6 +15998,7 @@ English translation:
 
 Loan contract (ll. 1-18).
 Term: in Audnaeus = Epeiph, or at the release of the wheat crop (ll. 8-9).
+Duration: the text does not say which year the due month belongs to; the next Epeiph after the loan is assumed.
 Interest: not stated; penalty of 500 drachmas on default.
 Date: year 8 of Ptolemy VI, Mecheir 13 (ll. 1-5).
 Place: in Soknopaiou Nesos (ll. 5-6).
@@ -18933,7 +18941,7 @@ Date: not stated.
 Place: not stated.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Cair.Isid.95-1,Karanis,AD 310,,Aurelius Heras son of Melas,Aurelius Isidorus son of Ptolemaeus; Aurelius Antonius son of Antonius; Aurelius Casianus son of Sapros; partners (unnamed),6,artaba (wheat),,"Source: P.Cair.Isid. 95 (https://papyri.info/current/10427)
+ALD-P.Cair.Isid.95-1,Karanis,AD 310,0.37-0.45,Aurelius Heras son of Melas,Aurelius Isidorus son of Ptolemaeus; Aurelius Antonius son of Antonius; Aurelius Casianus son of Sapros; partners (unnamed),6,artaba (wheat),,"Source: P.Cair.Isid. 95 (https://papyri.info/current/10427)
 
 Original Text:
 1 ὁμ[ο]λογεῖ Αὐρήλ[ιος] Ἡρᾶς Μέλανος μητρὸς Ἀδωρᾶ
@@ -18975,13 +18983,14 @@ English translation:
 
 Loan contract for wheat (ll. 1-17).
 Term: in the month Pauni (ll. 8-9).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: a half added (hemiolia), 3 artabas; 9 artabas to be repaid (ll. 6-8). No annual rate.
 Date: consulship and Tybi 17, regnal years 18 and 6 (ll. 10-17).
 Place: not stated; the place of the document.
 The lenders are sitologoi with their unnamed partners; the text does not say the grain is public.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Cair.Isid.96-1,Karanis,AD 310,,Aurelius Paut,Aurelius Isidorus son of Ptolemaeus; Aurelius Antonius son of Antonius; Aurelius Casianus son of Sapros; partners (unnamed),4,artaba (wheat),,"Source: P.Cair.Isid. 96 (https://papyri.info/current/10428)
+ALD-P.Cair.Isid.96-1,Karanis,AD 310,0.36-0.44,Aurelius Paut,Aurelius Isidorus son of Ptolemaeus; Aurelius Antonius son of Antonius; Aurelius Casianus son of Sapros; partners (unnamed),4,artaba (wheat),,"Source: P.Cair.Isid. 96 (https://papyri.info/current/10428)
 
 Original Text:
 1 [ὁμολογῶ Αὐρήλιος] Π̣α̣ο̣[ῦτ ][...][ μητρὸς]
@@ -19013,6 +19022,7 @@ English translation:
 
 Loan contract for seed wheat (ll. 1-12).
 Term: in the month Pauni (ll. 8-9).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: a half added (hemiolion), 2 artabas; 6 artabas to be repaid (ll. 7-8). No annual rate.
 Date: regnal years 18 and 6, Tybi 18 (l. 12).
 Place: not stated; the place of the document.
@@ -22002,7 +22012,7 @@ Place: not preserved; the place of the document (catalogue, uncertain).
 The lender is a freedwoman whose name is not securely preserved (ll. 2-3).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Diog.27-1,Philadelphia,AD 213,,Marcus Lucretius Diogenes; Lucretia Octavia,Ignatius Apollinarius,400,drachma (silver),,"Source: P.Diog. 27 (https://papyri.info/current/10699)
+ALD-P.Diog.27-1,Philadelphia,AD 213,0.53-0.61,Marcus Lucretius Diogenes; Lucretia Octavia,Ignatius Apollinarius,400,drachma (silver),,"Source: P.Diog. 27 (https://papyri.info/current/10699)
 
 Original Text:
 (r)
@@ -22062,12 +22072,13 @@ English translation:
 
 Loan contract (ll. 1-25), money part.
 Term: month Pauni (l. 10).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: none stated; 'to which nothing has been added' (l. 9).
 Date: year 22 of Caracalla, Hathyr 16 (ll. 23-25).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Diog.27-2,Philadelphia,AD 213,,Marcus Lucretius Diogenes; Lucretia Octavia,Ignatius Apollinarius,10,artaba (wheat),,"Source: P.Diog. 27 (https://papyri.info/current/10699)
+ALD-P.Diog.27-2,Philadelphia,AD 213,0.53-0.61,Marcus Lucretius Diogenes; Lucretia Octavia,Ignatius Apollinarius,10,artaba (wheat),,"Source: P.Diog. 27 (https://papyri.info/current/10699)
 
 Original Text:
 (r)
@@ -22127,6 +22138,7 @@ English translation:
 
 Loan contract (ll. 1-25), wheat part.
 Term: month Pauni (l. 10).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: none stated; 'to which nothing has been added' (l. 9).
 Date: year 22 of Caracalla, Hathyr 16 (ll. 23-25).
 Place: not stated; the place of the document.
@@ -22423,7 +22435,7 @@ Date: year 8, Dios/Thoth 26 (ll. 2, 14).
 Place: Tenis also called Akoris (ll. 14-15, 39).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.15-1,Acoris,109 BC,,Dionysius son of Cephalas,Dionysius son of Asclepiades,26 2/3,artaba (wheat),,"Source: P.Dion. 15 (https://papyri.info/current/3098)
+ALD-P.Dion.15-1,Acoris,109 BC,0.37-0.45,Dionysius son of Cephalas,Dionysius son of Asclepiades,26 2/3,artaba (wheat),,"Source: P.Dion. 15 (https://papyri.info/current/3098)
 
 Original Text:
 (rext)
@@ -22521,6 +22533,7 @@ English translation:
 
 Loan contract with subscription (ll. 1-39).
 Term: repayment in Loios = Pauni of year 8 (ll. 18-19).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: τόκων ἡμιολίων, 13 1/3 artabas (ll. 16-17); total 40; no annual rate stated.
 Date: year 8, Dystros/Tybi 16 (ll. 2, 12).
 Place: Tenis also called Akoris (l. 12).
@@ -23203,7 +23216,7 @@ Date: year 6, Tybi 27 (ll. 2, 11, 32).
 Place: village of Tenis also called Akoris (ll. 11-12).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.23-1,Hermopolis,108 BC,,Dionysius son of Cephalas; Sarapias daughter of Heliodorus,Adymus son of Ptolemaeus,150,artaba (wheat),,"Source: P.Dion. 23 (https://papyri.info/current/3107)
+ALD-P.Dion.23-1,Hermopolis,108 BC,0.49-0.57,Dionysius son of Cephalas; Sarapias daughter of Heliodorus,Adymus son of Ptolemaeus,150,artaba (wheat),,"Source: P.Dion. 23 (https://papyri.info/current/3107)
 
 Original Text:
 (r)
@@ -23281,6 +23294,7 @@ English translation:
 
 Loan contract (ll. 1-31 recto) with docket on the back.
 Term: repayment in Loios = Pauni (ll. 14-15, partly restored).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: at one and a half (l. 10); the interest and total figures are restored; no annual rate stated.
 Date: year 10, Peritios/Choiak 2 (l. 1).
 Place: Hermopolis of the Thebaid (l. 2).
@@ -23467,7 +23481,7 @@ Place: Hermopolis of the Thebaid (ll. 1-2).
 The repayment of this loan with its interest (81 artabas) is acknowledged in P.Dion. 31.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Dion.26-1,Hermopolis,116 BC,,Dionysius son of Cephalas,Hermias,150,artaba (wheat),,"Source: P.Dion. 26 (https://papyri.info/current/3110)
+ALD-P.Dion.26-1,Hermopolis,116 BC,0.70-0.78,Dionysius son of Cephalas,Hermias,150,artaba (wheat),,"Source: P.Dion. 26 (https://papyri.info/current/3110)
 
 Original Text:
 (r)
@@ -23530,6 +23544,7 @@ English translation:
 Loan contract renewing an earlier debt from a loan (ll. 1-23), docket ll. 24-25.
 Novation: the 150 artabas are what is still owed on an earlier loan contract (ll. 7-9); no new transfer, and the earlier loan's date and principal are not given.
 Term: in Loios which is Pauni of the second year (ll. 11-12).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: 'interest-free' stands only in the editor's restoration (l. 10), so the field is empty; no rate preserved.
 Date: year 2, Thoth 16 (l. 1); this is the date of the renewal.
 Place: Hermopolis (l. 2).
@@ -29992,7 +30007,7 @@ Date: year 8 of Domitian, Germanikeios 5 (ll. 1-2).
 Place: at Philadelphia (l. 2).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Hamb.1.55-1,Ptolemais Euergetis,AD 241,,Aurelius Tebulas son of Mysthes,Aurelius Heroninus son of Demetrius,10 1/2,artaba (wheat),,"Source: P.Hamb. 1 55 (https://papyri.info/current/11401)
+ALD-P.Hamb.1.55-1,Ptolemais Euergetis,AD 241,0.55-0.63,Aurelius Tebulas son of Mysthes,Aurelius Heroninus son of Demetrius,10 1/2,artaba (wheat),,"Source: P.Hamb. 1 55 (https://papyri.info/current/11401)
 
 Original Text:
 1 ἔ̣τ̣ους πέμπτου Αὐτοκράτορος Καίσαρος
@@ -30038,6 +30053,7 @@ English translation:
 
 Loan contract (ll. 1-19).
 Term: Pauni (l. 14).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: none stated in preserved text; penalty is the highest price (ll. 16-18).
 Date: year 5 of Gordian, Hathyr 11 (ll. 1-4).
 Place: at Ptolemais Euergetis (l. 4).
@@ -32102,7 +32118,7 @@ Place: Oxyrhynchus (l. 8).
 All the borrower's property is liable (ll. 22-23).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Iand.Zen.2-1,Philadelphia,254 BC,,Eriamunis son of Oseuris; Samois son of Petemenophris; Psenobastis son of Poclelis; Senuchis son of Apynchis; Harendotes son of Phaneuis; Seos son of Harpechysis; Pasis son of Semnephthes; [...]; Patis son of Pais,Zenon son of Agreophon,84,drachma (copper),,"Source: P.Iand.Zen. 2 (https://papyri.info/current/819)
+ALD-P.Iand.Zen.2-1,Philadelphia,254 BC,0.16,Eriamunis son of Oseuris; Samois son of Petemenophris; Psenobastis son of Poclelis; Senuchis son of Apynchis; Harendotes son of Phaneuis; Seos son of Harpechysis; Pasis son of Semnephthes; [...]; Patis son of Pais,Zenon son of Agreophon,84,drachma (copper),,"Source: P.Iand.Zen. 2 (https://papyri.info/current/819)
 
 Original Text:
 1 [...] (ἔτους) λα ἱερέως Γλαύκωνος τοῦ Ἐτεο[κλέους]
@@ -32207,6 +32223,7 @@ English translation:
 Loan contract in two copies (inner ll. 1-23, outer ll. 24-47); Zenon's loan to six men and to three more (ll. 3-12, 27-37).
 Sum: 6 x 10 = 60 dr. plus 3 x 8 = 24 dr.; total 84 dr. for nine borrowers (ll. 32-35).
 Term: at the grain harvest, with the rent, at latest Pachons 30 (ll. 36-37).
+Duration: the text does not say which year the due month belongs to; the next Pachon after the loan is assumed.
 Repayment is the price of the animal, or an animal acceptable to Zenon (l. 37).
 Interest: none stated; on default the loan is to be paid with one half added (l. 38).
 Date: year 31 (of Ptolemy II), Pharmouthi 2 (ll. 3, 27).
@@ -38116,7 +38133,7 @@ Date: year 5 of Severus Alexander, Hathyr 5 (ll. 17-20).
 Place: not stated in the body; Hermopolis per the parties and catalogue.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.3.975-1,,AD 314,,Aurelia Tamunis daughter of Silvanus,Aurelia Isidora alias Eudaemonis,,artaba (arakos),,"Source: P.Lond. 3 975 (https://papyri.info/current/22754)
+ALD-P.Lond.3.975-1,,AD 314,0.44-0.52,Aurelia Tamunis daughter of Silvanus,Aurelia Isidora alias Eudaemonis,,artaba (arakos),,"Source: P.Lond. 3 975 (https://papyri.info/current/22754)
 
 Original Text:
 1 [Αὐρηλία Ταμ]οῦνις Σιλβανοῦ μητρὸ[ς] Σα
@@ -38174,13 +38191,14 @@ English translation:
 
 Loan in kind at interest (ll. 1-25) of two products, total 4 1/2 artabas including interest (ll. 8-11).
 Term: repayment in Epeiph (l. 12).
+Duration: the text does not say which year the due month belongs to; the next Epeiph after the loan is assumed.
 Interest: included in the quantity (σὺν τόκῳ, partly restored, l. 8); rate not stated.
 Date: after the 3rd consulship of Constantine and Licinius, Tybi 20 (ll. 20-22).
 Place: not stated; the borrower is from Senbeicheos (l. 3).
 The arakos loan; its figure (three) is wholly restored.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Lond.3.975-2,,AD 314,,Aurelia Tamunis daughter of Silvanus,Aurelia Isidora alias Eudaemonis,1 1/2,artaba,,"Source: P.Lond. 3 975 (https://papyri.info/current/22754)
+ALD-P.Lond.3.975-2,,AD 314,0.44-0.52,Aurelia Tamunis daughter of Silvanus,Aurelia Isidora alias Eudaemonis,1 1/2,artaba,,"Source: P.Lond. 3 975 (https://papyri.info/current/22754)
 
 Original Text:
 1 [Αὐρηλία Ταμ]οῦνις Σιλβανοῦ μητρὸ[ς] Σα
@@ -38238,6 +38256,7 @@ English translation:
 
 Loan in kind at interest (ll. 1-25) of two products, total 4 1/2 artabas including interest (ll. 8-11).
 Term: repayment in Epeiph (l. 12).
+Duration: the text does not say which year the due month belongs to; the next Epeiph after the loan is assumed.
 Interest: included in the quantity (σὺν τόκῳ, partly restored, l. 8); rate not stated.
 Date: after the 3rd consulship of Constantine and Licinius, Tybi 20 (ll. 20-22).
 Place: not stated; the borrower is from Senbeicheos (l. 3).
@@ -39463,7 +39482,7 @@ Place: not stated.
 Security: textiles pledged (ll. 19-20). The writer speaks in the plural ('we').
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Louvre.1.18-1,Soknopaiou Nesos,AD 141,,Pammenes son of Mysthes; Apynchis son of Panephremmis; Satabus son of Stotoetis; Pacysis son of Panephremmis,Doras alias Ninnus son of Doras,524,drachma (silver),12,"Source: P.Louvre 1 18 (https://papyri.info/current/11830)
+ALD-P.Louvre.1.18-1,Soknopaiou Nesos,AD 141,0.05,Pammenes son of Mysthes; Apynchis son of Panephremmis; Satabus son of Stotoetis; Pacysis son of Panephremmis,Doras alias Ninnus son of Doras,524,drachma (silver),12,"Source: P.Louvre 1 18 (https://papyri.info/current/11830)
 
 Original Text:
 1 ἔτο̣υς \πέμπτου/⟦τεταρτου⟧ Α[ὐ]τοκράτ̣ο̣ρος Καίσαρος Τίτου
@@ -39533,6 +39552,7 @@ English translation:
 
 Loan contract with subscriptions (the whole document, ll. 1-30).
 Term: the 30th of the current month Sebastos / Thoth (ll. 14-15, 21-22).
+Duration: the text does not say which year the due month belongs to; the next Thoth after the loan is assumed.
 Interest: a drachma per mina per month (τόκου δραχμιαίαν τῇ μνᾷ τὸν μῆνα).
 Date: year 5 of Antoninus Pius, Thoth 13 (ll. 1-3).
 Place: not stated as place of drawing up; the place of the document.
@@ -46120,7 +46140,7 @@ Place: not stated; catalogue place.
 Principal lost; the 600 myriads are read as interest following the editor's restoration, so volume and currency are empty.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Naqlun.2.22-1,Naqlun,AD 623,,Aurelius Georgius son of Apanagius,Menas,1,solidus (gold),,"Source: P.Naqlun 2 22 (https://papyri.info/current/115533)
+ALD-P.Naqlun.2.22-1,Naqlun,AD 623,0.51,Aurelius Georgius son of Apanagius,Menas,1,solidus (gold),,"Source: P.Naqlun 2 22 (https://papyri.info/current/115533)
 
 Original Text:
 (r)
@@ -46176,6 +46196,7 @@ English translation:
 
 Money loan (ll. 1-20).
 Term: by Mecheir 15 (l. 15).
+Duration: the text does not say which year the due month belongs to; the next Mecheir after the loan is assumed.
 Interest: none stated.
 Date: Mesore 15, 12th indiction (ll. 3-4); year from catalogue.
 Place: not stated; catalogue place.
@@ -46833,7 +46854,7 @@ Place: not stated.
 'Saracen of Adius' (Σαρακαινο Αδιου): Adius may be the man's own name or his father's.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Oslo.2.37-1,Philadelphia,AD 295,,Aurelius Marsoias son of Anubas,Aurelius Cornelius son of Pasis,5,artaba (wheat),,"Source: P.Oslo 2 37 (https://papyri.info/current/12564)
+ALD-P.Oslo.2.37-1,Philadelphia,AD 295,0.61-0.68,Aurelius Marsoias son of Anubas,Aurelius Cornelius son of Pasis,5,artaba (wheat),,"Source: P.Oslo 2 37 (https://papyri.info/current/12564)
 
 Original Text:
 1 Αὐρή[λ]ιο̣[ς] Μ̣αρσοίας Ἀν[ου]βᾶ
@@ -46901,6 +46922,7 @@ and
 
 Loan of wheat (ll. 1-28).
 Term: 'in the month Pauni' (ll. 11-12).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: with the half (hemiolia, l. 8 and l. 21); the 5 artabas in the subscription include it.
 Date: year 12/11/4, Phaophi 20 (ll. 24-28).
 Place: measured out in the village of Philadelphia (l. 7).
@@ -57194,7 +57216,7 @@ Place: borrowers from Oxyrhynchus (l. 4).
 Volume left empty: the principal (1900) stands wholly within brackets (ll. 13-14).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Panop.21-1,Panopolis,AD 315,,Aurelius Theotimus son of Hieracion alias Theophanes,Aurelius Gunthus son of Miccalus,11; 300,talent (silver); denarius (silver),0,"Source: P.Panop. 21 (https://papyri.info/current/16192)
+ALD-P.Panop.21-1,Panopolis,AD 315,0.50,Aurelius Theotimus son of Hieracion alias Theophanes,Aurelius Gunthus son of Miccalus,11; 300,talent (silver); denarius (silver),0,"Source: P.Panop. 21 (https://papyri.info/current/16192)
 
 Original Text:
 (2)
@@ -57260,6 +57282,7 @@ English translation:
 
 Loan contract with mortgage (ll. 1-28 of the second copy).
 Term: 30 Hathyr of the current consular year (l. 8).
+Duration: the text does not say which year the due month belongs to; the next Hathyr after the loan is assumed.
 Interest: 'without interest' (ll. 8-9).
 Date: consuls Constantine and Licinius IV, Pauni 1 (ll. 1-2).
 Place: Panopolis (ll. 3-4).
@@ -64191,7 +64214,7 @@ Place: not stated; the place of the document. Repayment is to be delivered to Ke
 Penalty for default: price per artaba, 60 drachmas silver, damages and the same to the treasury.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-P.Tebt.1.111-1,Kerkeosiris,116 BC,,Harbechis son of Ergeus,state (public granary),15,artaba (wheat),,"Source: P.Tebt. 1 111 (https://papyri.info/current/3747)
+ALD-P.Tebt.1.111-1,Kerkeosiris,116 BC,0.03,Harbechis son of Ergeus,state (public granary),15,artaba (wheat),,"Source: P.Tebt. 1 111 (https://papyri.info/current/3747)
 
 Original Text:
 1 Ἁρβῆχις Ἐργέως Ἀπολλωνίωι
@@ -64221,6 +64244,7 @@ English translation:
 
 Acknowledgement of a grain loan (ll. 1-11).
 Term: by Pauni 30 (l. 9).
+Duration: the text does not say which year the due month belongs to; the next Pauni after the loan is assumed.
 Interest: none stated; half-again (ἡμιολία) only on failure to repay (ll. 9-10).
 Date: year 54, Pauni 18 (l. 11).
 Place: not stated; the place of the document.
@@ -77744,7 +77768,7 @@ Date: after the consulship of Amantius and Albinus, Phamenoth 9 (ll. 1-2, 28).
 Place: not stated; the place of the document.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.14.12190-1,,AD 297,,Aurelius Horion son of Cannis; Aurelius Nuphis son of Miysis; Aurelius Muses son of Paieus; Aurelius Cancuthis son of Cancuthius,Aurelius Didarus son of Copres,19248,drachma (silver),,"Source: SB 14 12190 (https://papyri.info/current/18203)
+ALD-SB.14.12190-1,,AD 297,0.02-0.10,Aurelius Horion son of Cannis; Aurelius Nuphis son of Miysis; Aurelius Muses son of Paieus; Aurelius Cancuthis son of Cancuthius,Aurelius Didarus son of Copres,19248,drachma (silver),,"Source: SB 14 12190 (https://papyri.info/current/18203)
 
 Original Text:
 (r)
@@ -77816,6 +77840,7 @@ English translation:
 
 Loan acknowledgement (ll. 1-28).
 Term: on the third [...] of the coming month Mesore (l. 14).
+Duration: the text does not say which year the due month belongs to; the next Mesore after the loan is assumed.
 Interest: l. 15 mentions interest in a damaged clause; no rate preserved.
 Date: consuls and regnal years, Epeiph 23 (ll. 1-2, 20-23).
 Place: not stated.
@@ -78097,7 +78122,7 @@ Place: not stated.
 The figures after the name (beginning with alpha) cannot be interpreted securely, so sum and unit are left empty.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SB.16.12372-1,Arsinoite nome,161 BC,,Apollonius son of Apollonius,Aeschrus son of Casi[...],3450,drachma (copper),,"Source: SB 16 12372 (https://papyri.info/current/4109)
+ALD-SB.16.12372-1,Arsinoite nome,161 BC,0.22,Apollonius son of Apollonius,Aeschrus son of Casi[...],3450,drachma (copper),,"Source: SB 16 12372 (https://papyri.info/current/4109)
 
 Original Text:
 1 θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θε[ῶν Ἐπιφανῶν]
@@ -78161,6 +78186,7 @@ English translation:
 
 Loan contract (ll. 1-23).
 Term: by Mecheir 30 of year 21 (ll. 12-13).
+Duration: the text does not say which year the due month belongs to; the next Mecheir after the loan is assumed.
 Interest: none stated for the term; on default one and a half times the sum and interest for the overdue time (ll. 14-15).
 Date: Daisios 8 = Choiak 8 (l. 5); year from the catalogue, marked uncertain.
 Place: village name restored (Oxyrhyncha, l. 5); Arsinoite nome preserved (l. 6).
@@ -83812,7 +83838,7 @@ Date: consulship lost; catalogue mid 5th century.
 Place: Constantinople (ll. 4, 8).
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.20.261-1,Hermopolite nome,AD 570,,Aurelius Sois son of Antinus,,20,artaba (wheat),,"Source: SPP 20 261 (https://papyri.info/current/18753)
+ALD-SPP.20.261-1,Hermopolite nome,AD 570,0.79-0.87,Aurelius Sois son of Antinus,,20,artaba (wheat),,"Source: SPP 20 261 (https://papyri.info/current/18753)
 
 Original Text:
 1 βασιλείας καὶ ὑπατείας τοῦ θειοτάτου ἡμῶν δε[σπότου ][...]
@@ -83857,12 +83883,13 @@ English translation:
 Grain loan acknowledgement (ll. 1-14); wheat part.
 The lender's name is lost; he is addressed as 'your illustriousness' (ll. 4, 6).
 Term: in Epeiph at harvest (l. 9).
+Duration: the text does not say which year the due month belongs to; the next Epeiph after the loan is assumed.
 Interest: not stated in the preserved text.
 Date: year 5, Thoth 11 (l. 2); year from the catalogue.
 Place: not preserved; catalogue place used.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-SPP.20.261-2,Hermopolite nome,AD 570,,Aurelius Sois son of Antinus,,,artaba (barley),,"Source: SPP 20 261 (https://papyri.info/current/18753)
+ALD-SPP.20.261-2,Hermopolite nome,AD 570,0.79-0.87,Aurelius Sois son of Antinus,,,artaba (barley),,"Source: SPP 20 261 (https://papyri.info/current/18753)
 
 Original Text:
 1 βασιλείας καὶ ὑπατείας τοῦ θειοτάτου ἡμῶν δε[σπότου ][...]
@@ -83908,6 +83935,7 @@ Grain loan acknowledgement (ll. 1-14); barley part.
 Amount of barley: lost in l. 7; in l. 8 only a doubtful delta survives (restored δ[ύο]), so the field is empty.
 The lender's name is lost (ll. 4, 6).
 Term: in Epeiph at harvest (l. 9).
+Duration: the text does not say which year the due month belongs to; the next Epeiph after the loan is assumed.
 Interest: not stated in the preserved text.
 Date: year 5, Thoth 11 (l. 2); year from the catalogue.
 Place: not preserved; catalogue place used.
@@ -85560,7 +85588,7 @@ Place: not stated.
 Unit not written on this line; the account reckons in drachmas.
 
 Original text: Duke Databank of Documentary Papyri (DDbDP); metadata: Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV); via papyri.info (github.com/papyri/idp.data), licensed CC BY 3.0."
-ALD-VBP.2.2-1,Hermonthis,130 BC,,Ptolemaeus son of Apollonius,Isidora daughter of Didymus,6,talent (copper),24,"Source: VBP 2 2 (https://papyri.info/current/8140)
+ALD-VBP.2.2-1,Hermonthis,130 BC,0.81-0.89,Ptolemaeus son of Apollonius,Isidora daughter of Didymus,6,talent (copper),24,"Source: VBP 2 2 (https://papyri.info/current/8140)
 
 Original Text:
 (r)
@@ -85670,6 +85698,7 @@ English translation:
 
 Loan contract, inner and outer text (ll. 1-41), one loan.
 Term: in Peritios, which is Mesore, of the third year (ll. 30-31).
+Duration: the text does not say which year the due month belongs to; the next Mesore after the loan is assumed.
 Interest: two drachmas per mina per month (ll. 11, 28).
 Date: year 3 of Cleopatra, Phaophi 5 (ll. 1, 7).
 Place: in Hermonthis (l. 7).
