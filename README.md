@@ -17,6 +17,13 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-28 (audit of the expanded database; 1,944 -> 1,943 rows)**
+- Checks run on every row: unique IDs, order, date format and range, sum and unit agree, interest and term plausible, source line and link present, text and translation line counts, lender not the same as borrower, same loan in two texts (names compared loosely).
+- `ALD-PSI.8.910-1` removed: the same loan as `ALD-P.Mich.5.332-1` (a second copy of the contract; the spelling of one name differed, so the exact-match test missed it). The Michigan row now names the copy.
+- `ALD-SB.1.5664-1`: borrower corrected to "Heraclides the elder" (lender and borrower are two men of the same name).
+- Nine rows whose text is crossed out on the papyrus (CPR 14 8, P.Kellis 1 40, P.Mil.Vogl. 2 68, P.Münch. 3 94, P.Tebt. 2 312, P.Tebt.Tait 49, P.Thomas 4, P.Ups.Frid. 3, P.Wisc. 2 54): the deletion marks had broken the lines of the text and left blank lines in the translation. Layout repaired; no wording changed.
+- Ten rows of step 9 chosen at random and read against the Greek: no field errors.
+
 **2026-12-27 (map coordinates for the new places; link test of the whole database)**
 - `docs/app.js`: 35 places added to the map lookup (Hermopolis, Kerkeosiris, Heracleopolis, Pathyris, Ptolemais Euergetis, Soknopaiou Nesos, Mons Claudianus, Kellis, Acoris and others), coordinates from Pleiades, matched through the place links of the HGV record of each text. Nomes and the smaller villages without a Pleiades point stay off the map (277 loans).
 - Place spellings unified in 16 rows (Coptos, Heraclea (Arsinoite nome), Tacona (Oxyrhynchite nome), Kellis, Hiera Nesos, Sinary, Phebichis).
