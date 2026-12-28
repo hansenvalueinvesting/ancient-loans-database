@@ -17,6 +17,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-27 (map coordinates for the new places; link test of the whole database)**
+- `docs/app.js`: 35 places added to the map lookup (Hermopolis, Kerkeosiris, Heracleopolis, Pathyris, Ptolemais Euergetis, Soknopaiou Nesos, Mons Claudianus, Kellis, Acoris and others), coordinates from Pleiades, matched through the place links of the HGV record of each text. Nomes and the smaller villages without a Pleiades point stay off the map (277 loans).
+- Place spellings unified in 16 rows (Coptos, Heraclea (Arsinoite nome), Tacona (Oxyrhynchite nome), Kellis, Hiera Nesos, Sinary, Phebichis).
+- Every papyri.info link in `ald.csv` and `need_review.md` (2,058 texts) opened in a browser: all load and show the text.
+
 **2026-12-27 (expansion step 9: all other papyrus series; 873 rows added)**
 - Same method as steps 1-8. The remaining scout candidates in every other series on papyri.info (1,406 texts in about 230 series: PSI, SPP, P.Stras., P.Tebt., O.Claud., P.Ryl., P.Col., P.Köln, P.Flor., P.Hamb. and many smaller ones) read by helper agents, each report checked against the text by a second agent.
 - Added 873 rows (1,071 -> 1,944). 539 entries to `need_review.md` (loan-like cases; loans naming neither party; 5 the checker did not accept as loans; 4 loans found only by the checker).
