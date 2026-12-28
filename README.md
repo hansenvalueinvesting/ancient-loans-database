@@ -17,6 +17,12 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 - Top bar: the logo (the tab icon, `docs/favicon.png`) in the top left corner, before the name (Hansen: "add the logo to the title, in the top left corner. its the same as tab icon").
 - No change to `ald.csv`. Checked in a browser at desktop and phone width: all four pages load without errors; counts match the data (490 loans, 364 on the map, 414 dated, 54 locations, 32 currencies, 720 texts).
 
+**2026-12-27 (expansion steps 7-8: BGU, SB, CPR, P.Lond.; 432 rows added)**
+- Same method as steps 1-6 (reader agent, second agent checking every field against the text, original text copied by script, every link tested). Scout candidates only, not the whole series, so none of these is listed in `coverage_log.md`.
+- Added 432 rows (639 -> 1,071): BGU 197 (282 candidates read), SB 177 (285), CPR 24 (66), P.Lond. 34 (85). 218 entries to `need_review.md` (loan-like cases, and loans where neither party is named).
+- Not entered twice: the same loan in two texts (BGU 2 472 col. 2, BGU 4 1055, BGU 4 1145 verso, BGU 14 2393 = BGU 6 1277, CPR 15 10 A = CPR 15 9). Only exact matches of parties and sum were looked for.
+- BGU 2 362 (temple accounts, Ptolemais Euergetis): a loan by the temple of Jupiter Capitolinus to an Ammonius, found by the checker, has no sum and was not entered.
+
 **2026-12-27 (expansion steps 1-6: Ptolemaic registers, Karanis seed receipts, four archives; 149 rows added)**
 - Hansen, on the proposed order of work: "Do them all". Read by helper agents against the working definition, every report checked against the text by a second agent, differences settled by Claude; original text copied by script from the edition; every link tested (opens, shows the text).
 - Added 149 rows (490 -> 639):
