@@ -6,6 +6,11 @@ Data: `ald.csv` (one row per loan). Field definitions: `reference/codebook.md`. 
 
 ## Change log
 
+**2026-12-31 (Cicero's debt to Caesar: 1,945 -> 1,946 rows)**
+- Added `ALD-Cic.Att.5.1.2-1` (Hansen, for the Pricing Infamia paper: "the loan i can cite from my ALD if you can add the loan to it"): Cicero's debt of 800,000 sesterces to Caesar, from Cic. Att. 5.1.2, 5.4.3, 5.5.2, 5.6.2, 7.3.11 and 7.8.5. Date, place, term and interest are left empty (not stated). The notes record that the letters call it a debt (nomen, χρεωφειλέτην), not a loan, that the 800,000 is named with Oppius and its identification with the debt to Caesar is the editors' reading, and that no security or repayment is stated.
+- `need_review.md`: the two entries for this debt (Cic. Att. 5.1.2 and 7.3.11, "Debt not called a loan; the borrowing from Caelius is only planned") removed, since the debt is now entered. The planned borrowing from Caelius is not entered.
+- Text copied from the Perseus edition (Purser); the six passage links opened and checked (HTTP 200). Translations of 5.4.3, 5.5.2, 5.6.2 and 7.8.5 are new; 7.8.5 has a corrupt phrase (†i†), marked in the translation.
+
 **2026-12-25 (site redesigned)**
 - Site (Hansen: "i want to change the design of the ancient loans database a bit. still keeping it professional, but also changing the way that things are laid out"; after the mock-ups: "great, i am happy with this design. make it happen"): three pages under one top bar, Overview, Ledger and Coverage, with the number of loans in the database beside the name. One typeface (Gentium Book Plus), black on white, tables ruled like a printed book; the look is in the new `docs/style.css`.
 - Overview (`index.html`): filters at the left (search, years, Location and Currency as checklists sorted by number of loans, unknown last; Currency is a new filter), a note under them opening the working definition; map and Loans Over Time side by side, then the table. Every visual says how many loans it shows (Hansen: "we should always indicate how many loans are in each visual"): "364 of 490 loans", "126 loans missing location.", "76 loans missing date.".
